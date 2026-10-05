@@ -37,6 +37,7 @@ ppi-interfaces/
 ├── scripts/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
 │   └── list_chains.py      # summarizes chains present in each downloaded structure
+├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 └── requirements.txt
 ```
 
@@ -52,14 +53,34 @@ pip install -r requirements.txt
 
 ```bash
 # Download all structures listed in data/pdb_codes.csv into data/raw_pdb/
-python scripts/fetch_structures.py
+./fetch-structures
 
 # Summarize chains per structure into logs/chain_inventory.txt
 python scripts/list_chains.py
 ```
 
+`./fetch-structures` is a wrapper that calls the venv's Python directly —
+it works from a plain terminal with no `source venv/bin/activate` step and no
+typing `python`. (It only exists for `fetch_structures.py`, the script run
+most often with different inputs; `list_chains.py` still goes through the
+venv the normal way.)
+
 Both scripts are idempotent and skip files that already exist; pass `--force`
-to `fetch_structures.py` to re-download everything.
+to re-download everything.
+
+### Fetching a different set of structures
+
+`fetch_structures.py` takes `--input` to point at any CSV in the same format
+as `data/pdb_codes.csv` (columns: `PDB Code`, `description`, `type`):
+
+```bash
+./fetch-structures --input path/to/other_codes.csv
+```
+
+Downloads and the fetch log still go to the shared `data/raw_pdb/` and
+`logs/fetch_log.csv` — codes already on disk are skipped, new codes are added
+alongside the existing set. Run `./fetch-structures --help` for all options
+(`--outdir`, `--log`, `--force`, `--sleep`, `--retries`).
 
 ## Data provenance
 
