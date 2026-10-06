@@ -29,14 +29,13 @@ ppi-interfaces/
 ├── data/
 │   ├── pdb_codes.csv       # the 72 PDB codes from Table 1, with description/category
 │   ├── raw_pdb/            # downloaded structures (one .pdb per code)
-│   ├── chain_mapping.csv   # template: which chains belong to which binding partner
+│   ├── chain_assignments.csv # reviewed, hand-edited chain -> component split (input to Phase 2)
 │   └── components/         # (future) per-component split structures for ASA comparisons
 ├── logs/
-│   ├── fetch_log.csv       # outcome of each download attempt
-│   └── chain_inventory.txt # chain IDs/residue counts per structure, to aid chain_mapping.csv
+│   └── fetch_log.csv       # outcome of each download attempt
 ├── scripts/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
-│   └── list_chains.py      # summarizes chains present in each downloaded structure
+│   └── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 └── requirements.txt
 ```
@@ -55,18 +54,34 @@ pip install -r requirements.txt
 # Download all structures listed in data/pdb_codes.csv into data/raw_pdb/
 ./fetch-structures
 
-# Summarize chains per structure into logs/chain_inventory.txt
-python scripts/list_chains.py
+# Draft the chain -> component assignment (one-off; see below)
+python scripts/assign_chains.py
 ```
 
 `./fetch-structures` is a wrapper that calls the venv's Python directly —
 it works from a plain terminal with no `source venv/bin/activate` step and no
 typing `python`. (It only exists for `fetch_structures.py`, the script run
-most often with different inputs; `list_chains.py` still goes through the
+most often with different inputs; `assign_chains.py` still goes through the
 venv the normal way.)
 
-Both scripts are idempotent and skip files that already exist; pass `--force`
-to re-download everything.
+`fetch_structures.py` is idempotent and skips files that already exist; pass
+`--force` to re-download everything.
+
+### Chain assignments
+
+Interface area needs each complex split into its two components.
+`scripts/assign_chains.py` drafts that split from each file's COMPND records
+and the `description` column of `data/pdb_codes.csv`, flagging anything it
+cannot resolve (multi-chain components, uneven stoichiometry, unmatched names).
+When a structure holds several copies of the complex it keeps the best-ordered
+one (lowest mean B-factor) and lists the rest in `chains_not_selected`.
+
+`data/chain_assignments.csv` is the reviewed result and is meant to be edited by
+hand; later phases treat it as a fixed input. The script is a run-on-request
+tool, never part of a pipeline: if the CSV already exists it is not
+overwritten — the new draft goes to `chain_assignments.draft.csv` for
+comparison. Decisions made during review are recorded in the script's
+`OVERRIDES` table.
 
 ### Fetching a different set of structures
 
@@ -88,3 +103,9 @@ alongside the existing set. Run `./fetch-structures --help` for all options
 regenerated) so the exact structures used in the analysis are inspectable
 without re-running anything. They are also fully reproducible from
 `data/pdb_codes.csv` via `fetch_structures.py`.
+
+Two codes differ from the paper's Table 1, which cites entries that no longer
+match the described complex: `1a0b` is the ArcB HPt domain, not CheA–CheY, so
+`1a0o` (the Welch et al. CheA–CheY structure) is used; `1jel` was superseded by
+`2jel`. `3hfl` and `1a2k` are obsolete at RCSB (replaced by `1YQV` and `5BXQ`)
+but are kept as the paper cites them.

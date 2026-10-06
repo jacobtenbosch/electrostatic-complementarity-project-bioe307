@@ -30,7 +30,7 @@ PDB Code,description,type
 3hfm,Fab HyHEL10-lysozyme,antibody-antigen
 1fbi,Fab 9.13.7-lysozyme,antibody-antigen
 1mel,Camel H chain-lysozyme,antibody-antigen
-1jel,Fab Jel42-HPr,antibody-antigen
+2jel,Fab Jel42-HPr,antibody-antigen
 1nsn,Fab N10-staph. nuclease,antibody-antigen
 1osp,Fab-Borrelia OspA,antibody-antigen
 1nca,Fab NC41-flu neuraminidase,antibody-antigen
@@ -58,7 +58,7 @@ PDB Code,description,type
 2trc,Gbetagamma-phosducin,G-proteins
 1agr,Galphai-RGS4,G-proteins
 1fin,CDK2-cyclin A,G-proteins
-1a0b,CheA-CheY,G-proteins
+1a0o,CheA-CheY,G-proteins
 1fc2,Protein A-Fc fragment,misc
 1igc,Protein G-Fab MOPC21,misc
 1ak4,Cyclophilin-HIV capsid,misc
