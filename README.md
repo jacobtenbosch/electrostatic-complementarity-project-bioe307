@@ -17,7 +17,7 @@ rather than just summarizing the paper's findings.
 - [x] **Phase 1 — Dataset construction**: fetch the 72 publicly-deposited
       structures from Table 1 (3 of the paper's 75 complexes were gift
       coordinates never deposited to the PDB and are excluded).
-- [ ] Phase 2 — Interface area (ASA) via FreeSASA
+- [x] **Phase 2 — Interface area (ASA) via FreeSASA**: B for each complex, Figure 1 equivalent
 - [ ] Phase 3 — Atom classification (contact/buried/peripheral) and packing density
 - [ ] Phase 4 — Chemical/amino-acid composition of interfaces
 - [ ] Phase 5 — Hydrogen bonds and interface water molecules
@@ -30,13 +30,23 @@ ppi-interfaces/
 │   ├── pdb_codes.csv       # the 72 PDB codes from Table 1, with description/category
 │   ├── raw_pdb/            # downloaded structures (one .pdb per code)
 │   ├── chain_assignments.csv # reviewed, hand-edited chain -> component split (input to Phase 2)
+│   ├── radii/              # paper radius classes, residue/atom -> class lookup, element fallback
 │   └── components/         # (future) per-component split structures for ASA comparisons
 ├── logs/
-│   └── fetch_log.csv       # outcome of each download attempt
+│   ├── fetch_log.csv       # outcome of each download attempt
+│   ├── radius_fallback_log.csv, ligand_assignment_log.csv, modified_residue_log.csv  # Phase 2
+├── results/
+│   ├── interface_areas.csv # B per complex (Phase 2)
+│   └── nslices_sensitivity.csv
+├── figures/
+│   └── fig1_interface_area_histogram.png
 ├── scripts/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
-│   └── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
+│   ├── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
+│   ├── compute_interface_areas.py  # Phase 2 entry point (uses radii.py, structure_prep.py, sasa.py)
+│   └── plot_interface_areas.py     # Figure 1 equivalent from results/interface_areas.csv
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
+├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
 └── requirements.txt
 ```
 
@@ -56,6 +66,10 @@ pip install -r requirements.txt
 
 # Draft the chain -> component assignment (one-off; see below)
 python scripts/assign_chains.py
+
+# Phase 2: interface areas, logs, figure (add --sensitivity for the n-slices check,
+# --only 1tco 2ptc to run a subset)
+./compute-interface-areas
 ```
 
 `./fetch-structures` is a wrapper that calls the venv's Python directly —
@@ -96,6 +110,28 @@ Downloads and the fetch log still go to the shared `data/raw_pdb/` and
 `logs/fetch_log.csv` — codes already on disk are skipped, new codes are added
 alongside the existing set. Run `./fetch-structures --help` for all options
 (`--outdir`, `--log`, `--force`, `--sleep`, `--retries`).
+
+### Interface area (Phase 2)
+
+`B = ASA(component 1) + ASA(component 2) - ASA(complex)`, computed with FreeSASA
+(Lee-Richards, probe 1.4 A, 100 slices) from the same coordinates for all three
+areas, using the paper's group radii (`data/radii/`) instead of a built-in
+classifier. Components are all chains listed in `chain_assignments.csv`; chains in
+neither list are absent from every calculation. Preparation: waters, hydrogens and
+occupancy-0.00 atoms removed; highest-occupancy altloc kept; modified residues
+(MODRES or peptide-bonded HETATM) treated as protein; other HETATM kept as
+cofactors and assigned by chain ID, or for ligand-only chain IDs (glycans) by LINK
+records, falling back to contacts within 4.5 A. Atoms with no table entry use an
+element radius (C/N/O/S: the paper's trigonal values; other elements: FreeSASA's
+element table) and every one is written to `logs/radius_fallback_log.csv`.
+Residues `GLX`/`ASX` (Glu/Gln and Asp/Asn ambiguity, element `X`) use explicit
+per-atom overrides in `data/radii/atom_overrides.csv`: `XE1`/`XE2` (GLX) and
+`XD1`/`XD2` (ASX) are both assumed to be oxygen (1.40 A; `XE2`/`XD2` are not
+known to be O), and `CD` (GLX) / `CG` (ASX) are trigonal carbon (1.76 A). Each use
+is logged in `logs/radius_fallback_log.csv` and counted in `n_radius_fallbacks`.
+Only GLX in 4cpa chain I occurs in this dataset (ASX is absent); its CB/CG have no
+table entry and take the logged element carbon value.
+No parameter is tuned toward the published values.
 
 ## Data provenance
 
