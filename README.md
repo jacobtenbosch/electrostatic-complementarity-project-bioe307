@@ -167,6 +167,20 @@ over all complexes (headline); a per-complex mean and a per-bond-slot variant ar
 The three gift complexes (*1, *2, *3) are not in the PDB and are not run. Deviations from the paper are
 reported, not tuned away.
 
+**Results (HBPLUS v3.2, 72 complexes; full detail in `results/hbond_run_report.md`).**
+59 of 72 complexes reproduce the paper's Nhb exactly and 63 are within ±1; the mean over all 72
+is 10.07 (paper 10.1 over 75). Table 5A bond types (MM 0.247, MS 0.399, SS 0.354) and salt bridges
+(0.135) and all Table 5B categories agree with the paper to about 0.02. Known deviations:
+
+- `1mkw`: 1 bond vs 14 in the paper (thrombin / prethrombin-2 co-crystal; interface area is
+  ~1283 A^2, so the interface is real but HBPLUS finds one bond). Chain assignment or copy
+  should be rechecked.
+- `1a0o` (2 vs 5) and `2jel` (10 vs 5) are different entries from the paper's `1a0b` / `1jel`.
+- `1tco` (6 vs 8): FK506 bonds are excluded by the protein-protein-only rule.
+- Charged vs neutral bonds: 0.47 / 0.53 here vs 0.30 / 0.70 in the paper, although the Arg/Lys
+  and Asp/Glu group fractions of Table 5B match. The paper's "charged" definition is probably
+  narrower than "either partner is Arg/Lys/Asp/Glu"; no adjustment was made.
+
 ## Data provenance
 
 `data/raw_pdb/` is committed to this repo (not just `.gitignore`d and
