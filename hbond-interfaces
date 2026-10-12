@@ -1,0 +1,14 @@
+#!/bin/bash
+# Thin wrapper so hbond_interface.py can be run without activating the venv:
+#   ./hbond-interfaces [--only 1cho 2ptc] [--hbplus /path/to/hbplus]
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PYTHON="$DIR/venv/bin/python3"
+
+if [ ! -x "$PYTHON" ]; then
+    echo "error: venv not found at $DIR/venv (run: python3 -m venv venv && ./venv/bin/pip install -r requirements.txt)" >&2
+    exit 1
+fi
+
+exec "$PYTHON" "$DIR/scripts/hbond_interface.py" "$@"

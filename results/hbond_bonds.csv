@@ -1,0 +1,726 @@
+pdb_code,donor_component,donor_chain,donor_resnum,donor_ins,donor_resname,donor_atom,acceptor_component,acceptor_chain,acceptor_resnum,acceptor_ins,acceptor_resname,acceptor_atom,dist_DA,angle_DHA,dist_HA,donor_mc,acceptor_mc,type,donor_group,acceptor_group,charged,salt_bridge,hbplus_cats,cat_mismatch,seq_gap
+2ptc,2,I,0019,,ILE,N,1,E,0039,,TYR,OH,2.98,164.5,2.0,True,False,MS,mc N,OH,False,False,MS,False,-1
+2ptc,2,I,0017,,ARG,NH2,1,E,0040,,HIS,O,2.81,168.5,1.82,False,True,MS,N+,mc O,True,False,SM,False,-1
+2ptc,2,I,0017,,ARG,N,1,E,0041,,PHE,O,2.83,163.8,1.85,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2ptc,2,I,0039,,ARG,NE,1,E,0097,,ASN,O,2.88,133.1,2.1,False,True,MS,N+,mc O,True,False,SM,False,-1
+2ptc,2,I,0039,,ARG,NH2,1,E,0097,,ASN,O,2.75,137.2,1.93,False,True,MS,N+,mc O,True,False,SM,False,-1
+2ptc,2,I,0015,,LYS,NZ,1,E,0190,,SER,O,3.01,133.2,2.22,False,True,MS,N+,mc O,True,False,SM,False,-1
+2ptc,2,I,0015,,LYS,NZ,1,E,0190,,SER,OG,3.13,130.5,2.38,False,False,SS,N+,OH,True,False,SS,False,-1
+2ptc,1,E,0192,,GLN,NE2,2,I,0014,,CYS,O,2.89,141.2,2.04,False,True,MS,amide,mc O,False,False,SM,False,-1
+2ptc,1,E,0193,,GLY,N,2,I,0015,,LYS,O,2.76,133.2,1.97,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2ptc,1,E,0195,,SER,N,2,I,0015,,LYS,O,2.81,165.1,1.83,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2ptc,2,I,0015,,LYS,N,1,E,0195,,SER,OG,3.15,125.2,2.46,True,False,MS,mc N,OH,False,False,MS,False,-1
+2ptc,1,E,0216,,GLY,N,2,I,0013,,PRO,O,3.22,139.9,2.39,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,2,B,0565,,ARG,NH1,1,A,0040,,HIS,O,3.06,153.8,2.13,False,True,MS,N+,mc O,True,False,SM,False,-1
+1avw,2,B,0565,,ARG,N,1,A,0041,,PHE,O,3.34,162.4,2.38,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,2,B,0562,,TYR,OH,1,A,0096,,GLY,O,2.98,138.0,2.16,False,True,MS,OH,mc O,False,False,SM,False,-1
+1avw,2,B,0619,,ARG,NE,1,A,0097,,ASN,OD1,3.23,131.8,2.48,False,False,SS,N+,amide,True,False,SS,False,-1
+1avw,2,B,0563,,ARG,NH2,1,A,0189,,ASP,OD1,2.74,150.3,1.83,False,False,SS,N+,O-,True,True,SS,False,-1
+1avw,2,B,0563,,ARG,NH1,1,A,0189,,ASP,OD2,3.07,151.8,2.15,False,False,SS,N+,O-,True,True,SS,False,-1
+1avw,1,A,0193,,GLY,N,2,B,0563,,ARG,O,2.61,139.6,1.76,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,1,A,0195,,SER,N,2,B,0563,,ARG,O,3.08,159.5,2.13,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,2,B,0563,,ARG,N,1,A,0214,,SER,O,3.03,156.6,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,1,A,0216,,GLY,N,2,B,0561,,PRO,O,3.13,145.3,2.25,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1avw,2,B,0563,,ARG,NH1,1,A,0219,,GLY,O,2.78,119.1,2.16,False,True,MS,N+,mc O,True,False,SM,False,-1
+1mct,2,I,0007,,TRP,N,1,A,0041,,PHE,O,3.14,176.1,2.14,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mct,2,I,0005,,ARG,NH1,1,A,0189,,ASP,OD1,2.85,146.1,1.97,False,False,SS,N+,O-,True,True,SS,False,-1
+1mct,2,I,0005,,ARG,NH2,1,A,0189,,ASP,OD2,2.79,139.6,1.95,False,False,SS,N+,O-,True,True,SS,False,-1
+1mct,2,I,0005,,ARG,NH1,1,A,0190,,SER,OG,2.94,129.3,2.2,False,False,SS,N+,OH,True,False,SS,False,-1
+1mct,1,A,0193,,GLY,N,2,I,0005,,ARG,O,2.74,144.8,1.86,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mct,1,A,0195,,SER,N,2,I,0005,,ARG,O,2.92,161.1,1.96,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mct,2,I,0005,,ARG,N,1,A,0214,,SER,O,3.02,154.2,2.09,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mct,2,I,0003,,CYS,N,1,A,0216,,GLY,O,3.11,152.0,2.19,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mct,2,I,0019,,LYS,NZ,1,A,0217,,TYR,OH,2.84,115.8,2.25,False,False,SS,N+,OH,True,False,SS,False,-1
+1mct,2,I,0005,,ARG,NH2,1,A,0219,,GLY,O,2.78,162.8,1.81,False,True,MS,N+,mc O,True,False,SM,False,-1
+3tpi,2,I,0019,,ILE,N,1,Z,0039,,TYR,OH,3.0,160.5,2.04,True,False,MS,mc N,OH,False,False,MS,False,-1
+3tpi,2,I,0017,,ARG,NH2,1,Z,0040,,HIS,O,2.75,160.0,1.79,False,True,MS,N+,mc O,True,False,SM,False,-1
+3tpi,2,I,0017,,ARG,N,1,Z,0041,,PHE,O,2.89,161.6,1.92,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3tpi,2,I,0039,,ARG,NE,1,Z,0097,,ASN,O,2.93,147.8,2.04,False,True,MS,N+,mc O,True,False,SM,False,-1
+3tpi,2,I,0039,,ARG,NH2,1,Z,0097,,ASN,O,2.88,147.6,1.99,False,True,MS,N+,mc O,True,False,SM,False,-1
+3tpi,2,I,0015,,LYS,NZ,1,Z,0190,,SER,O,2.82,150.7,1.89,False,True,MS,N+,mc O,True,False,SM,False,-1
+3tpi,1,Z,0192,,GLN,NE2,2,I,0014,,CYS,O,2.93,146.5,2.05,False,True,MS,amide,mc O,False,False,SM,False,-1
+3tpi,1,Z,0193,,GLY,N,2,I,0015,,LYS,O,2.76,140.7,1.92,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3tpi,1,Z,0195,,SER,N,2,I,0015,,LYS,O,2.88,162.8,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3tpi,2,I,0015,,LYS,N,1,Z,0214,,SER,O,3.36,153.5,2.43,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3tpi,1,Z,0216,,GLY,N,2,I,0013,,PRO,O,3.2,130.7,2.46,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,2,I,0020,,TYR,N,1,Z,0041,,PHE,O,2.93,176.0,1.93,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,2,I,0012,,GLU,N,1,Z,0097,,ASN,O,2.85,150.8,1.93,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,2,I,0018,,LYS,NZ,1,Z,0190,,SER,O,2.85,143.1,1.97,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tgs,2,I,0018,,LYS,NZ,1,Z,0190,,SER,OG,2.97,118.8,2.35,False,False,SS,N+,OH,True,False,SS,False,-1
+1tgs,1,Z,0193,,GLY,N,2,I,0018,,LYS,O,2.65,156.6,1.7,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,1,Z,0195,,SER,N,2,I,0018,,LYS,O,3.17,161.7,2.2,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,2,I,0018,,LYS,N,1,Z,0195,,SER,OG,2.92,107.8,2.46,True,False,MS,mc N,OH,False,False,MS,False,-1
+1tgs,2,I,0018,,LYS,N,1,Z,0214,,SER,O,3.01,150.1,2.1,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,1,Z,0216,,GLY,N,2,I,0016,,CYS,O,3.12,146.8,2.23,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tgs,2,I,0016,,CYS,N,1,Z,0216,,GLY,O,2.83,147.7,1.94,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,2,I,0020,,TYR,N,1,F,0041,,PHE,O,2.88,169.4,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,2,I,0021,,ARG,NH2,1,F,0058,,CYS,O,3.02,117.3,2.42,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cho,1,F,0146,,TYR,OH,2,I,0036,,ASN,OD1,3.2,129.0,2.48,False,False,SS,OH,amide,False,False,SS,False,-1
+1cho,1,G,0193,,GLY,N,2,I,0018,,LEU,O,2.44,154.9,1.5,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,1,G,0195,,SER,N,2,I,0018,,LEU,O,3.32,159.7,2.37,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,2,I,0018,,LEU,N,1,G,0195,,SER,OG,3.02,122.5,2.36,True,False,MS,mc N,OH,False,False,MS,False,-1
+1cho,2,I,0018,,LEU,N,1,G,0214,,SER,O,3.33,144.6,2.47,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,1,G,0216,,GLY,N,2,I,0016,,CYS,O,2.97,163.3,2.0,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,2,I,0016,,CYS,N,1,G,0216,,GLY,O,2.79,144.8,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cho,1,G,0218,,SER,N,2,I,0014,,PRO,O,3.05,159.2,2.1,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,2,I,0047,,LEU,N,1,E,0041,,PHE,O,3.08,155.8,2.14,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,2,I,0048,,ARG,NH2,1,E,0058,,CYS,O,2.41,164.4,1.44,False,True,MS,N+,mc O,True,False,SM,False,-1
+1acb,1,E,0193,,GLY,N,2,I,0045,,LEU,O,2.61,162.2,1.64,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,1,E,0195,,SER,N,2,I,0045,,LEU,O,3.0,157.4,2.05,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,2,I,0045,,LEU,N,1,E,0195,,SER,OG,2.94,111.3,2.43,True,False,MS,mc N,OH,False,False,MS,False,-1
+1acb,2,I,0045,,LEU,N,1,E,0214,,SER,O,3.17,151.0,2.26,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,1,E,0216,,GLY,N,2,I,0043,,VAL,O,2.87,153.1,1.95,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,2,I,0043,,VAL,N,1,E,0216,,GLY,O,2.91,152.1,1.99,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1acb,1,E,0218,,SER,OG,2,I,0041,,SER,O,2.88,142.5,2.02,False,True,MS,OH,mc O,False,False,SM,False,-1
+1cbw,2,D,0017,,ARG,NH1,1,B,0040,,HIS,O,2.98,128.1,2.26,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cbw,2,D,0017,,ARG,N,1,B,0041,,PHE,O,2.93,128.1,2.2,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cbw,2,D,0039,,ARG,NE,1,B,0097,,LEU,O,3.16,159.4,2.21,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cbw,1,C,0193,,GLY,N,2,D,0015,,LYS,O,2.71,149.4,1.8,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cbw,1,C,0195,,SER,N,2,D,0015,,LYS,O,3.11,171.2,2.12,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cbw,2,D,0015,,LYS,N,1,C,0214,,SER,O,3.34,143.7,2.48,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cbw,1,C,0216,,GLY,N,2,D,0013,,PRO,O,2.94,141.0,2.09,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cbw,2,D,0015,,LYS,NZ,1,C,0217,,SER,O,2.79,137.8,1.95,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cbw,1,C,0218,,SER,OG,2,D,0012,,GLY,O,3.32,178.5,2.32,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ppf,2,I,0020,,TYR,N,1,E,0041,,PHE,O,3.03,172.3,2.04,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ppf,1,E,0193,,GLY,N,2,I,0018,,LEU,O,2.61,171.8,1.62,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ppf,1,E,0195,,SER,N,2,I,0018,,LEU,O,3.19,167.1,2.2,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ppf,2,I,0018,,LEU,N,1,E,0195,,SER,OG,2.97,116.1,2.39,True,False,MS,mc N,OH,False,False,MS,False,-1
+1ppf,1,E,0216,,VAL,N,2,I,0016,,CYS,O,2.95,161.1,1.99,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ppf,2,I,0016,,CYS,N,1,E,0216,,VAL,O,2.98,149.6,2.07,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,2,I,0048,,SER,OG,1,E,0097,,ASP,O,2.84,142.0,1.99,False,True,MS,OH,mc O,False,False,SM,False,-1
+1fle,2,I,0031,,ARG,NH2,1,E,0097,,ASP,OD2,1.99,105.5,1.47,False,False,SS,N+,O-,True,True,SS,False,-1
+1fle,1,E,0099,,VAL,N,2,I,0048,,SER,OG,3.32,150.8,2.41,True,False,MS,mc N,OH,False,False,MS,False,-1
+1fle,1,E,0193,,GLY,N,2,I,0024,,ALA,O,2.63,143.9,1.76,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,1,E,0195,,SER,N,2,I,0024,,ALA,O,3.31,163.3,2.34,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,2,I,0024,,ALA,N,1,E,0214,,SER,O,3.14,153.0,2.21,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,1,E,0216,,VAL,N,2,I,0022,,ARG,O,2.98,161.7,2.02,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,2,I,0022,,ARG,N,1,E,0216,,VAL,O,2.78,165.5,1.8,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fle,1,E,0217,A,ARG,N,2,I,0020,,LEU,O,2.94,146.1,2.05,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,2,I,0017,,ARG,NH1,1,A,0040,,PHE,O,2.88,159.0,1.93,False,True,MS,N+,mc O,True,False,SM,False,-1
+2kai,2,I,0017,,ARG,N,1,A,0041,,GLN,O,2.67,153.8,1.74,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,2,I,0039,,ARG,NE,1,B,0099,,TYR,OH,2.82,132.4,2.04,False,False,SS,N+,OH,True,False,SS,False,-1
+2kai,2,I,0015,,LYS,NZ,1,B,0190,,THR,O,2.73,174.7,1.72,False,True,MS,N+,mc O,True,False,SM,False,-1
+2kai,2,I,0015,,LYS,NZ,1,B,0190,,THR,OG1,2.69,126.1,1.96,False,False,SS,N+,OH,True,False,SS,False,-1
+2kai,1,B,0193,,GLY,N,2,I,0015,,LYS,O,2.84,156.7,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,1,B,0195,,SER,N,2,I,0015,,LYS,O,2.9,167.6,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,2,I,0015,,LYS,N,1,B,0214,,SER,O,2.92,142.9,2.06,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,1,B,0216,,GLY,N,2,I,0013,,PRO,O,2.74,165.3,1.76,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2kai,2,I,0015,,LYS,NZ,1,B,0226,,SER,OG,2.85,132.2,2.07,False,False,SS,N+,OH,True,False,SS,False,-1
+1hia,2,I,0032,,ARG,N,1,A,0041,,GLN,O,3.16,158.7,2.2,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,2,I,0030,,ARG,NH1,1,B,0190,,THR,OG1,2.98,109.7,2.49,False,False,SS,N+,OH,True,False,SS,False,-1
+1hia,1,B,0193,,GLY,N,2,I,0030,,ARG,O,2.91,163.1,1.94,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,1,B,0195,,SER,N,2,I,0030,,ARG,O,3.12,160.2,2.16,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,2,I,0030,,ARG,N,1,B,0214,,SER,O,3.04,159.3,2.09,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,1,B,0216,,GLY,N,2,I,0028,,HIS,O,2.99,162.8,2.02,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,2,I,0028,,HIS,N,1,B,0216,,GLY,O,2.82,155.5,1.88,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hia,2,I,0030,,ARG,NH2,1,B,0217,,HIS,O,2.85,111.9,2.32,False,True,MS,N+,mc O,True,False,SM,False,-1
+1hia,1,B,0217,,HIS,NE2,2,I,0026,,GLU,OE2,3.05,145.6,2.17,False,False,SS,other,O-,True,False,SS,False,-1
+1hia,1,B,0218,,THR,N,2,I,0026,,GLU,O,2.98,149.4,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,1,E,0041,,ARG,N,2,I,0020,,TYR,O,3.09,156.3,2.14,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,2,I,0020,,TYR,N,1,E,0041,,ARG,O,2.89,165.3,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,2,I,0013,,LYS,NZ,1,E,0171,,TYR,O,2.95,124.9,2.25,False,True,MS,N+,mc O,True,False,SM,False,-1
+3sgb,1,E,0193,,GLY,N,2,I,0018,,LEU,O,2.61,151.2,1.69,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,1,E,0195,,SER,N,2,I,0018,,LEU,O,3.07,160.3,2.11,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,2,I,0018,,LEU,N,1,E,0195,,SER,OG,2.84,122.8,2.17,True,False,MS,mc N,OH,False,False,MS,False,-1
+3sgb,1,E,0216,,GLY,N,2,I,0016,,CYS,O,2.91,148.5,2.01,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3sgb,2,I,0016,,CYS,N,1,E,0216,,GLY,O,2.99,161.1,2.03,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mkw,2,K,0148,,TRP,N,1,H,0173,,ARG,O,3.04,144.8,2.17,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,2,I,0048,,ARG,NH1,1,E,0062,,ASN,O,3.01,158.0,2.06,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cse,2,I,0048,,ARG,NH2,1,E,0062,,ASN,O,3.31,141.9,2.47,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cse,2,I,0053,,ARG,NH2,1,E,0099,,SER,O,3.26,139.5,2.44,False,True,MS,N+,mc O,True,False,SM,False,-1
+1cse,2,I,0044,,THR,N,1,E,0100,,GLY,O,2.91,150.1,2.0,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,1,E,0104,,TYR,OH,2,I,0040,,GLY,O,2.59,103.2,2.17,False,True,MS,OH,mc O,False,False,SM,False,-1
+1cse,1,E,0127,,GLY,N,2,I,0043,,VAL,O,2.94,152.7,2.01,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,2,I,0043,,VAL,N,1,E,0127,,GLY,O,2.98,166.7,2.0,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,1,E,0130,,SER,OG,2,I,0040,,GLY,O,3.46,178.2,2.46,False,True,MS,OH,mc O,False,False,SM,False,-1
+1cse,1,E,0155,,ASN,ND2,2,I,0045,,LEU,O,2.72,150.1,1.81,False,True,MS,amide,mc O,False,False,SM,False,-1
+1cse,2,I,0047,,LEU,N,1,E,0218,,ASN,O,2.91,127.4,2.19,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,1,E,0221,,SER,N,2,I,0045,,LEU,O,2.99,163.7,2.02,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1cse,2,I,0045,,LEU,N,1,E,0221,,SER,OG,2.9,130.8,2.15,True,False,MS,mc N,OH,False,False,MS,False,-1
+2sic,1,E,0102,,GLY,N,2,I,0070,,MET,O,3.05,148.2,2.15,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,2,I,0070,,MET,N,1,E,0102,,GLY,O,2.83,171.8,1.83,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,1,E,0104,,TYR,N,2,I,0068,,ASP,O,3.16,143.2,2.3,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,2,I,0073,,MET,N,1,E,0125,,SER,O,3.11,153.8,2.18,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,1,E,0127,,GLY,N,2,I,0071,,CYS,O,3.05,139.5,2.22,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,2,I,0071,,CYS,N,1,E,0127,,GLY,O,3.07,158.6,2.12,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,2,I,0098,,SER,OG,1,E,0156,,GLU,OE2,2.56,138.0,1.72,False,False,SS,OH,O-,True,False,SS,False,-1
+2sic,2,I,0075,,TYR,N,1,E,0218,,ASN,O,2.68,173.4,1.68,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,1,E,0221,,SER,N,2,I,0073,,MET,O,2.89,152.1,1.97,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sic,2,I,0073,,MET,N,1,E,0221,,SER,OG,2.88,116.2,2.3,True,False,MS,mc N,OH,False,False,MS,False,-1
+2sni,2,I,0058,,THR,N,1,E,0100,,GLY,O,3.15,140.9,2.31,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,1,E,0102,,GLY,N,2,I,0056,,ILE,O,2.94,141.4,2.09,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,2,I,0056,,ILE,N,1,E,0102,,GLY,O,2.87,163.1,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,2,I,0059,,MET,N,1,E,0125,,SER,O,3.37,146.4,2.5,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,1,E,0127,,GLY,N,2,I,0057,,VAL,O,2.97,147.3,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,2,I,0057,,VAL,N,1,E,0127,,GLY,O,3.01,171.6,2.02,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,1,E,0155,,ASN,ND2,2,I,0059,,MET,O,2.73,160.7,1.77,False,True,MS,amide,mc O,False,False,SM,False,-1
+2sni,2,I,0061,,TYR,N,1,E,0218,,ASN,O,2.74,162.8,1.77,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,1,E,0221,,SER,N,2,I,0059,,MET,O,3.05,147.7,2.16,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2sni,2,I,0059,,MET,N,1,E,0221,,SER,OG,2.89,119.3,2.26,True,False,MS,mc N,OH,False,False,MS,False,-1
+1stf,2,I,0056,,ALA,N,1,E,0020,,GLY,O,2.73,157.8,1.78,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1stf,2,I,0059,,ASN,ND2,1,E,0021,,SER,O,2.9,156.0,1.96,False,True,MS,amide,mc O,False,False,SM,False,-1
+1stf,1,E,0066,,GLY,N,2,I,0008,,SER,O,2.92,151.9,2.0,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1stf,2,I,0008,,SER,N,1,E,0066,,GLY,O,3.05,157.7,2.11,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1stf,2,I,0009,,GLY,N,1,E,0158,,ASP,O,3.0,128.9,2.27,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4cpa,1,A,0071,,ARG,NH1,2,I,0037,,TYR,O,2.88,130.1,2.13,False,True,MS,N+,mc O,True,False,SM,False,-1
+4cpa,2,I,0030,,SER,OG,1,A,0246,,THR,O,2.62,149.6,1.71,False,True,MS,OH,mc O,False,False,SM,False,-1
+4cpa,2,I,0029,,ASN,N,1,A,0247,,ILE,O,2.86,163.5,1.88,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4cpa,2,I,0038,,VAL,N,1,A,0248,,TYR,OH,3.03,127.7,2.31,True,False,MS,mc N,OH,False,False,MS,False,-1
+1bth,2,P,0017,,ARG,N,1,H,0041,,LEU,O,3.04,160.8,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,1,H,0060,D,TRP,NE1,2,P,0044,,ASN,O,2.89,154.1,1.95,False,True,MS,other,mc O,False,False,SM,False,-1
+1bth,2,P,0020,,ARG,NH1,1,H,0060,E,ASP,OD1,3.18,138.4,2.36,False,False,SS,N+,O-,True,True,SS,False,-1
+1bth,2,P,0039,,ARG,NH2,1,H,0097,A,GLU,O,2.57,120.3,1.92,False,True,MS,N+,mc O,True,False,SM,False,-1
+1bth,2,P,0034,,VAL,N,1,H,0148,,TRP,O,2.83,159.6,1.87,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,2,P,0015,,LYS,NZ,1,H,0190,,ALA,O,2.65,149.9,1.72,False,True,MS,N+,mc O,True,False,SM,False,-1
+1bth,1,H,0192,,GLN,NE2,2,P,0014,,CYS,O,2.67,135.3,1.87,False,True,MS,amide,mc O,False,False,SM,False,-1
+1bth,1,H,0193,,GLY,N,2,P,0015,,LYS,O,2.63,149.9,1.72,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,1,H,0195,,SER,N,2,P,0015,,LYS,O,3.02,167.9,2.04,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,2,P,0015,,LYS,N,1,H,0195,,SER,OG,2.89,112.5,2.35,True,False,MS,mc N,OH,False,False,MS,False,-1
+1bth,2,P,0015,,LYS,N,1,H,0214,,SER,O,3.1,154.3,2.17,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,1,H,0216,,GLY,N,2,P,0013,,PRO,O,2.83,144.3,1.96,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1bth,2,P,0015,,LYS,NZ,1,H,0219,,GLY,O,2.82,129.6,2.06,False,True,MS,N+,mc O,True,False,SM,False,-1
+4htc,1,H,0036,,LYS,NZ,2,I,0065,,GLN,OXT,3.34,144.4,2.46,False,True,MS,N+,mc O,True,False,SS,True,-1
+4htc,1,H,0040,,LEU,N,2,I,0053,,ASN,OD1,2.83,162.4,1.86,True,False,MS,mc N,amide,False,False,MS,False,-1
+4htc,2,I,0001,,ILE,N,1,H,0057,,HIS,NE2,3.23,147.5,2.33,True,False,MS,mc N,other,False,False,MS,False,-1
+4htc,1,H,0073,,ARG,NH2,2,I,0055,,ASP,OD1,2.64,133.3,1.86,False,False,SS,N+,O-,True,True,SS,False,-1
+4htc,2,I,0057,,GLU,N,1,H,0074,,THR,O,2.82,172.7,1.82,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4htc,1,H,0076,,TYR,N,2,I,0057,,GLU,OE1,2.89,169.4,1.91,True,False,MS,mc N,O-,True,False,MS,False,-1
+4htc,2,I,0050,,SER,OG,1,H,0192,,GLU,OE2,3.37,149.7,2.47,False,False,SS,OH,O-,True,False,SS,False,-1
+4htc,2,I,0001,,ILE,N,1,H,0195,,SER,OG,3.06,118.1,2.45,True,False,MS,mc N,OH,False,False,MS,False,-1
+4htc,2,I,0001,,ILE,N,1,H,0214,,SER,O,3.01,154.5,2.07,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4htc,1,H,0216,,GLY,N,2,I,0001,,ILE,O,3.21,149.9,2.31,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4htc,2,I,0003,,TYR,N,1,H,0216,,GLY,O,3.01,165.5,2.03,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4htc,2,I,0021,,VAL,N,1,H,0217,,GLU,OE2,3.05,162.9,2.08,True,False,MS,mc N,O-,True,False,MS,False,-1
+4htc,1,H,0219,,GLY,N,2,I,0003,,TYR,O,2.84,122.6,2.18,True,True,MM,mc N,mc O,False,False,MM,False,-1
+4htc,1,H,0221,A,ARG,NH1,2,I,0019,,SER,OG,3.25,157.3,2.3,False,False,SS,N+,OH,True,False,SS,False,-1
+4htc,1,H,0221,A,ARG,NH2,2,I,0005,,ASP,OD1,3.26,143.2,2.41,False,False,SS,N+,O-,True,True,SS,False,-1
+4htc,1,H,0224,,LYS,NZ,2,I,0019,,SER,O,3.1,126.0,2.39,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tbq,2,R,0014,,ARG,NH2,1,H,0039,,GLU,OE2,2.93,158.2,1.98,False,False,SS,N+,O-,True,True,SS,False,-1
+1tbq,2,R,0012,,LEU,N,1,H,0041,,LEU,O,3.03,171.7,2.04,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,1,H,0076,,TYR,N,2,R,0056,,VAL,O,3.07,157.3,2.12,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,1,H,0077,A,ARG,NH1,2,R,0059,,GLU,O,2.82,155.0,1.88,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tbq,1,H,0077,A,ARG,NH2,2,R,0063,,ASP,OD1,3.29,151.9,2.37,False,False,SS,N+,O-,True,True,SS,False,-1
+1tbq,1,H,0143,,ASN,ND2,2,R,0024,,SER,OG,3.01,121.3,2.37,False,False,SS,amide,OH,False,False,SS,False,-1
+1tbq,2,R,0010,,HIS,ND1,1,H,0192,,GLU,OE2,2.68,137.1,1.86,False,False,SS,other,O-,True,False,SS,False,-1
+1tbq,1,H,0193,,GLY,N,2,R,0010,,HIS,O,2.81,174.0,1.81,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,1,H,0195,,SER,N,2,R,0010,,HIS,O,3.02,158.4,2.07,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,2,R,0010,,HIS,N,1,H,0214,,SER,O,3.29,159.9,2.34,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,1,H,0216,,GLY,N,2,R,0008,,CYS,O,3.03,159.0,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1tbq,2,R,0008,,CYS,N,1,H,0216,,GLY,O,2.65,158.3,1.7,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1toc,1,D,0038,,GLN,NE2,2,S,0114,,GLY,O,3.06,147.6,2.16,False,True,MS,amide,mc O,False,False,SM,False,-1
+1toc,1,D,0060,A,TYR,OH,2,S,0006,,ASN,OD1,3.1,154.4,2.17,False,False,SS,OH,amide,False,False,SS,False,-1
+1toc,2,S,0026,,GLY,N,1,D,0060,C,PRO,O,3.27,147.1,2.38,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1toc,1,D,0067,,ARG,NH2,2,S,0060,,GLU,OE1,2.81,139.4,1.97,False,False,SS,N+,O-,True,True,SS,False,-1
+1toc,1,D,0077,A,ARG,NE,2,S,0064,,SER,OG,3.32,169.2,2.33,False,False,SS,N+,OH,True,False,SS,False,-1
+1toc,1,D,0077,A,ARG,NH2,2,S,0100,,GLU,O,2.36,104.9,1.89,False,True,MS,N+,mc O,True,False,SM,False,-1
+1toc,1,D,0077,A,ARG,NH2,2,S,0102,,THR,O,2.86,142.6,2.0,False,True,MS,N+,mc O,True,False,SM,False,-1
+1toc,2,S,0040,,TYR,OH,1,D,0146,,GLU,OE2,2.67,123.8,1.98,False,False,SS,OH,O-,True,False,SS,False,-1
+1toc,2,S,0048,,GLN,NE2,1,D,0148,,TRP,O,2.62,162.4,1.65,False,True,MS,amide,mc O,False,False,SM,False,-1
+1toc,2,S,0001,A,SER,N,1,D,0195,,SER,OG,2.93,131.6,2.16,True,False,MS,mc N,OH,False,False,MS,False,-1
+1toc,2,S,0001,,LEU,N,1,D,0214,,SER,O,3.06,159.8,2.1,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1toc,1,D,0216,,GLY,N,2,S,0001,,LEU,O,3.21,156.1,2.27,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1toc,2,S,0003,,VAL,N,1,D,0216,,GLY,O,2.95,132.3,2.18,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1toc,1,D,0219,,GLY,N,2,S,0002,,ASN,OD1,3.08,153.5,2.16,True,False,MS,mc N,amide,False,False,MS,False,-1
+1dan,2,U,0110,,GLN,NE2,1,L,0043,,SER,OG,2.88,125.4,2.18,False,False,SS,amide,OH,False,False,SS,False,-1
+1dan,2,U,0110,,GLN,N,1,L,0064,,GLN,OE1,2.95,160.3,1.99,True,False,MS,mc N,amide,False,False,MS,False,-1
+1dan,1,L,0064,,GLN,NE2,2,U,0130,,GLU,OE2,3.12,148.6,2.23,False,False,SS,amide,O-,True,False,SS,False,-1
+1dan,2,T,0020,,LYS,NZ,1,L,0070,,CYS,O,2.97,159.9,2.0,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dan,2,U,0135,,ARG,NH2,1,L,0072,,CYS,O,2.57,110.5,2.04,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dan,2,T,0048,,LYS,NZ,1,L,0077,,GLU,OE1,2.99,151.8,2.05,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,1,L,0078,,GLY,N,2,T,0058,,ASP,OD2,2.82,161.6,1.86,True,False,MS,mc N,O-,True,False,MS,False,-1
+1dan,2,T,0020,,LYS,NZ,1,L,0078,,GLY,O,2.95,149.2,2.03,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dan,1,L,0079,,ARG,NE,2,T,0056,,GLU,OE2,3.07,142.2,2.22,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,1,L,0079,,ARG,NH2,2,T,0024,,GLU,OE2,2.74,141.5,1.88,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,1,L,0079,,ARG,NH2,2,T,0056,,GLU,OE1,2.9,159.7,1.94,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,1,L,0085,,LYS,NZ,2,T,0061,,ASP,OD2,3.19,125.9,2.48,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,2,T,0045,,TRP,N,1,H,0129,F,PHE,O,3.13,158.7,2.18,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1dan,1,H,0134,,ARG,N,2,T,0044,,ASP,OD1,2.87,161.8,1.9,True,False,MS,mc N,O-,True,False,MS,False,-1
+1dan,1,H,0134,,ARG,NE,2,T,0043,,GLY,O,2.85,162.5,1.88,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dan,1,H,0165,,THR,N,2,U,0091,,GLU,OE1,3.02,150.2,2.12,True,False,MS,mc N,O-,True,False,MS,False,-1
+1dan,1,H,0166,,GLN,NE2,2,U,0094,,TYR,O,3.02,172.3,2.02,False,True,MS,amide,mc O,False,False,SM,False,-1
+1dan,1,H,0167,,ASP,N,2,U,0094,,TYR,OH,3.18,132.5,2.42,True,False,MS,mc N,OH,False,False,MS,False,-1
+1dan,2,U,0096,,ASN,ND2,1,H,0167,,ASP,OD1,3.02,155.1,2.08,False,False,SS,amide,O-,True,False,SS,False,-1
+1dan,1,H,0230,,ARG,NH1,2,U,0091,,GLU,OE2,3.04,147.5,2.15,False,False,SS,N+,O-,True,True,SS,False,-1
+1dan,1,H,0230,,ARG,NH2,2,U,0091,,GLU,OE2,3.08,145.4,2.2,False,False,SS,N+,O-,True,True,SS,False,-1
+1vfb,1,A,0050,,TYR,OH,2,C,0018,,ASP,OD2,2.74,132.7,1.96,False,False,SS,OH,O-,True,False,SS,False,-1
+1vfb,2,C,0019,,ASN,ND2,1,A,0053,,THR,OG1,2.8,132.0,2.03,False,False,SS,amide,OH,False,False,SS,False,-1
+1vfb,2,C,0121,,GLN,NE2,1,A,0091,,PHE,O,2.82,161.3,1.85,False,True,MS,amide,mc O,False,False,SM,False,-1
+1vfb,1,A,0093,,SER,N,2,C,0121,,GLN,OE1,2.89,171.6,1.9,True,False,MS,mc N,amide,False,False,MS,False,-1
+1vfb,1,B,0053,,GLY,N,2,C,0117,,GLY,O,2.82,128.8,2.08,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1vfb,1,B,0099,,ARG,NH2,2,C,0102,,GLY,O,2.68,118.3,2.06,False,True,MS,N+,mc O,True,False,SM,False,-1
+1vfb,2,C,0024,,SER,OG,1,B,0100,,ASP,OD1,2.84,177.8,1.84,False,False,SS,OH,O-,True,False,SS,False,-1
+1vfb,2,C,0027,,ASN,ND2,1,B,0100,,ASP,OD1,3.08,149.8,2.17,False,False,SS,amide,O-,True,False,SS,False,-1
+1vfb,2,C,0024,,SER,N,1,B,0100,,ASP,OD2,2.91,152.0,1.99,True,False,MS,mc N,O-,True,False,MS,False,-1
+1vfb,1,B,0101,,TYR,OH,2,C,0119,,ASP,OD1,2.7,146.3,1.81,False,False,SS,OH,O-,True,False,SS,False,-1
+1vfb,2,C,0121,,GLN,N,1,B,0101,,TYR,OH,3.04,164.4,2.06,True,False,MS,mc N,OH,False,False,MS,False,-1
+1vfb,1,B,0102,,ARG,NH1,2,C,0022,,GLY,O,2.82,154.9,1.88,False,True,MS,N+,mc O,True,False,SM,False,-1
+1mlc,2,E,0049,,GLY,N,1,A,0092,,ASN,O,2.83,118.1,2.22,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mlc,1,A,0092,,ASN,ND2,2,E,0047,,THR,O,2.79,111.4,2.26,False,True,MS,amide,mc O,False,False,SM,False,-1
+1mlc,1,B,0033,,TRP,NE1,2,E,0053,,TYR,OH,2.87,173.1,1.88,False,False,SS,other,OH,False,False,SS,False,-1
+1mlc,2,E,0068,,ARG,NH2,1,B,0035,,GLU,OE2,2.93,171.7,1.93,False,False,SS,N+,O-,True,True,SS,False,-1
+1mlc,2,E,0045,,ARG,NE,1,B,0050,,GLU,OE2,2.73,155.1,1.79,False,False,SS,N+,O-,True,True,SS,False,-1
+1mlc,2,E,0045,,ARG,NH2,1,B,0050,,GLU,OE2,3.03,134.4,2.25,False,False,SS,N+,O-,True,True,SS,False,-1
+1mlc,2,E,0041,,GLN,NE2,1,B,0055,,SER,O,3.01,141.1,2.17,False,True,MS,amide,mc O,False,False,SM,False,-1
+1mlc,2,E,0043,,THR,OG1,1,B,0057,,SER,OG,3.48,173.4,2.49,False,False,SS,OH,OH,False,False,SS,False,-1
+1jhl,1,L,0094,,TYR,N,2,A,0117,,GLY,O,2.78,163.1,1.81,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1jhl,1,H,0031,,SER,OG,2,A,0103,,ASP,OD1,2.97,155.9,2.03,False,False,SS,OH,O-,True,False,SS,False,-1
+1jhl,1,H,0033,,TRP,NE1,2,A,0106,,ASN,OD1,2.65,125.8,1.93,False,False,SS,other,amide,False,False,SS,False,-1
+1jhl,2,A,0023,,TYR,OH,1,H,0101,,ASN,O,2.73,156.3,1.78,False,True,MS,OH,mc O,False,False,SM,False,-1
+1jhl,1,H,0102,,TYR,OH,2,A,0021,,ARG,O,2.78,146.5,1.89,False,True,MS,OH,mc O,False,False,SM,False,-1
+3hfl,2,Y,0045,,ARG,NH2,1,L,0091,,TRP,O,2.95,133.0,2.17,False,True,MS,N+,mc O,True,False,SM,False,-1
+3hfl,2,Y,0045,,ARG,NE,1,L,0092,,GLY,O,3.05,151.5,2.13,False,True,MS,N+,mc O,True,False,SM,False,-1
+3hfl,2,Y,0045,,ARG,NH2,1,L,0092,,GLY,O,3.11,145.1,2.23,False,True,MS,N+,mc O,True,False,SM,False,-1
+3hfl,1,L,0093,,ARG,NE,2,Y,0045,,ARG,O,2.49,102.0,2.08,False,True,MS,N+,mc O,True,False,SM,False,-1
+3hfl,1,L,0093,,ARG,NH2,2,Y,0044,,ASN,OD1,3.05,136.2,2.25,False,False,SS,N+,amide,True,False,SS,False,-1
+3hfl,1,H,0033,,TRP,NE1,2,Y,0053,,TYR,OH,3.07,147.4,2.18,False,False,SS,other,OH,False,False,SS,False,-1
+3hfl,2,Y,0068,,ARG,NH1,1,H,0050,,GLU,OE1,3.3,137.3,2.49,False,False,SS,N+,O-,True,True,SS,False,-1
+3hfl,2,Y,0045,,ARG,NH1,1,H,0050,,GLU,OE2,2.97,148.2,2.07,False,False,SS,N+,O-,True,True,SS,False,-1
+3hfl,1,H,0056,,SER,OG,2,Y,0041,,GLN,O,2.58,180.0,1.58,False,True,MS,OH,mc O,False,False,SM,False,-1
+3hfl,1,H,0058,,ASN,ND2,2,Y,0043,,THR,OG1,2.6,124.0,1.9,False,False,SS,amide,OH,False,False,SS,False,-1
+3hfl,1,H,0097,,TYR,N,2,Y,0067,,GLY,O,3.01,176.3,2.01,True,True,MM,mc N,mc O,False,False,MM,False,-1
+3hfm,2,Y,0096,,LYS,NZ,1,L,0031,,ASN,OD1,2.74,112.3,2.19,False,False,SS,N+,amide,True,False,SS,False,-1
+3hfm,1,L,0032,,ASN,ND2,2,Y,0016,,GLY,O,3.24,159.2,2.29,False,True,MS,amide,mc O,False,False,SM,False,-1
+3hfm,2,Y,0093,,ASN,ND2,1,L,0053,,GLN,OE1,2.6,149.3,1.69,False,False,SS,amide,amide,False,False,SS,False,-1
+3hfm,1,L,0053,,GLN,NE2,2,Y,0093,,ASN,OD1,3.29,142.8,2.43,False,False,SS,amide,amide,False,False,SS,False,-1
+3hfm,2,Y,0073,,ARG,NH1,1,H,0031,,SER,OG,2.46,140.4,1.61,False,False,SS,N+,OH,True,False,SS,False,-1
+3hfm,1,H,0033,,TYR,OH,2,Y,0097,,LYS,O,3.0,122.0,2.35,False,True,MS,OH,mc O,False,False,SM,False,-1
+3hfm,1,H,0033,,TYR,OH,2,Y,0098,,ILE,O,3.17,141.4,2.33,False,True,MS,OH,mc O,False,False,SM,False,-1
+3hfm,2,Y,0021,,ARG,NH1,1,H,0050,,TYR,OH,2.51,139.1,1.67,False,False,SS,N+,OH,True,False,SS,False,-1
+3hfm,2,Y,0021,,ARG,NH2,1,H,0050,,TYR,OH,2.61,134.3,1.82,False,False,SS,N+,OH,True,False,SS,False,-1
+3hfm,1,H,0050,,TYR,OH,2,Y,0100,,SER,O,2.81,148.3,1.91,False,True,MS,OH,mc O,False,False,SM,False,-1
+3hfm,2,Y,0102,,GLY,N,1,H,0058,,TYR,OH,2.55,136.3,1.73,True,False,MS,mc N,OH,False,False,MS,False,-1
+1fbi,2,X,0073,,ARG,NE,1,L,0092,,TYR,O,3.25,168.6,2.26,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fbi,1,L,0093,,THR,OG1,2,X,0073,,ARG,O,2.91,179.2,1.91,False,True,MS,OH,mc O,False,False,SM,False,-1
+1fbi,2,X,0097,,LYS,NZ,1,H,0050,,GLU,OE2,2.9,130.6,2.13,False,False,SS,N+,O-,True,True,SS,False,-1
+1fbi,2,X,0096,,LYS,NZ,1,H,0052,,ASP,OD2,2.92,135.6,2.11,False,False,SS,N+,O-,True,True,SS,False,-1
+1fbi,2,X,0096,,LYS,NZ,1,H,0054,,SER,OG,2.96,147.4,2.06,False,False,SS,N+,OH,True,False,SS,False,-1
+1fbi,2,X,0093,,ASN,ND2,1,H,0055,,ASP,OD2,3.33,151.4,2.42,False,False,SS,amide,O-,True,False,SS,False,-1
+1fbi,2,X,0077,,ASN,ND2,1,H,0059,,ASN,OD1,3.14,126.6,2.44,False,False,SS,amide,amide,False,False,SS,False,-1
+1fbi,1,H,0104,,THR,N,2,X,0100,,SER,O,2.91,174.9,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fbi,1,H,0104,,THR,OG1,2,X,0100,,SER,O,3.22,158.2,2.27,False,True,MS,OH,mc O,False,False,SM,False,-1
+1fbi,1,H,0105,,SER,N,2,X,0101,,ASP,OD1,2.92,165.2,1.94,True,False,MS,mc N,O-,True,False,MS,False,-1
+1fbi,2,X,0073,,ARG,NH2,1,H,0105,,SER,O,3.16,151.3,2.24,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fbi,1,H,0105,,SER,OG,2,X,0101,,ASP,OD1,2.86,152.2,1.94,False,False,SS,OH,O-,True,False,SS,False,-1
+1mel,1,A,0102,,ILE,N,2,L,0103,,ASN,OD1,2.81,157.2,1.86,True,False,MS,mc N,amide,False,False,MS,False,-1
+1mel,2,L,0063,,TRP,NE1,1,A,0103,,TYR,O,2.89,158.3,1.93,False,True,MS,other,mc O,False,False,SM,False,-1
+1mel,1,A,0104,,ALA,N,2,L,0107,,ALA,O,2.71,156.6,1.77,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mel,2,L,0059,,ASN,N,1,A,0104,,ALA,O,2.67,138.6,1.84,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1mel,1,A,0105,,SER,OG,2,L,0035,,GLU,OE2,3.12,163.9,2.15,False,False,SS,OH,O-,True,False,SS,False,-1
+1mel,2,L,0109,,VAL,N,1,A,0105,,SER,OG,3.23,169.8,2.24,True,False,MS,mc N,OH,False,False,MS,False,-1
+1mel,1,A,0106,,TYR,N,2,L,0052,,ASP,OD2,3.11,175.8,2.11,True,False,MS,mc N,O-,True,False,MS,False,-1
+1mel,2,L,0116,,LYS,NZ,1,A,0118,,TYR,OH,3.28,178.9,2.27,False,False,SS,N+,OH,True,False,SS,False,-1
+2jel,1,L,0027,D,HIS,NE2,2,P,0003,,GLN,OE1,2.72,159.7,1.76,False,False,SS,other,amide,False,False,SS,False,-1
+2jel,1,L,0032,,TYR,OH,2,P,0066,,GLU,OE2,2.64,149.6,1.73,False,False,SS,OH,O-,True,False,SS,False,-1
+2jel,1,L,0050,,LYS,NZ,2,P,0066,,GLU,OE1,3.05,145.7,2.16,False,False,SS,N+,O-,True,True,SS,False,-1
+2jel,2,P,0003,,GLN,NE2,1,L,0096,,TYR,OH,3.24,149.4,2.34,False,False,SS,amide,OH,False,False,SS,False,-1
+2jel,2,P,0071,,GLN,NE2,1,H,0030,,THR,O,2.88,122.3,2.22,False,True,MS,amide,mc O,False,False,SM,False,-1
+2jel,1,H,0052,A,THR,N,2,P,0071,,GLN,OE1,2.98,131.5,2.23,True,False,MS,mc N,amide,False,False,MS,False,-1
+2jel,2,P,0071,,GLN,NE2,1,H,0052,A,THR,OG1,2.82,161.0,1.86,False,False,SS,amide,OH,False,False,SS,False,-1
+2jel,2,P,0076,,HIS,NE2,1,H,0053,,TYR,OH,3.1,139.7,2.27,False,False,SS,other,OH,False,False,SS,False,-1
+2jel,1,H,0097,,GLY,N,2,P,0070,,GLU,OE1,3.12,162.7,2.15,True,False,MS,mc N,O-,True,False,MS,False,-1
+2jel,2,P,0001,,MET,N,1,H,0097,,GLY,O,2.77,169.7,1.77,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1nsn,1,L,0049,,LYS,NZ,2,S,0135,,GLU,OE1,3.06,124.1,2.37,False,False,SS,N+,O-,True,True,SS,False,-1
+1nsn,2,S,0127,,LYS,NZ,1,H,0027,,TYR,OH,2.89,138.9,2.05,False,False,SS,N+,OH,True,False,SS,False,-1
+1nsn,2,S,0127,,LYS,NZ,1,H,0031,,SER,OG,3.23,132.8,2.46,False,False,SS,N+,OH,True,False,SS,False,-1
+1nsn,1,H,0050,,TYR,OH,2,S,0095,,ASP,O,2.97,150.2,2.06,False,True,MS,OH,mc O,False,False,SM,False,-1
+1osp,2,O,0070,,ASN,ND2,1,L,0031,,SER,O,3.29,167.1,2.31,False,True,MS,amide,mc O,False,False,SM,False,-1
+1osp,1,L,0032,,ARG,NH1,2,O,0044,,LYS,O,2.98,146.3,2.1,False,True,MS,N+,mc O,True,False,SM,False,-1
+1osp,1,L,0032,,ARG,NH2,2,O,0043,,SER,O,2.91,165.8,1.93,False,True,MS,N+,mc O,True,False,SM,False,-1
+1osp,2,O,0119,,LYS,NZ,1,H,0053,,TYR,OH,2.68,99.7,2.31,False,False,SS,N+,OH,True,False,SS,False,-1
+1osp,1,H,0099,,ARG,NH2,2,O,0092,,ASP,OD2,2.51,118.2,1.88,False,False,SS,N+,O-,True,True,SS,False,-1
+1osp,2,O,0071,,ASN,ND2,1,H,0100,,ASP,OD2,3.44,160.3,2.48,False,False,SS,amide,O-,True,False,SS,False,-1
+1osp,1,H,0101,,TYR,N,2,O,0093,,ASP,O,2.96,159.0,2.01,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1nca,1,L,0049,,TYR,OH,2,N,0327,,ARG,O,2.73,151.8,1.81,False,True,MS,OH,mc O,False,False,SM,False,-1
+1nca,2,N,0344,,ASN,ND2,1,L,0053,,THR,OG1,2.85,154.8,1.92,False,False,SS,amide,OH,False,False,SS,False,-1
+1nca,2,N,0367,,SER,OG,1,H,0096,,GLU,OE1,2.72,169.0,1.74,False,False,SS,OH,O-,True,False,SS,False,-1
+1nca,2,N,0368,,ILE,N,1,H,0096,,GLU,OE2,2.9,147.8,2.0,True,False,MS,mc N,O-,True,False,MS,False,-1
+1nca,2,N,0369,,ALA,N,1,H,0096,,GLU,OE1,3.46,170.6,2.47,True,False,MS,mc N,O-,True,False,MS,False,-1
+1nca,1,L,0050,,TRP,NE1,2,N,0369,,ALA,O,2.91,170.9,1.92,False,True,MS,other,mc O,False,False,SM,False,-1
+1nca,2,N,0370,,SER,OG,1,H,0097,,ASP,OD2,2.72,179.7,1.72,False,False,SS,OH,O-,True,False,SS,False,-1
+1nca,1,H,0098,,ASN,N,2,N,0372,,SER,OG,3.17,165.1,2.19,True,False,MS,mc N,OH,False,False,MS,False,-1
+1nca,2,N,0400,,ASN,N,1,H,0031,,ASN,OD1,2.83,161.4,1.87,True,False,MS,mc N,amide,False,False,MS,False,-1
+1nca,2,N,0400,,ASN,ND2,1,H,0031,,ASN,O,3.16,154.9,2.23,False,True,MS,amide,mc O,False,False,SM,False,-1
+1nca,2,N,0400,,ASN,ND2,1,H,0096,,GLU,O,2.82,164.8,1.84,False,True,MS,amide,mc O,False,False,SM,False,-1
+1nca,1,H,0098,,ASN,ND2,2,N,0401,,THR,O,2.78,102.5,2.39,False,True,MS,amide,mc O,False,False,SM,False,-1
+1nmb,2,N,0329,,ASN,N,1,L,0092,,PHE,O,2.83,155.1,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1nmb,2,N,0329,,ASN,ND2,1,L,0091,,ASP,O,2.56,120.1,1.91,False,True,MS,amide,mc O,False,False,SM,False,-1
+1nmb,2,N,0329,,ASN,ND2,1,H,0100,A,TYR,O,2.8,158.9,1.84,False,True,MS,amide,mc O,False,False,SM,False,-1
+1nmb,1,L,0032,,TYR,OH,2,N,0330,,ASP,O,2.66,158.0,1.7,False,True,MS,OH,mc O,False,False,SM,False,-1
+1nmb,1,L,0093,,THR,OG1,2,N,0343,,GLY,O,3.38,175.0,2.38,False,True,MS,OH,mc O,False,False,SM,False,-1
+1nmb,1,L,0093,,THR,OG1,2,N,0344,,ASN,OD1,2.49,126.3,1.76,False,False,SS,OH,amide,False,False,SS,False,-1
+1nmb,2,N,0370,,SER,OG,1,H,0056,,ASP,OD2,2.7,162.2,1.73,False,False,SS,OH,O-,True,False,SS,False,-1
+1nmb,2,N,0400,,ASN,ND2,1,H,0052,,TYR,OH,3.05,122.8,2.39,False,False,SS,amide,OH,False,False,SS,False,-1
+1nmb,1,H,0054,,ASN,ND2,2,N,0401,,THR,O,2.85,151.7,1.93,False,True,MS,amide,mc O,False,False,SM,False,-1
+1dvf,2,D,0054,,ASN,ND2,1,A,0049,,TYR,OH,2.82,158.0,1.87,False,False,SS,amide,OH,False,False,SS,False,-1
+1dvf,2,D,0100,B,ARG,NH2,1,A,0092,,TRP,O,2.85,128.9,2.12,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dvf,2,D,0098,,TYR,N,1,B,0030,,THR,O,2.93,154.4,1.99,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1dvf,1,B,0053,,GLY,N,2,D,0098,,TYR,O,3.02,126.6,2.31,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1dvf,2,C,0049,,TYR,OH,1,B,0054,,ASP,OD2,2.56,137.4,1.73,False,False,SS,OH,O-,True,False,SS,False,-1
+1dvf,2,D,0100,,GLN,N,1,B,0054,,ASP,OD2,3.42,163.8,2.45,True,False,MS,mc N,O-,True,False,MS,False,-1
+1dvf,2,D,0100,,GLN,NE2,1,B,0058,,ASP,OD2,3.19,153.4,2.26,False,False,SS,amide,O-,True,False,SS,False,-1
+1dvf,2,D,0098,,TYR,OH,1,B,0098,,GLU,OE2,2.54,163.0,1.57,False,False,SS,OH,O-,True,False,SS,False,-1
+1dvf,2,D,0033,,HIS,NE2,1,B,0100,,ASP,OD2,3.05,138.9,2.23,False,False,SS,other,O-,True,False,SS,False,-1
+1dvf,1,B,0101,,TYR,N,2,D,0098,,TYR,OH,3.12,134.7,2.33,True,False,MS,mc N,OH,False,False,MS,False,-1
+1dvf,1,B,0101,,TYR,OH,2,D,0100,A,GLY,O,2.76,137.5,1.94,False,True,MS,OH,mc O,False,False,SM,False,-1
+1iai,2,M,0030,,SER,OG,1,L,0092,,TYR,O,3.1,130.6,2.35,False,True,MS,OH,mc O,False,False,SM,False,-1
+1iai,2,I,0105,,TYR,OH,1,L,0092,,TYR,O,2.53,151.8,1.6,False,True,MS,OH,mc O,False,False,SM,False,-1
+1iai,1,H,0052,,ASN,ND2,2,I,0106,,TYR,O,3.38,157.6,2.43,False,True,MS,amide,mc O,False,False,SM,False,-1
+1iai,1,H,0054,,TYR,OH,2,I,0001,,GLU,OE2,2.9,153.3,1.97,False,False,SS,OH,O-,True,False,SS,False,-1
+1iai,1,H,0104,,ASN,ND2,2,M,0093,,ASN,O,3.25,140.1,2.42,False,True,MS,amide,mc O,False,False,SM,False,-1
+1iai,1,H,0105,,TYR,OH,2,M,0093,,ASN,OD1,3.26,157.4,2.31,False,False,SS,OH,amide,False,False,SS,False,-1
+1nfd,1,E,0053,,LYS,NZ,2,B,0014,,GLU,OE2,2.74,133.7,1.94,False,False,SS,N+,O-,True,True,SS,False,-1
+1nfd,1,E,0053,,LYS,NZ,2,B,0118,,ASP,OD1,2.88,139.7,2.03,False,False,SS,N+,O-,True,True,SS,False,-1
+1nfd,2,B,0120,,ARG,NH1,1,F,0100,,HIS,NE2,2.66,111.3,2.13,False,False,SS,N+,other,True,False,SS,False,-1
+1nfd,2,B,0120,,ARG,NH2,1,F,0098,,PHE,O,3.31,147.7,2.42,False,True,MS,N+,mc O,True,False,SM,False,-1
+1nfd,1,E,0030,,LYS,NZ,2,B,0221,,GLU,OE1,2.88,107.8,2.4,False,False,SS,N+,O-,True,True,SS,False,-1
+1nfd,1,E,0095,A,ASN,ND2,2,B,0223,,ASP,OD2,2.72,112.4,2.18,False,False,SS,amide,O-,True,False,SS,False,-1
+1nfd,2,B,0224,,LYS,NZ,1,E,0051,,ASP,OD2,3.03,132.6,2.25,False,False,SS,N+,O-,True,True,SS,False,-1
+1nfd,2,B,0227,,GLU,N,1,E,0034,,TYR,OH,3.11,126.7,2.41,True,False,MS,mc N,OH,False,False,MS,False,-1
+1kb5,2,A,0002,,GLN,NE2,1,H,0031,,GLY,O,2.93,128.1,2.2,False,True,MS,amide,mc O,False,False,SM,False,-1
+1kb5,2,A,0094,,TYR,OH,1,H,0097,,THR,OG1,3.37,164.8,2.4,False,False,SS,OH,OH,False,False,SS,False,-1
+1kb5,1,L,0050,,ASN,ND2,2,A,0095,,GLN,O,2.94,148.4,2.04,False,True,MS,amide,mc O,False,False,SM,False,-1
+1kb5,1,L,0032,,TYR,OH,2,A,0096,,GLY,O,2.71,128.0,1.97,False,True,MS,OH,mc O,False,False,SM,False,-1
+1kb5,2,A,0101,,ARG,N,1,H,0098,,ASP,OD1,3.17,151.6,2.25,True,False,MS,mc N,O-,True,False,MS,False,-1
+1kb5,2,A,0101,,ARG,NE,1,H,0098,,ASP,OD1,2.31,149.1,1.39,False,False,SS,N+,O-,True,True,SS,False,-1
+1kb5,2,A,0101,,ARG,NH2,1,H,0098,,ASP,O,2.55,97.9,2.22,False,True,MS,N+,mc O,True,False,SM,False,-1
+1kb5,2,A,0101,,ARG,NH2,1,H,0098,,ASP,OD1,2.69,126.1,1.98,False,False,SS,N+,O-,True,True,SS,False,-1
+1kb5,2,A,0103,,ALA,N,1,H,0098,,ASP,OD2,3.21,128.6,2.49,True,False,MS,mc N,O-,True,False,MS,False,-1
+1kb5,2,B,0051,,SER,OG,1,L,0092,,TYR,OH,3.04,125.8,2.35,False,False,SS,OH,OH,False,False,SS,False,-1
+1kb5,1,L,0092,,TYR,OH,2,B,0051,,SER,OG,3.04,119.4,2.42,False,False,SS,OH,OH,False,False,SS,False,-1
+1kb5,1,L,0094,,THR,OG1,2,B,0056,,GLU,OE1,2.46,164.0,1.49,False,False,SS,OH,O-,True,False,SS,False,-1
+1kb5,1,L,0094,,THR,N,2,B,0056,,GLU,OE2,2.4,150.9,1.47,True,False,MS,mc N,O-,True,False,MS,False,-1
+1kb5,2,B,0059,,SER,N,1,H,0057,,ILE,O,3.12,122.5,2.47,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1kb5,1,H,0057,,ILE,N,2,B,0059,,SER,O,2.75,146.9,1.86,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ao7,1,D,0001,,LYS,N,2,A,0058,,GLU,OE2,3.09,135.0,2.29,True,False,MS,mc N,O-,True,False,MS,False,-1
+1ao7,2,A,0065,,ARG,NE,1,D,0099,,ASP,OD1,2.85,155.5,1.91,False,False,SS,N+,O-,True,True,SS,False,-1
+1ao7,2,A,0065,,ARG,NH2,1,D,0098,,THR,OG1,2.94,131.8,2.18,False,False,SS,N+,OH,True,False,SS,False,-1
+1ao7,2,A,0065,,ARG,NH2,1,D,0099,,ASP,OD1,3.13,138.4,2.32,False,False,SS,N+,O-,True,True,SS,False,-1
+1ao7,1,E,0101,,GLY,N,2,A,0150,,ALA,O,2.98,146.5,2.1,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ao7,2,A,0155,,GLN,NE2,1,E,0101,,GLY,O,2.66,126.4,1.94,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ao7,1,D,0068,,LYS,NZ,2,A,0163,,THR,OG1,3.39,146.4,2.5,False,False,SS,N+,OH,True,False,SS,False,-1
+1ao7,1,D,0068,,LYS,NZ,2,A,0166,,GLU,OE1,2.92,171.2,1.91,False,False,SS,N+,O-,True,True,SS,False,-1
+1ao7,1,D,0030,,GLN,NE2,2,C,0002,,LEU,O,3.13,157.0,2.19,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ao7,1,D,0100,,SER,N,2,C,0004,,GLY,O,2.89,137.9,2.07,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ao7,1,D,0100,,SER,OG,2,C,0004,,GLY,O,3.1,165.1,2.12,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ao7,2,C,0005,,TYR,OH,1,D,0031,,SER,OG,2.54,131.2,1.77,False,False,SS,OH,OH,False,False,SS,False,-1
+1ao7,1,D,0031,,SER,OG,2,C,0005,,TYR,OH,2.54,138.4,1.71,False,False,SS,OH,OH,False,False,SS,False,-1
+1ao7,2,C,0008,,TYR,N,1,E,0098,,LEU,O,3.29,153.1,2.36,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ao7,2,C,0008,,TYR,OH,1,E,0030,,GLU,OE1,3.35,146.4,2.47,False,False,SS,OH,O-,True,False,SS,False,-1
+1brs,1,A,0027,,LYS,NZ,2,D,0042,,THR,OG1,2.95,149.6,2.03,False,False,SS,N+,OH,True,False,SS,False,-1
+1brs,1,A,0059,,ARG,N,2,D,0035,,ASP,OD1,2.88,154.0,1.94,True,False,MS,mc N,O-,True,False,MS,False,-1
+1brs,1,A,0059,,ARG,NH2,2,D,0076,,GLU,OE1,2.98,149.7,2.07,False,False,SS,N+,O-,True,True,SS,False,-1
+1brs,1,A,0060,,GLU,N,2,D,0035,,ASP,OD2,3.38,157.4,2.43,True,False,MS,mc N,O-,True,False,MS,False,-1
+1brs,2,D,0034,,LEU,N,1,A,0060,,GLU,OE2,2.84,166.1,1.85,True,False,MS,mc N,O-,True,False,MS,False,-1
+1brs,2,D,0029,,TYR,OH,1,A,0083,,ARG,O,2.65,151.0,1.73,False,True,MS,OH,mc O,False,False,SM,False,-1
+1brs,1,A,0083,,ARG,NH1,2,D,0039,,ASP,OD1,2.89,134.1,2.11,False,False,SS,N+,O-,True,True,SS,False,-1
+1brs,1,A,0083,,ARG,NH1,2,D,0043,,GLY,O,3.07,159.8,2.11,False,True,MS,N+,mc O,True,False,SM,False,-1
+1brs,1,A,0083,,ARG,NH2,2,D,0039,,ASP,OD1,2.5,157.6,1.54,False,False,SS,N+,O-,True,True,SS,False,-1
+1brs,1,A,0087,,ARG,NH2,2,D,0039,,ASP,OD2,2.93,167.2,1.94,False,False,SS,N+,O-,True,True,SS,False,-1
+1brs,2,D,0033,,ASN,ND2,1,A,0102,,HIS,O,3.22,161.8,2.26,False,True,MS,amide,mc O,False,False,SM,False,-1
+1brs,2,D,0031,,GLY,N,1,A,0102,,HIS,ND1,3.03,154.8,2.1,True,False,MS,mc N,other,False,False,MS,False,-1
+1brs,1,A,0102,,HIS,NE2,2,D,0039,,ASP,OD2,2.81,171.3,1.81,False,False,SS,other,O-,True,False,SS,False,-1
+1dfj,1,E,0011,,GLN,NE2,2,I,0456,,SER,O,3.28,174.0,2.29,False,True,MS,amide,mc O,False,False,SM,False,-1
+1dfj,2,I,0453,,ARG,NH1,1,E,0038,,ASP,OD1,2.82,107.3,2.35,False,False,SS,N+,O-,True,True,SS,False,-1
+1dfj,2,I,0404,,CYS,SG,1,E,0066,,LYS,O,2.82,121.1,1.9,False,True,MS,other,mc O,False,False,SM,False,-1
+1dfj,1,E,0067,,ASN,ND2,2,I,0405,,VAL,O,3.09,151.8,2.17,False,True,MS,amide,mc O,False,False,SM,False,-1
+1dfj,1,E,0071,,ASN,ND2,2,I,0433,,TYR,OH,2.72,147.8,1.82,False,False,SS,amide,OH,False,False,SS,False,-1
+1dfj,1,E,0089,,SER,OG,2,I,0202,,GLU,OE1,3.11,150.3,2.2,False,False,SS,OH,O-,True,False,SS,False,-1
+1dfj,2,I,0433,,TYR,OH,1,E,0111,,GLU,OE1,3.15,142.9,2.3,False,False,SS,OH,O-,True,False,SS,False,-1
+1dhk,1,A,0101,,HIS,NE2,2,B,0186,,TYR,OH,3.21,158.5,2.25,False,False,SS,other,OH,False,False,SS,False,-1
+1dhk,1,A,0151,,TYR,OH,2,B,0038,,ASP,OD1,2.6,164.6,1.62,False,False,SS,OH,O-,True,False,SS,False,-1
+1dhk,2,B,0186,,TYR,OH,1,A,0197,,ASP,OD2,2.59,126.1,1.87,False,False,SS,OH,O-,True,False,SS,False,-1
+1dhk,1,A,0200,,LYS,NZ,2,B,0038,,ASP,O,2.77,149.2,1.85,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dhk,2,B,0037,,TYR,OH,1,A,0233,,GLU,OE2,2.65,169.8,1.66,False,False,SS,OH,O-,True,False,SS,False,-1
+1dhk,2,B,0040,,MET,N,1,A,0240,,GLU,OE2,3.0,161.1,2.03,True,False,MS,mc N,O-,True,False,MS,False,-1
+1dhk,1,A,0298,,ASN,ND2,2,B,0037,,TYR,OH,3.02,163.3,2.05,False,False,SS,amide,OH,False,False,SS,False,-1
+1dhk,2,B,0190,,TYR,OH,1,A,0300,,ASP,O,2.82,170.5,1.83,False,True,MS,OH,mc O,False,False,SM,False,-1
+1dhk,2,B,0189,,SER,OG,1,A,0300,,ASP,OD2,2.79,175.2,1.79,False,False,SS,OH,O-,True,False,SS,False,-1
+1dhk,1,A,0311,,SER,N,2,B,0035,,ASN,OD1,2.66,143.8,1.79,True,False,MS,mc N,amide,False,False,MS,False,-1
+1dhk,1,A,0311,,SER,OG,2,B,0035,,ASN,OD1,3.19,175.7,2.19,False,False,SS,OH,amide,False,False,SS,False,-1
+1dhk,2,B,0073,,HIS,N,1,A,0352,,GLU,OE1,2.78,143.9,1.91,True,False,MS,mc N,O-,True,False,MS,False,-1
+1fss,1,A,0070,,TYR,OH,2,B,0034,,VAL,O,3.18,174.3,2.19,False,True,MS,OH,mc O,False,False,SM,False,-1
+1fss,1,A,0071,,VAL,N,2,B,0008,,THR,O,2.86,157.1,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fss,2,B,0037,,ARG,NH1,1,A,0073,,GLU,O,2.77,139.9,1.93,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fss,2,B,0037,,ARG,NH2,1,A,0073,,GLU,O,2.74,141.7,1.88,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fss,2,B,0008,,THR,OG1,1,A,0276,,ASP,OD1,2.6,117.2,1.99,False,False,SS,OH,O-,True,False,SS,False,-1
+1fss,2,B,0032,,LYS,N,1,A,0334,,TYR,O,2.63,130.1,1.87,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1fss,1,A,0341,,LYS,NZ,2,B,0061,,TYR,OH,3.01,125.7,2.3,False,False,SS,N+,OH,True,False,SS,False,-1
+1gla,1,G,0479,,ARG,NH1,2,F,0038,,ASP,OD1,3.25,147.3,2.37,False,False,SS,N+,O-,True,True,SS,False,-1
+1gla,1,G,0479,,ARG,NH2,2,F,0038,,ASP,OD1,3.15,153.4,2.23,False,False,SS,N+,O-,True,True,SS,False,-1
+1gla,1,G,0402,,ARG,NH1,2,F,0043,,GLU,OE1,3.08,138.2,2.26,False,False,SS,N+,O-,True,True,SS,False,-1
+1gla,1,G,0402,,ARG,NH2,2,F,0043,,GLU,OE1,2.81,154.6,1.88,False,False,SS,N+,O-,True,True,SS,False,-1
+1udi,2,I,0023,,LEU,N,1,E,0087,,GLN,OE1,2.77,172.0,1.78,True,False,MS,mc N,amide,False,False,MS,False,-1
+1udi,1,E,0087,,GLN,NE2,2,I,0023,,LEU,O,2.98,144.8,2.11,False,True,MS,amide,mc O,False,False,SM,False,-1
+1udi,1,E,0091,,HIS,NE2,2,I,0021,,SER,OG,3.0,163.3,2.03,False,False,SS,other,OH,False,False,SS,False,-1
+1udi,2,I,0021,,SER,OG,1,E,0091,,HIS,NE2,3.0,160.6,2.04,False,False,SS,OH,other,False,False,SS,False,-1
+1udi,1,E,0095,,GLN,NE2,2,I,0019,,GLN,O,3.13,164.1,2.16,False,True,MS,amide,mc O,False,False,SM,False,-1
+1udi,1,E,0112,,SER,N,2,I,0020,,GLU,OE1,3.07,160.8,2.11,True,False,MS,mc N,O-,True,False,MS,False,-1
+1udi,1,E,0112,,SER,OG,2,I,0020,,GLU,OE2,2.71,169.4,1.72,False,False,SS,OH,O-,True,False,SS,False,-1
+1udi,1,E,0114,,ARG,NH2,2,I,0054,,ASN,OD1,3.05,116.3,2.47,False,False,SS,N+,amide,True,False,SS,False,-1
+1udi,2,I,0065,,TYR,OH,1,E,0157,,ALA,O,2.76,159.7,1.8,False,True,MS,OH,mc O,False,False,SM,False,-1
+1udi,1,E,0190,,THR,N,2,I,0028,,GLU,OE2,3.13,157.2,2.18,True,False,MS,mc N,O-,True,False,MS,False,-1
+1udi,2,I,0073,,GLN,NE2,1,E,0213,,PRO,O,2.84,165.3,1.86,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ydr,1,E,0083,,LYS,NZ,2,I,0024,,ASP,OD2,3.38,159.3,2.41,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,1,E,0133,,ARG,NH1,2,I,0016,,THR,O,2.69,145.7,1.81,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ydr,1,E,0168,,LYS,NZ,2,I,0019,,ARG,O,2.88,125.7,2.17,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ydr,2,I,0019,,ARG,NH2,1,E,0170,,GLU,OE1,3.13,165.7,2.15,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0019,,ARG,N,1,E,0170,,GLU,OE2,2.7,166.3,1.72,True,False,MS,mc N,O-,True,False,MS,False,-1
+1ydr,2,I,0019,,ARG,NE,1,E,0170,,GLU,OE2,2.92,174.4,1.92,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0022,,ILE,N,1,E,0200,,GLY,O,2.82,156.6,1.87,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ydr,2,I,0015,,ARG,NH1,1,E,0203,,GLU,OE1,2.6,94.6,2.32,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0015,,ARG,NH1,1,E,0203,,GLU,OE2,2.7,157.7,1.75,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0019,,ARG,NH1,1,E,0230,,GLU,OE1,3.05,152.9,2.12,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0019,,ARG,NH2,1,E,0230,,GLU,OE1,3.24,142.8,2.38,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0014,,GLY,N,1,E,0241,,ASP,OD1,2.57,150.0,1.66,True,False,MS,mc N,O-,True,False,MS,False,-1
+1ydr,2,I,0018,,ARG,NH1,1,E,0328,,ASP,OD2,3.03,126.9,2.33,False,False,SS,N+,O-,True,True,SS,False,-1
+1ydr,2,I,0018,,ARG,NH2,1,E,0328,,ASP,OD2,2.89,130.6,2.14,False,False,SS,N+,O-,True,True,SS,False,-1
+2pcc,2,B,0087,,LYS,NZ,1,A,0032,,GLU,O,3.28,151.4,2.35,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tx4,1,B,0063,,GLN,NE2,2,A,0085,,ARG,O,2.87,167.6,1.88,False,True,MS,amide,mc O,False,False,SM,False,-1
+1tx4,1,B,0014,,GLY,N,2,A,0087,,SER,OG,2.84,177.4,1.84,True,False,MS,mc N,OH,False,False,MS,False,-1
+1tx4,1,B,0094,,ASN,ND2,2,A,0088,,ALA,O,3.09,155.0,2.16,False,True,MS,amide,mc O,False,False,SM,False,-1
+1tx4,2,A,0089,,ASN,ND2,1,B,0097,,GLU,OE1,3.07,135.5,2.28,False,False,SS,amide,O-,True,False,SS,False,-1
+1tx4,2,A,0090,,THR,N,1,B,0094,,ASN,OD1,2.97,161.3,2.0,True,False,MS,mc N,amide,False,False,MS,False,-1
+1tx4,2,A,0090,,THR,OG1,1,B,0094,,ASN,OD1,2.98,166.0,2.0,False,False,SS,OH,amide,False,False,SS,False,-1
+1tx4,2,A,0122,,LYS,NZ,1,B,0065,,ASP,OD2,2.7,166.4,1.7,False,False,SS,N+,O-,True,True,SS,False,-1
+1tx4,2,A,0126,,ARG,NH1,1,B,0065,,ASP,OD1,2.82,136.6,2.01,False,False,SS,N+,O-,True,True,SS,False,-1
+1tx4,2,A,0194,,ASN,ND2,1,B,0034,,TYR,O,2.8,149.0,1.9,False,True,MS,amide,mc O,False,False,SM,False,-1
+1tx4,1,B,0066,,TYR,OH,2,A,0197,,VAL,O,2.63,145.6,1.74,False,True,MS,OH,mc O,False,False,SM,False,-1
+1tx4,2,A,0202,,ASN,ND2,1,B,0065,,ASP,OD1,2.83,167.1,1.85,False,False,SS,amide,O-,True,False,SS,False,-1
+1tx4,2,A,0220,,ASN,ND2,1,B,0066,,TYR,OH,3.03,163.7,2.05,False,False,SS,amide,OH,False,False,SS,False,-1
+1gua,2,B,0084,,LYS,NZ,1,A,0031,,GLU,OE2,3.23,139.6,2.39,False,False,SS,N+,O-,True,True,SS,False,-1
+1gua,2,B,0069,,VAL,N,1,A,0037,,GLU,O,3.1,137.6,2.29,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1gua,2,B,0059,,ARG,NH2,1,A,0037,,GLU,OE1,3.14,162.0,2.17,False,False,SS,N+,O-,True,True,SS,False,-1
+1gua,2,B,0059,,ARG,NE,1,A,0037,,GLU,OE2,2.88,152.6,1.96,False,False,SS,N+,O-,True,True,SS,False,-1
+1gua,2,B,0068,,THR,OG1,1,A,0038,,ASP,OD1,2.78,164.1,1.81,False,False,SS,OH,O-,True,False,SS,False,-1
+1gua,2,B,0089,,ARG,NH2,1,A,0038,,ASP,OD1,2.9,167.8,1.91,False,False,SS,N+,O-,True,True,SS,False,-1
+1gua,1,A,0039,,SER,N,2,B,0067,,ARG,O,3.01,157.0,2.07,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1gua,2,B,0089,,ARG,NE,1,A,0039,,SER,O,3.21,146.5,2.33,False,True,MS,N+,mc O,True,False,SM,False,-1
+1gua,2,B,0089,,ARG,NH2,1,A,0039,,SER,O,3.01,155.0,2.08,False,True,MS,N+,mc O,True,False,SM,False,-1
+1gua,1,A,0041,,ARG,N,2,B,0066,,GLN,OE1,3.16,146.6,2.28,True,False,MS,mc N,amide,False,False,MS,False,-1
+1gua,1,A,0041,,ARG,NE,2,B,0064,,ASN,O,2.68,145.8,1.8,False,True,MS,N+,mc O,True,False,SM,False,-1
+1gua,1,A,0041,,ARG,NH2,2,B,0064,,ASN,OD1,2.54,130.1,1.77,False,False,SS,N+,amide,True,False,SS,False,-1
+1a2k,2,B,0041,,TRP,NE1,1,C,0072,,PHE,O,2.92,125.3,2.22,False,True,MS,other,mc O,False,False,SM,False,-1
+1a2k,1,C,0076,,ARG,NH1,2,B,0042,,GLU,OE1,2.66,153.1,1.73,False,False,SS,N+,O-,True,True,SS,False,-1
+1a2k,1,C,0076,,ARG,NH2,2,B,0042,,GLU,OE2,2.73,158.4,1.77,False,False,SS,N+,O-,True,True,SS,False,-1
+1a2k,1,C,0071,,LYS,NZ,2,B,0092,,ASP,OD2,3.31,163.4,2.32,False,False,SS,N+,O-,True,True,SS,False,-1
+1a2k,1,C,0071,,LYS,NZ,2,B,0094,,ASP,OD2,2.76,166.7,1.76,False,False,SS,N+,O-,True,True,SS,False,-1
+1a2k,1,C,0076,,ARG,NH2,2,B,0121,,LEU,O,2.96,121.6,2.31,False,True,MS,N+,mc O,True,False,SM,False,-1
+1a2k,1,C,0076,,ARG,NE,2,B,0123,,LEU,O,2.74,137.3,1.92,False,True,MS,N+,mc O,True,False,SM,False,-1
+1a2k,2,B,0124,,HIS,N,1,C,0042,,THR,O,3.04,154.8,2.11,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1a2k,1,C,0078,,GLY,N,2,B,0125,,ASN,OD1,2.82,174.9,1.82,True,False,MS,mc N,amide,False,False,MS,False,-1
+1a2k,1,C,0042,,THR,OG1,2,B,0126,,PHE,O,3.35,166.2,2.37,False,True,MS,OH,mc O,False,False,SM,False,-1
+1efu,1,A,0019,,HIS,NE2,2,B,0126,,GLY,O,2.71,128.8,1.97,False,True,MS,other,mc O,False,False,SM,False,-1
+1efu,2,B,0051,,LYS,NZ,1,A,0021,,ASP,OD2,2.8,154.9,1.84,False,False,SS,N+,O-,True,True,SS,False,-1
+1efu,1,A,0037,,LYS,NZ,2,B,0282,,SER,OG,2.79,151.5,1.86,False,False,SS,N+,OH,True,False,SS,False,-1
+1efu,1,A,0085,,ALA,N,2,B,0080,,ASP,OD2,2.99,160.8,2.02,True,False,MS,mc N,O-,True,False,MS,False,-1
+1efu,2,B,0020,,MET,N,1,A,0108,,THR,O,2.97,161.1,2.0,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1efu,2,B,0019,,MET,N,1,A,0109,,ASP,O,2.85,162.7,1.88,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1efu,2,B,0012,,ARG,NH1,1,A,0111,,PRO,O,3.29,147.5,2.41,False,True,MS,N+,mc O,True,False,SM,False,-1
+1efu,2,B,0012,,ARG,NH2,1,A,0111,,PRO,O,3.36,144.9,2.49,False,True,MS,N+,mc O,True,False,SM,False,-1
+1efu,1,A,0114,,GLN,NE2,2,B,0125,,ILE,O,2.82,174.1,1.83,False,True,MS,amide,mc O,False,False,SM,False,-1
+1efu,2,B,0012,,ARG,NH1,1,A,0152,,GLU,OE1,2.65,121.7,1.98,False,False,SS,N+,O-,True,True,SS,False,-1
+1efu,2,B,0147,,HIS,NE2,1,A,0354,,ASP,OD2,2.75,148.5,1.85,False,False,SS,other,O-,True,False,SS,False,-1
+1aip,2,G,0050,,LYS,NZ,1,E,0021,,ASP,OD2,3.29,136.2,2.49,False,False,SS,N+,O-,True,True,SS,False,-1
+1aip,1,E,0086,,ALA,N,2,G,0081,,ASP,OD2,3.15,152.3,2.23,True,False,MS,mc N,O-,True,False,MS,False,-1
+1aip,2,G,0019,,MET,N,1,E,0109,,ALA,O,2.91,164.1,1.94,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1aip,2,G,0011,,ARG,NH2,1,E,0110,,ASP,O,2.9,112.7,2.36,False,True,MS,N+,mc O,True,False,SM,False,-1
+1aip,2,G,0018,,MET,N,1,E,0110,,ASP,O,3.17,176.5,2.17,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1aip,2,G,0086,,ASN,ND2,1,E,0118,,GLU,OE1,3.3,139.6,2.48,False,False,SS,amide,O-,True,False,SS,False,-1
+1aip,2,G,0022,,LYS,NZ,1,E,0142,,ASP,OD1,3.27,167.2,2.28,False,False,SS,N+,O-,True,True,SS,False,-1
+1gg2,2,B,0052,,ARG,NH1,1,A,0020,,ASP,OD1,2.77,129.8,2.03,False,False,SS,N+,O-,True,True,SS,False,-1
+1gg2,1,A,0184,,ILE,N,2,B,0117,,LEU,O,2.89,175.3,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1gg2,2,B,0099,,TRP,NE1,1,A,0186,,GLU,OE1,3.05,160.0,2.1,False,False,SS,other,O-,True,False,SS,False,-1
+1gg2,2,B,0145,,TYR,N,1,A,0204,,GLN,OE1,2.74,127.6,2.01,True,False,MS,mc N,amide,False,False,MS,False,-1
+1gg2,1,A,0204,,GLN,NE2,2,B,0119,,ASN,OD1,3.05,165.9,2.07,False,False,SS,amide,amide,False,False,SS,False,-1
+1gg2,1,A,0207,,GLU,N,2,B,0186,,ASP,OD2,2.94,144.7,2.07,True,False,MS,mc N,O-,True,False,MS,False,-1
+1gg2,1,A,0210,,LYS,NZ,2,B,0228,,ASP,OD2,2.99,160.6,2.01,False,False,SS,N+,O-,True,True,SS,False,-1
+1gg2,1,A,0210,,LYS,NZ,2,B,0230,,ASN,OD1,2.95,162.0,1.97,False,False,SS,N+,amide,True,False,SS,False,-1
+1gg2,2,B,0057,,LYS,NZ,1,A,0213,,HIS,O,3.05,127.7,2.32,False,True,MS,N+,mc O,True,False,SM,False,-1
+1gg2,1,A,0213,,HIS,ND1,2,B,0059,,TYR,OH,3.0,130.6,2.25,False,False,SS,other,OH,False,False,SS,False,-1
+1gg2,2,B,0059,,TYR,OH,1,A,0213,,HIS,ND1,3.0,154.9,2.07,False,False,SS,OH,other,False,False,SS,False,-1
+1gg2,1,A,0214,,CYS,SG,2,B,0059,,TYR,OH,3.53,171.4,2.21,False,False,SS,other,OH,False,False,SS,False,-1
+1gg2,2,B,0057,,LYS,NZ,1,A,0216,,GLU,OE1,2.98,124.0,2.3,False,False,SS,N+,O-,True,True,SS,False,-1
+1got,1,A,0011,,HIS,NE2,2,B,0090,,VAL,O,2.92,130.2,2.17,False,True,MS,other,mc O,False,False,SM,False,-1
+1got,2,B,0089,,LYS,N,1,A,0012,,SER,OG,2.93,172.7,1.93,True,False,MS,mc N,OH,False,False,MS,False,-1
+1got,2,B,0089,,LYS,NZ,1,A,0016,,GLU,OE2,2.93,156.8,1.97,False,False,SS,N+,O-,True,True,SS,False,-1
+1got,2,B,0078,,LYS,NZ,1,A,0022,,ASP,OD2,2.95,112.0,2.42,False,False,SS,N+,O-,True,True,SS,False,-1
+1got,2,B,0119,,ASN,ND2,1,A,0178,,THR,OG1,2.86,138.4,2.03,False,False,SS,amide,OH,False,False,SS,False,-1
+1got,1,A,0180,,ILE,N,2,B,0117,,LEU,O,2.95,146.7,2.06,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1got,2,B,0099,,TRP,NE1,1,A,0182,,GLU,OE1,3.02,152.7,2.1,False,False,SS,other,O-,True,False,SS,False,-1
+1got,1,A,0193,,ARG,NH1,2,B,0098,,SER,OG,3.46,163.2,2.49,False,False,SS,N+,OH,True,False,SS,False,-1
+1got,2,B,0119,,ASN,ND2,1,A,0199,,GLY,O,3.23,130.6,2.49,False,True,MS,amide,mc O,False,False,SM,False,-1
+1got,2,B,0145,,TYR,N,1,A,0200,,GLN,OE1,2.87,138.4,2.04,True,False,MS,mc N,amide,False,False,MS,False,-1
+1got,1,A,0200,,GLN,NE2,2,B,0119,,ASN,OD1,3.07,149.6,2.17,False,False,SS,amide,amide,False,False,SS,False,-1
+1got,1,A,0201,,ARG,N,2,B,0143,,THR,O,2.83,163.6,1.85,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1got,1,A,0201,,ARG,NE,2,B,0143,,THR,OG1,3.26,151.3,2.35,False,False,SS,N+,OH,True,False,SS,False,-1
+1got,1,A,0203,,GLU,N,2,B,0186,,ASP,OD2,2.89,166.1,1.91,True,False,MS,mc N,O-,True,False,MS,False,-1
+1got,1,A,0206,,LYS,NZ,2,B,0228,,ASP,OD2,3.01,152.6,2.07,False,False,SS,N+,O-,True,True,SS,False,-1
+1got,1,A,0206,,LYS,NZ,2,B,0230,,ASN,OD1,2.93,152.3,1.99,False,False,SS,N+,amide,True,False,SS,False,-1
+1got,2,B,0075,,GLN,NE2,1,A,0210,,CYS,SG,3.36,167.6,2.38,False,False,SS,amide,other,False,False,SS,False,-1
+1got,2,B,0057,,LYS,NZ,1,A,0212,,GLU,OE1,2.59,159.3,1.61,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,1,B,0008,,ARG,NH2,2,P,0062,,LYS,O,2.82,102.9,2.43,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,2,P,0200,,ASN,N,1,B,0044,,GLN,OE1,2.8,155.2,1.86,True,False,MS,mc N,amide,False,False,MS,False,-1
+2trc,1,B,0044,,GLN,NE2,2,P,0200,,ASN,O,2.89,151.4,1.97,False,True,MS,amide,mc O,False,False,SM,False,-1
+2trc,1,B,0046,,ARG,NE,2,P,0223,,GLU,OE1,2.87,141.4,2.02,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,1,B,0046,,ARG,NH2,2,P,0223,,GLU,OE1,2.72,147.9,1.82,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,1,B,0047,,THR,N,2,P,0223,,GLU,O,2.76,165.8,1.78,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2trc,1,B,0047,,THR,OG1,2,P,0223,,GLU,O,3.12,144.6,2.25,False,True,MS,OH,mc O,False,False,SM,False,-1
+2trc,1,B,0057,,LYS,NZ,2,P,0019,,HIS,O,2.79,156.6,1.83,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,1,B,0057,,LYS,NZ,2,P,0028,,ASP,OD2,2.71,126.9,1.98,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,1,B,0059,,TYR,OH,2,P,0028,,ASP,OD2,2.62,162.6,1.65,False,False,SS,OH,O-,True,False,SS,False,-1
+2trc,2,P,0094,,ARG,NE,1,B,0075,,GLN,O,2.9,121.7,2.25,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,2,P,0094,,ARG,NH2,1,B,0098,,SER,OG,2.94,153.5,2.01,False,False,SS,N+,OH,True,False,SS,False,-1
+2trc,1,B,0099,,TRP,NE1,2,P,0085,,GLU,OE1,3.04,151.2,2.13,False,False,SS,other,O-,True,False,SS,False,-1
+2trc,1,B,0145,,TYR,N,2,P,0077,,TYR,OH,3.28,145.9,2.4,True,False,MS,mc N,OH,False,False,MS,False,-1
+2trc,2,P,0070,,ARG,NE,1,B,0186,,ASP,OD1,2.7,111.0,2.18,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,2,P,0071,,LYS,N,1,B,0186,,ASP,OD2,3.09,141.1,2.25,True,False,MS,mc N,O-,True,False,MS,False,-1
+2trc,2,P,0067,,ARG,NH1,1,B,0204,,CYS,O,2.99,144.3,2.12,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,2,P,0067,,ARG,NH2,1,B,0204,,CYS,O,2.92,148.4,2.03,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,2,P,0069,,SER,OG,1,B,0204,,CYS,O,3.24,131.6,2.49,False,True,MS,OH,mc O,False,False,SM,False,-1
+2trc,2,P,0067,,ARG,NE,1,B,0226,,GLU,O,3.16,143.5,2.3,False,True,MS,N+,mc O,True,False,SM,False,-1
+2trc,2,P,0067,,ARG,NH2,1,B,0228,,ASP,OD1,2.52,109.5,2.01,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,2,P,0069,,SER,OG,1,B,0228,,ASP,OD1,3.34,162.8,2.37,False,False,SS,OH,O-,True,False,SS,False,-1
+2trc,2,P,0071,,LYS,NZ,1,B,0228,,ASP,OD2,2.65,114.9,2.06,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,2,P,0023,,LYS,NZ,1,B,0230,,ASN,OD1,2.74,109.8,2.23,False,False,SS,N+,amide,True,False,SS,False,-1
+2trc,2,P,0017,,ALA,N,1,B,0246,,ASP,OD1,2.9,143.2,2.03,True,False,MS,mc N,O-,True,False,MS,False,-1
+2trc,2,P,0023,,LYS,NZ,1,B,0246,,ASP,OD2,2.82,110.1,2.3,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,1,B,0274,,THR,OG1,2,P,0020,,THR,OG1,2.5,178.9,1.5,False,False,SS,OH,OH,False,False,SS,False,-1
+2trc,2,P,0020,,THR,OG1,1,B,0274,,THR,OG1,2.5,179.5,1.5,False,False,SS,OH,OH,False,False,SS,False,-1
+2trc,2,P,0019,,HIS,N,1,B,0290,,ASP,OD1,2.77,158.5,1.81,True,False,MS,mc N,O-,True,False,MS,False,-1
+2trc,2,P,0020,,THR,N,1,B,0290,,ASP,OD1,2.98,145.9,2.1,True,False,MS,mc N,O-,True,False,MS,False,-1
+2trc,2,P,0020,,THR,OG1,1,B,0290,,ASP,OD1,3.17,166.7,2.18,False,False,SS,OH,O-,True,False,SS,False,-1
+2trc,2,P,0018,,THR,N,1,B,0290,,ASP,OD2,2.96,157.7,2.01,True,False,MS,mc N,O-,True,False,MS,False,-1
+2trc,2,P,0019,,HIS,ND1,1,B,0290,,ASP,OD2,2.87,159.0,1.91,False,False,SS,other,O-,True,False,SS,False,-1
+2trc,1,B,0304,,ARG,NH2,2,P,0196,,GLU,OE1,2.73,138.8,1.9,False,False,SS,N+,O-,True,True,SS,False,-1
+2trc,2,P,0193,,LYS,NZ,1,B,0311,,HIS,O,2.66,161.4,1.68,False,True,MS,N+,mc O,True,False,SM,False,-1
+1agr,2,E,0166,,ARG,NH2,1,A,0116,,GLU,OE1,3.19,134.3,2.41,False,False,SS,N+,O-,True,True,SS,False,-1
+1agr,1,A,0180,,LYS,NZ,2,E,0128,,ASN,O,3.24,133.0,2.46,False,True,MS,N+,mc O,True,False,SM,False,-1
+1agr,1,A,0180,,LYS,NZ,2,E,0128,,ASN,OD1,2.65,171.7,1.65,False,False,SS,N+,amide,True,False,SS,False,-1
+1agr,1,A,0182,,THR,N,2,E,0163,,ASP,OD2,2.76,166.3,1.78,True,False,MS,mc N,O-,True,False,MS,False,-1
+1agr,2,E,0088,,ASN,ND2,1,A,0182,,THR,OG1,3.14,168.9,2.15,False,False,SS,amide,OH,False,False,SS,False,-1
+1agr,1,A,0184,,ILE,N,2,E,0083,,GLU,O,2.78,136.2,1.97,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1agr,2,E,0128,,ASN,ND2,1,A,0204,,GLN,OE1,3.04,165.4,2.06,False,False,SS,amide,amide,False,False,SS,False,-1
+1agr,2,E,0128,,ASN,ND2,1,A,0207,,GLU,OE2,3.18,147.8,2.29,False,False,SS,amide,O-,True,False,SS,False,-1
+1agr,1,A,0210,,LYS,NZ,2,E,0084,,TYR,O,2.89,135.2,2.08,False,True,MS,N+,mc O,True,False,SM,False,-1
+1agr,1,A,0210,,LYS,NZ,2,E,0087,,GLU,OE2,2.86,129.3,2.11,False,False,SS,N+,O-,True,True,SS,False,-1
+1agr,2,E,0131,,SER,N,1,A,0235,,ALA,O,3.13,128.1,2.41,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1agr,2,E,0134,,ARG,NH1,1,A,0236,,GLU,O,2.99,136.1,2.19,False,True,MS,N+,mc O,True,False,SM,False,-1
+1agr,2,E,0134,,ARG,NH2,1,A,0236,,GLU,O,2.92,139.4,2.08,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,2,B,0288,,LYS,NZ,1,A,0040,,GLU,O,2.35,136.9,1.51,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,2,B,0266,,LYS,NZ,1,A,0042,,GLU,O,2.7,140.9,1.84,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0044,,VAL,N,2,B,0295,,GLU,OE1,3.12,156.8,2.18,True,False,MS,mc N,O-,True,False,MS,False,-1
+1fin,2,B,0266,,LYS,NZ,1,A,0044,,VAL,O,2.72,148.8,1.8,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0046,,SER,OG,2,B,0266,,LYS,O,3.14,166.5,2.16,False,True,MS,OH,mc O,False,False,SM,False,-1
+1fin,1,A,0056,,LYS,NZ,2,B,0303,,THR,O,2.71,120.7,2.05,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0056,,LYS,NZ,2,B,0305,,ASP,OD1,3.03,141.3,2.17,False,False,SS,N+,O-,True,True,SS,False,-1
+1fin,2,B,0185,,TYR,OH,1,A,0057,,GLU,OE1,2.54,170.5,1.54,False,False,SS,OH,O-,True,False,SS,False,-1
+1fin,1,A,0071,,HIS,NE2,2,B,0296,,HIS,ND1,2.64,111.1,2.11,False,False,SS,other,other,False,False,SS,False,-1
+1fin,1,A,0122,,ARG,NH1,2,B,0307,,ALA,O,3.23,144.4,2.37,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0122,,ARG,NH2,2,B,0307,,ALA,O,3.15,149.3,2.25,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0150,,ARG,NH1,2,B,0269,,GLU,O,2.92,165.6,1.94,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0150,,ARG,NH2,2,B,0270,,ILE,O,3.18,134.6,2.4,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fin,1,A,0156,,VAL,N,2,B,0173,,ASN,OD1,3.38,156.3,2.44,True,False,MS,mc N,amide,False,False,MS,False,-1
+1fin,1,A,0276,,SER,OG,2,B,0177,,ASP,OD2,2.75,164.9,1.78,False,False,SS,OH,O-,True,False,SS,False,-1
+1fin,1,A,0278,,LYS,N,2,B,0178,,TYR,OH,2.92,170.8,1.93,True,False,MS,mc N,OH,False,False,MS,False,-1
+1fin,1,A,0278,,LYS,NZ,2,B,0181,,ASP,OD2,3.03,127.0,2.31,False,False,SS,N+,O-,True,True,SS,False,-1
+1a0o,2,C,0106,,TYR,OH,1,D,0178,,GLU,OE2,2.37,169.5,1.38,False,False,SS,OH,O-,True,False,SS,False,-1
+1a0o,2,C,0126,,LYS,NZ,1,D,0216,,ILE,O,3.13,134.8,2.33,False,True,MS,N+,mc O,True,False,SM,False,-1
+1fc2,1,C,0130,,ASN,ND2,2,D,0434,,ASN,OD1,2.9,159.3,1.94,False,False,SS,amide,amide,False,False,SS,False,-1
+1fc2,2,D,0311,,GLN,NE2,1,C,0147,,ASN,OD1,2.75,152.2,1.83,False,False,SS,amide,amide,False,False,SS,False,-1
+1igc,1,A,0038,,TYR,OH,2,H,0126,,PRO,O,2.96,145.0,2.08,False,True,MS,OH,mc O,False,False,SM,False,-1
+1igc,2,H,0128,,VAL,N,1,A,0042,,ASN,OD1,3.02,164.6,2.05,True,False,MS,mc N,amide,False,False,MS,False,-1
+1igc,2,H,0129,,TYR,OH,1,A,0041,,ASP,O,2.76,134.9,1.96,False,True,MS,OH,mc O,False,False,SM,False,-1
+1igc,1,A,0022,,THR,OG1,2,H,0209,,SER,O,2.76,159.4,1.8,False,True,MS,OH,mc O,False,False,SM,False,-1
+1igc,1,A,0022,,THR,OG1,2,H,0210,,SER,OG,2.98,179.6,1.98,False,False,SS,OH,OH,False,False,SS,False,-1
+1igc,2,H,0211,,THR,OG1,1,A,0021,,THR,OG1,2.64,169.2,1.65,False,False,SS,OH,OH,False,False,SS,False,-1
+1igc,1,A,0021,,THR,OG1,2,H,0211,,THR,OG1,2.64,141.0,1.78,False,False,SS,OH,OH,False,False,SS,False,-1
+1igc,2,H,0212,,LYS,N,1,A,0020,,GLU,O,3.28,156.8,2.33,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1igc,1,A,0020,,GLU,N,2,H,0212,,LYS,O,2.86,153.0,1.93,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1igc,2,H,0214,,ASP,N,1,A,0018,,LYS,O,2.73,168.8,1.74,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1igc,1,A,0018,,LYS,N,2,H,0214,,ASP,O,3.18,151.6,2.26,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1igc,2,H,0215,,LYS,NZ,1,A,0016,,THR,OG1,3.11,147.1,2.21,False,False,SS,N+,OH,True,False,SS,False,-1
+1igc,2,H,0216,,LYS,N,1,A,0016,,THR,O,3.22,170.0,2.23,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1igc,2,H,0216,,LYS,NZ,1,A,0015,,LYS,O,3.03,124.6,2.33,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ak4,1,B,0055,,ARG,NH1,2,C,0490,,PRO,O,2.95,139.4,2.12,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ak4,1,B,0055,,ARG,NH2,2,C,0490,,PRO,O,2.76,150.1,1.85,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ak4,1,B,0063,,GLN,NE2,2,C,0488,,ALA,O,3.2,162.9,2.23,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ak4,2,C,0488,,ALA,N,1,B,0072,,GLY,O,2.93,160.8,1.96,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ak4,2,C,0489,,GLY,N,1,B,0102,,ASN,O,2.91,157.1,1.96,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ak4,1,B,0121,,TRP,NE1,2,C,0491,,ILE,O,3.37,149.0,2.47,False,True,MS,other,mc O,False,False,SM,False,-1
+1ak4,1,B,0148,,ARG,NH1,2,C,0521,,ASN,O,3.1,131.5,2.35,False,True,MS,N+,mc O,True,False,SM,False,-1
+1ak4,1,B,0148,,ARG,NH2,2,C,0520,,HIS,NE2,3.22,148.1,2.32,False,False,SS,N+,other,True,False,SS,False,-1
+1efn,1,C,0098,,GLU,N,2,D,0086,,ASP,OD2,2.77,128.3,2.04,True,False,MS,mc N,O-,True,False,MS,False,-1
+1efn,2,D,0077,,ARG,NH1,1,C,0100,,ASP,OD1,2.97,163.1,1.99,False,False,SS,N+,O-,True,True,SS,False,-1
+1efn,2,D,0077,,ARG,NH2,1,C,0100,,ASP,OD2,2.87,160.3,1.91,False,False,SS,N+,O-,True,True,SS,False,-1
+1efn,1,C,0119,,TRP,NE1,2,D,0075,,PRO,O,2.64,157.5,1.69,False,True,MS,other,mc O,False,False,SM,False,-1
+1efn,1,C,0136,,ASN,ND2,2,D,0073,,GLN,O,2.96,132.6,2.19,False,True,MS,amide,mc O,False,False,SM,False,-1
+1efn,2,D,0071,,ARG,NE,1,C,0137,,TYR,OH,3.24,154.8,2.31,False,False,SS,N+,OH,True,False,SS,False,-1
+1efn,1,C,0137,,TYR,OH,2,D,0072,,PRO,O,2.87,139.2,2.04,False,True,MS,OH,mc O,False,False,SM,False,-1
+1atn,1,A,0039,,ARG,NE,2,D,0053,,ASP,OD1,3.05,139.7,2.21,False,False,SS,N+,O-,True,True,SS,False,-1
+1atn,2,D,0065,,TYR,N,1,A,0041,,GLN,O,3.24,136.2,2.45,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1atn,1,A,0043,,VAL,N,2,D,0065,,TYR,O,2.93,149.5,2.03,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1atn,2,D,0067,,VAL,N,1,A,0043,,VAL,O,2.96,140.4,2.12,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1atn,1,A,0045,,VAL,N,2,D,0067,,VAL,O,3.12,149.8,2.21,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1atn,1,A,0061,,LYS,NZ,2,D,0069,,GLU,OE2,3.3,162.0,2.32,False,False,SS,N+,O-,True,True,SS,False,-1
+1atn,1,A,0063,,GLY,N,2,D,0044,,HIS,O,3.11,158.4,2.15,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1atn,1,A,0203,,THR,N,2,D,0013,,GLU,OE1,3.05,138.9,2.23,True,False,MS,mc N,O-,True,False,MS,False,-1
+2btf,1,A,0113,,LYS,NZ,2,P,0082,,GLU,OE1,3.07,134.2,2.28,False,False,SS,N+,O-,True,True,SS,False,-1
+2btf,1,A,0166,,TYR,OH,2,P,0089,,THR,O,2.99,124.4,2.31,False,True,MS,OH,mc O,False,False,SM,False,-1
+2btf,2,P,0120,,GLY,N,1,A,0169,,TYR,OH,2.97,172.0,1.98,True,False,MS,mc N,OH,False,False,MS,False,-1
+2btf,2,P,0071,,SER,OG,1,A,0286,,ASP,OD2,3.38,155.7,2.44,False,False,SS,OH,O-,True,False,SS,False,-1
+2btf,1,A,0287,,VAL,N,2,P,0060,,VAL,O,2.82,167.8,1.83,True,True,MM,mc N,mc O,False,False,MM,False,-1
+2btf,2,P,0125,,LYS,NZ,1,A,0361,,GLU,OE1,3.22,132.1,2.45,False,False,SS,N+,O-,True,True,SS,False,-1
+2btf,2,P,0074,,ARG,NH1,1,A,0371,,HIS,O,3.18,129.8,2.45,False,True,MS,N+,mc O,True,False,SM,False,-1
+2btf,2,P,0074,,ARG,NH2,1,A,0371,,HIS,O,2.82,144.7,1.94,False,True,MS,N+,mc O,True,False,SM,False,-1
+2btf,1,A,0372,,ARG,NE,2,P,0124,,ASN,OD1,2.59,142.5,1.72,False,False,SS,N+,amide,True,False,SS,False,-1
+2btf,1,A,0372,,ARG,NH2,2,P,0084,,THR,OG1,2.82,114.8,2.25,False,False,SS,N+,OH,True,False,SS,False,-1
+2btf,2,P,0119,,HIS,NE2,1,A,0373,,LYS,O,3.37,145.6,2.49,False,True,MS,other,mc O,False,False,SM,False,-1
+1dkg,1,A,0074,,ARG,NH2,2,D,0130,,TYR,O,2.86,137.1,2.04,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dkg,2,D,0285,,TYR,OH,1,A,0107,,GLU,O,3.34,165.7,2.36,False,True,MS,OH,mc O,False,False,SM,False,-1
+1dkg,2,D,0056,,ARG,NH1,1,A,0151,,PRO,O,2.35,132.2,1.56,False,True,MS,N+,mc O,True,False,SM,False,-1
+1dkg,1,A,0156,,ALA,N,2,D,0056,,ARG,O,3.25,135.7,2.46,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,A,0092,,SER,N,2,D,0004,,TYR,OH,3.12,150.6,2.21,True,False,MS,mc N,OH,False,False,MS,False,-1
+1ebp,1,A,0150,,MET,N,2,C,0009,,GLY,O,2.85,157.2,1.9,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,A,0151,,THR,N,2,C,0010,,PRO,O,3.02,174.3,2.02,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,A,0151,,THR,OG1,2,C,0010,,PRO,O,2.81,179.7,1.81,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ebp,1,A,0152,,SER,N,2,C,0011,,LEU,O,3.15,169.3,2.16,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,A,0152,,SER,OG,2,C,0011,,LEU,O,3.15,156.9,2.2,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ebp,1,B,0091,,SER,OG,2,C,0004,,TYR,OH,3.44,162.3,2.47,False,False,SS,OH,OH,False,False,SS,False,-1
+1ebp,1,B,0092,,SER,N,2,C,0004,,TYR,OH,2.83,169.3,1.84,True,False,MS,mc N,OH,False,False,MS,False,-1
+1ebp,1,B,0150,,MET,N,2,D,0009,,GLY,O,2.93,162.3,1.96,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,B,0151,,THR,N,2,D,0010,,PRO,O,2.65,159.7,1.68,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,B,0151,,THR,OG1,2,D,0010,,PRO,O,2.66,149.8,1.75,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ebp,1,B,0152,,SER,N,2,D,0011,,LEU,O,2.87,159.1,1.91,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ebp,1,B,0152,,SER,OG,2,D,0011,,LEU,O,3.15,135.8,2.35,False,True,MS,OH,mc O,False,False,SM,False,-1
+1hwg,2,A,0008,,ARG,NH2,1,C,0124,,SER,OG,2.92,110.0,2.42,False,False,SS,N+,OH,True,False,SS,False,-1
+1hwg,1,C,0043,,ARG,NH2,2,A,0012,,ASN,OD1,2.49,141.0,1.63,False,False,SS,N+,amide,True,False,SS,False,-1
+1hwg,2,A,0012,,ASN,ND2,1,C,0126,,ASP,OD2,3.05,161.3,2.09,False,False,SS,amide,O-,True,False,SS,False,-1
+1hwg,2,A,0041,,LYS,NZ,1,B,0127,,GLU,OE1,2.99,126.6,2.27,False,False,SS,N+,O-,True,True,SS,False,-1
+1hwg,1,B,0103,,ILE,N,2,A,0062,,SER,O,2.69,167.7,1.71,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1hwg,2,A,0103,,TYR,OH,1,C,0165,,ILE,O,2.81,147.3,1.92,False,True,MS,OH,mc O,False,False,SM,False,-1
+1hwg,1,C,0104,,TRP,NE1,2,A,0116,,ASP,OD1,2.65,149.5,1.74,False,False,SS,other,O-,True,False,SS,False,-1
+1hwg,1,C,0102,,SER,OG,2,A,0119,,GLU,OE2,2.91,154.4,1.97,False,False,SS,OH,O-,True,False,SS,False,-1
+1hwg,2,A,0168,,LYS,NZ,1,B,0104,,TRP,O,3.0,138.0,2.17,False,True,MS,N+,mc O,True,False,SM,False,-1
+1hwg,1,B,0043,,ARG,NH1,2,A,0171,,ASP,OD1,3.24,151.9,2.32,False,False,SS,N+,O-,True,True,SS,False,-1
+1hwg,1,B,0043,,ARG,NH2,2,A,0175,,THR,OG1,3.15,169.0,2.17,False,False,SS,N+,OH,True,False,SS,False,-1
+1seb,1,A,0013,,TYR,OH,2,D,0044,,PHE,O,2.87,152.6,1.94,False,True,MS,OH,mc O,False,False,SM,False,-1
+1seb,2,D,0046,,TYR,N,1,A,0018,,GLN,O,3.0,138.8,2.18,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1seb,1,A,0018,,GLN,NE2,2,D,0043,,GLN,O,2.96,134.6,2.18,False,True,MS,amide,mc O,False,False,SM,False,-1
+1seb,1,A,0018,,GLN,NE2,2,D,0044,,PHE,O,2.94,148.4,2.04,False,True,MS,amide,mc O,False,False,SM,False,-1
+1seb,1,A,0039,,LYS,NZ,2,D,0067,,GLU,OE1,3.05,146.1,2.16,False,False,SS,N+,O-,True,True,SS,False,-1
+1seb,1,A,0039,,LYS,NZ,2,D,0115,,TYR,OH,2.94,157.5,1.98,False,False,SS,N+,OH,True,False,SS,False,-1
+1seb,1,A,0067,,LYS,NZ,2,D,0043,,GLN,O,2.6,104.9,2.15,False,True,MS,N+,mc O,True,False,SM,False,-1
+1seb,1,A,0067,,LYS,NZ,2,D,0044,,PHE,O,3.24,135.1,2.44,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tco,1,C,0035,,LYS,NZ,2,A,0312,,LEU,O,2.68,105.0,2.23,False,True,MS,N+,mc O,True,False,SM,False,-1
+1tco,1,C,0042,,ARG,NH1,2,A,0341,,TYR,OH,3.34,155.3,2.4,False,False,SS,N+,OH,True,False,SS,False,-1
+1tco,2,B,0050,,GLN,NE2,1,C,0054,,GLU,OE2,2.86,114.7,2.29,False,False,SS,amide,O-,True,False,SS,False,-1
+1tco,1,C,0044,,LYS,NZ,2,B,0121,,ASN,OD1,2.55,120.2,1.89,False,False,SS,N+,amide,True,False,SS,False,-1
+1tco,1,C,0047,,LYS,N,2,B,0122,,ASN,OD1,3.27,155.3,2.34,True,False,MS,mc N,amide,False,False,MS,False,-1
+1tco,2,B,0127,,GLN,NE2,1,C,0042,,ARG,O,2.84,166.7,1.86,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ycs,1,A,0178,,HIS,NE2,2,B,0422,,MET,O,2.91,165.4,1.93,False,True,MS,other,mc O,False,False,SM,False,-1
+1ycs,1,A,0183,,SER,N,2,B,0425,,SER,O,2.88,169.5,1.89,True,True,MM,mc N,mc O,False,False,MM,False,-1
+1ycs,1,A,0183,,SER,OG,2,B,0425,,SER,O,2.82,156.4,1.88,False,True,MS,OH,mc O,False,False,SM,False,-1
+1ycs,2,B,0498,,TRP,NE1,1,A,0241,,SER,O,3.08,133.6,2.31,False,True,MS,other,mc O,False,False,SM,False,-1
+1ycs,2,B,0473,,ASN,ND2,1,A,0247,,ASN,O,2.87,114.6,2.31,False,True,MS,amide,mc O,False,False,SM,False,-1
+1ycs,1,A,0247,,ASN,ND2,2,B,0469,,TYR,OH,3.0,145.1,2.13,False,False,SS,amide,OH,False,False,SS,False,-1
+1ycs,1,A,0248,,ARG,NH2,2,B,0475,,ASP,OD2,3.07,154.1,2.14,False,False,SS,N+,O-,True,True,SS,False,-1

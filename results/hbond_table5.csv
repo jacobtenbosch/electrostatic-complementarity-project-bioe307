@@ -1,0 +1,23 @@
+table,category,paper_fraction,pooled_fraction,per_complex_mean,pooled_count,pooled_denominator,n_complexes,basis
+5A,main-chain/main-chain,0.24,0.247,0.266,179,725,72,bonds
+5A,main-chain/side-chain,0.4,0.399,0.392,289,725,72,bonds
+5A,side-chain/side-chain,0.36,0.354,0.342,257,725,72,bonds
+5A,neutral,0.7,0.532,0.554,386,725,72,bonds
+5A,charged,0.3,0.468,0.446,339,725,72,bonds
+5A,salt bridge,0.13,0.135,0.124,98,725,72,bonds
+5B,main-chain N,0.18,0.199,0.196,259,1299,72,distinct polar atoms
+5B,main-chain O,0.26,0.259,0.272,336,1299,72,distinct polar atoms
+5B,"side-chain N+ (Arg, Lys)",0.17,0.159,0.159,206,1299,72,distinct polar atoms
+5B,"side-chain O- (Asp, Glu)",0.14,0.131,0.119,170,1299,72,distinct polar atoms
+5B,"amide (Asn, Gln)",0.09,0.092,0.097,120,1299,72,distinct polar atoms
+5B,"OH (Ser, Thr, Tyr)",0.13,0.131,0.13,170,1299,72,distinct polar atoms
+5B,"others (His, Trp, Cys)",0.03,0.029,0.027,38,1299,72,distinct polar atoms
+5B,unclassified (not in paper categories),,0.0,0.0,0,1299,72,distinct polar atoms
+5B,main-chain N,0.18,0.184,0.183,267,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,main-chain O,0.26,0.262,0.278,380,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,"side-chain N+ (Arg, Lys)",0.17,0.168,0.165,243,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,"side-chain O- (Asp, Glu)",0.14,0.134,0.12,194,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,"amide (Asn, Gln)",0.09,0.088,0.095,128,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,"OH (Ser, Thr, Tyr)",0.13,0.137,0.133,198,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,"others (His, Trp, Cys)",0.03,0.028,0.026,40,1450,72,bond slots (1 donor + 1 acceptor per bond)
+5B,unclassified (not in paper categories),,0.0,0.0,0,1450,72,bond slots (1 donor + 1 acceptor per bond)

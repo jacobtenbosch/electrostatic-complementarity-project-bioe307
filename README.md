@@ -20,7 +20,8 @@ rather than just summarizing the paper's findings.
 - [x] **Phase 2 — Interface area (ASA) via FreeSASA**: B for each complex, Figure 1 equivalent
 - [ ] Phase 3 — Atom classification (contact/buried/peripheral) and packing density
 - [ ] Phase 4 — Chemical/amino-acid composition of interfaces
-- [ ] Phase 5 — Hydrogen bonds and interface water molecules
+- [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
+- [ ] Phase 5b — Interface water molecules
 
 ## Repository structure
 
@@ -31,7 +32,8 @@ ppi-interfaces/
 │   ├── raw_pdb/            # downloaded structures (one .pdb per code)
 │   ├── chain_assignments.csv # reviewed, hand-edited chain -> component split (input to Phase 2)
 │   ├── radii/              # paper radius classes, residue/atom -> class lookup, element fallback
-│   └── components/         # (future) per-component split structures for ASA comparisons
+│   ├── components/         # (future) per-component split structures for ASA comparisons
+│   └── reference/          # paper values (Table 1 Nhb, class means, Table 5), comparison only
 ├── logs/
 │   ├── fetch_log.csv       # outcome of each download attempt
 │   ├── radius_fallback_log.csv, ligand_assignment_log.csv, modified_residue_log.csv  # Phase 2
@@ -44,9 +46,13 @@ ppi-interfaces/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
 │   ├── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
 │   ├── compute_interface_areas.py  # Phase 2 entry point (uses radii.py, structure_prep.py, sasa.py)
-│   └── plot_interface_areas.py     # Figure 1 equivalent from results/interface_areas.csv
+│   ├── plot_interface_areas.py     # Figure 1 equivalent from results/interface_areas.csv
+│   ├── hbond_interface.py  # Phase 5a entry point (classification, Tables 5A/5B)
+│   ├── hbplus_io.py        # HBPLUS subprocess wrapper + .hb2 parser
+│   └── test_hbond_classification.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
+├── hbond-interfaces        # wrapper: runs hbond_interface.py via the venv
 └── requirements.txt
 ```
 
@@ -132,6 +138,34 @@ is logged in `logs/radius_fallback_log.csv` and counted in `n_radius_fallbacks`.
 Only GLX in 4cpa chain I occurs in this dataset (ASX is absent); its CB/CG have no
 table entry and take the logged element carbon value.
 No parameter is tuned toward the published values.
+
+### Interface hydrogen bonds (Phase 5a)
+
+```bash
+./hbond-interfaces [--only 1cho 2ptc] [--hbplus /path/to/hbplus]
+```
+
+Runs the licensed HBPLUS program (McDonald & Thornton 1994; **not** included in this repo)
+once per complex through `subprocess` and keeps bonds whose donor and acceptor lie in different
+components of `chain_assignments.csv`. The executable is found from `--hbplus`, then the
+`HBPLUS_EXE` environment variable, then `~/hbplus_build/hbplus`; a folder is searched for a file
+named `hbplus`. HBPLUS defaults are used unchanged (D-A <= 3.9 A, H-A <= 2.5 A, D-H-A, H-A-AA and
+D-A-AA >= 90 deg; hydrogens added by HBPLUS). Input is a cleaned copy of each structure: listed
+chains only, no waters or other HETATM, no hydrogens, highest-occupancy altlocs; only
+protein-protein bonds are therefore counted (1tco's FK506 is excluded). Raw HBPLUS output is kept
+in `results/hbplus_raw/<code>/` (gitignored).
+
+Outputs: `results/hbond_per_complex.csv` (Nhb vs paper), `results/hbond_table5.csv` (Tables 5A/5B
+next to the paper's values), `results/hbond_bonds.csv` (every interface bond, for auditing),
+`results/hbond_run_report.md`, `logs/hbond_run_log.csv`. Paper values are read only from
+`data/reference/` and are never used in the analysis.
+
+Classification: charged group = side-chain Arg NE/NH1/NH2, Lys NZ, Asp OD1/OD2, Glu OE1/OE2
+(His neutral); a bond is charged if either partner is one, and a salt bridge is an N+ / O- pair.
+Table 5B fractions count each distinct polar atom once per complex (donor and/or acceptor), pooled
+over all complexes (headline); a per-complex mean and a per-bond-slot variant are listed beside it.
+The three gift complexes (*1, *2, *3) are not in the PDB and are not run. Deviations from the paper are
+reported, not tuned away.
 
 ## Data provenance
 
