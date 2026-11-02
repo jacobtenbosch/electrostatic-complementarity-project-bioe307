@@ -1,0 +1,14 @@
+#!/bin/bash
+# Thin wrapper so classify_atoms.py can be run without activating the venv:
+#   ./classify-atoms [--only 1tco 2ptc] 
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PYTHON="$DIR/venv/bin/python3"
+
+if [ ! -x "$PYTHON" ]; then
+    echo "error: venv not found at $DIR/venv (run: python3 -m venv venv && ./venv/bin/pip install -r requirements.txt)" >&2
+    exit 1
+fi
+
+exec "$PYTHON" "$DIR/scripts/classify_atoms.py" "$@"

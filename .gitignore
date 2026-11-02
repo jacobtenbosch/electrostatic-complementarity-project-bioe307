@@ -6,3 +6,5 @@ results/hbplus_raw/
 *.hb2
 *.h
 hbdebug.dat
+results/atom_classes.csv
+results/atom_classes.partial.csv

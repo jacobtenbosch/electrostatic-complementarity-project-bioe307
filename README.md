@@ -18,10 +18,11 @@ rather than just summarizing the paper's findings.
       structures from Table 1 (3 of the paper's 75 complexes were gift
       coordinates never deposited to the PDB and are excluded).
 - [x] **Phase 2 — Interface area (ASA) via FreeSASA**: B for each complex, Figure 1 equivalent
-- [ ] Phase 3 — Atom classification (contact/buried/peripheral) and packing density
+- [x] **Phase 3 — Atom classification (A/B/C) and Table 3**: interface atoms split into peripheral / contact / buried (Voronoi packing density is a separate later phase)
 - [ ] Phase 4 — Chemical/amino-acid composition of interfaces
 - [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
 - [ ] Phase 5b — Interface water molecules
+- [ ] Packing density (Voronoi) — own later phase
 
 ## Repository structure
 
@@ -41,17 +42,22 @@ ppi-interfaces/
 │   ├── interface_areas.csv # B per complex (Phase 2)
 │   └── nslices_sensitivity.csv
 ├── figures/
-│   └── fig1_interface_area_histogram.png
+│   ├── fig1_interface_area_histogram.png
+│   └── fig2_atom_class_fractions.png
 ├── scripts/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
 │   ├── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
 │   ├── compute_interface_areas.py  # Phase 2 entry point (uses radii.py, structure_prep.py, sasa.py)
 │   ├── plot_interface_areas.py     # Figure 1 equivalent from results/interface_areas.csv
+│   ├── classify_atoms.py   # Phase 3 entry point (A/B/C classes, Table 3)
+│   ├── plot_atom_classes.py # Figure 2 equivalent (A/B/C fractions per group)
+│   ├── test_atom_classification.py
 │   ├── hbond_interface.py  # Phase 5a entry point (classification, Tables 5A/5B)
 │   ├── hbplus_io.py        # HBPLUS subprocess wrapper + .hb2 parser
 │   └── test_hbond_classification.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
+├── classify-atoms          # wrapper: runs classify_atoms.py via the venv
 ├── hbond-interfaces        # wrapper: runs hbond_interface.py via the venv
 └── requirements.txt
 ```
@@ -180,6 +186,38 @@ is 10.07 (paper 10.1 over 75). Table 5A bond types (MM 0.247, MS 0.399, SS 0.354
 - Charged vs neutral bonds: 0.47 / 0.53 here vs 0.30 / 0.70 in the paper, although the Arg/Lys
   and Asp/Glu group fractions of Table 5B match. The paper's "charged" definition is probably
   narrower than "either partner is Arg/Lys/Asp/Glu"; no adjustment was made.
+
+### Atom classification (Phase 3)
+
+```bash
+./classify-atoms [--only 2ptc 1tco]
+./venv/bin/python3 scripts/test_atom_classification.py
+```
+
+Reuses Phase 2 unchanged (same preparation, radii, chain assignments, per-atom areas). Interface atom:
+`area_alone - area_complex > 1e-6 A^2`. Contact atom: within `r1 + r2 + 0.5 A` of a partner-component atom.
+Type B: interface atom accessible when free and with zero accessible area in the complex; C: contact, not
+buried; A: interface atom that is not a contact atom. Waters excluded; kept ligands count as non-protein.
+Main chain = N, CA, C, O, OXT of protein residues, other protein atoms = side chain. The `r1 + r2 + 2.8 A`
+criterion and "buried atoms are contact atoms" are consistency checks only: violators are listed in
+`logs/atom_class_anomalies.csv`, never reclassified. Table 3 cells: mean of per-complex values is the
+headline, pooled value beside it; "contact" = B+C, "buried" = B; accessible surface is reported as
+`accessible_free` (headline) and `accessible_complex`. "Buried with water" rows are deferred.
+
+Figure: `./venv/bin/python3 scripts/plot_atom_classes.py` writes `figures/fig2_atom_class_fractions.png`
+(mean per-complex B/C/A fractions by atom count and by area, per group; not the paper's schematic).
+
+Outputs: `results/atom_classes.csv` (every atom, gitignored), `atom_class_per_complex.csv`,
+`atom_class_table3.csv` (ours vs `data/reference/paper_table3.csv` with differences),
+`atom_class_run_report.md`. Paper values are comparison only.
+
+**Results (72 complexes).** Interface atoms 217 vs 211 (paper); contact fraction 0.52 vs 0.51 and contact
+area 0.77 vs 0.76 agree; main/side-chain area 0.20/0.79 vs 0.19/0.80; accessible surface (free)
+0.23/0.76/0.008 vs 0.22/0.77/0.006. Known deviations (reported, not tuned): buried-atom fraction 0.23 vs
+0.35 (area 0.23 vs 0.26); non-protein interface share 0.008 vs 0.004; residues per interface 57 vs 52; per-side
+atom counts B/C/A 24/32/53 vs the Figure 2b illustration 29/22/28 (rough check only). 1492 interface atoms
+that are buried fail the +0.5 A contact test (they are shaded by partner atoms 0.5-2.8 A beyond contact) and
+353 contact atoms lose no surface; none are forced into a class.
 
 ## Data provenance
 
