@@ -269,6 +269,7 @@ pdb_code,kind,chain,resid,residue,atom,detail
 1stf,buried_fails_contact_0.5,I,100,PHE,CD1,min_gap=0.638
 1stf,buried_fails_contact_0.5,I,102A,LEU,CB,min_gap=1.727
 4cpa,buried_fails_contact_0.5,A,127,ARG,NE,min_gap=0.672
+4cpa,buried_fails_contact_0.5,A,196,HIS,CB,min_gap=0.624
 4cpa,buried_fails_contact_0.5,A,198,TYR,O,min_gap=0.613
 4cpa,buried_fails_contact_0.5,A,198,TYR,CZ,min_gap=0.768
 4cpa,buried_fails_contact_0.5,A,245,THR,C,min_gap=1.224
@@ -1067,10 +1068,6 @@ pdb_code,kind,chain,resid,residue,atom,detail
 1got,buried_fails_contact_0.5,A,15,LEU,CB,min_gap=0.745
 1got,buried_fails_contact_0.5,A,22,ASP,C,min_gap=0.643
 1got,buried_fails_contact_0.5,A,23,ALA,N,min_gap=0.589
-1got,buried_fails_contact_0.5,A,44,THR,CG2,min_gap=0.691
-1got,buried_fails_contact_0.5,A,147,SER,N,min_gap=1.501
-1got,buried_fails_contact_0.5,A,172,ARG,CD,min_gap=1.302
-1got,buried_fails_contact_0.5,A,172,ARG,CZ,min_gap=0.607
 1got,buried_fails_contact_0.5,A,197,VAL,CG1,min_gap=1.555
 1got,buried_fails_contact_0.5,A,200,GLN,CA,min_gap=0.763
 1got,buried_fails_contact_0.5,A,200,GLN,CG,min_gap=1.106
@@ -1082,7 +1079,6 @@ pdb_code,kind,chain,resid,residue,atom,detail
 1got,buried_fails_contact_0.5,A,210,CYS,CA,min_gap=0.700
 1got,buried_fails_contact_0.5,A,211,PHE,CE2,min_gap=0.629
 1got,buried_fails_contact_0.5,A,212,GLU,CB,min_gap=0.640
-1got,buried_fails_contact_0.5,A,323,THR,N,min_gap=0.657
 1got,buried_fails_contact_0.5,B,59,TYR,CE1,min_gap=0.728
 1got,buried_fails_contact_0.5,B,59,TYR,CZ,min_gap=1.107
 1got,buried_fails_contact_0.5,B,78,LYS,CB,min_gap=1.397
@@ -1091,7 +1087,6 @@ pdb_code,kind,chain,resid,residue,atom,detail
 1got,buried_fails_contact_0.5,B,92,ALA,N,min_gap=0.605
 1got,buried_fails_contact_0.5,B,99,TRP,CB,min_gap=0.739
 1got,buried_fails_contact_0.5,B,99,TRP,CD2,min_gap=0.572
-1got,buried_fails_contact_0.5,G,355,GDP,O5',min_gap=0.617
 2trc,buried_fails_contact_0.5,B,55,LEU,C,min_gap=0.734
 2trc,buried_fails_contact_0.5,B,59,TYR,CE2,min_gap=0.552
 2trc,buried_fails_contact_0.5,B,76,ASP,C,min_gap=0.717

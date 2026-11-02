@@ -215,73 +215,72 @@ def prepare(code, pdb_path, comp1_chains, comp2_chains, radii: RadiusTable):
             "identified_by": how, "parent": parent or "",
             "outcome": f"polymer residue of component {comp_of[chain]}"})
 
-    # ligands
+    # ligands: one evidence-based assignment per LINK-connected cluster of ligand residues
+    # (LINK to a polymer residue, then contacts, then the chain letter as tiebreak; see
+    # _decide_cluster). The chain ID on the HETATM record is never ownership by itself.
     polymer_atoms = [a for a in atoms if a.record == "ATOM"]
-    poly_xyz = np.array([a.coord for a in polymer_atoms]) if polymer_atoms else np.zeros((0, 3))
-    poly_chain = np.array([a.chain for a in polymer_atoms])
+    modres_keys = {(r["chain"], r["resid"]) for r in out.modres_rows}
+    modres_atoms = [a for a in kept if a.record == "HETATM" and a.polymer]
+    contact_atoms = polymer_atoms + modres_atoms
+    poly_xyz = np.array([a.coord for a in contact_atoms]) if contact_atoms else np.zeros((0, 3))
+    poly_chain = np.array([a.chain for a in contact_atoms])
 
-    only_chain_res = defaultdict(list)   # ligand-only chain -> residue keys
-    for key, ras in ligand_residues.items():
-        chain = key[0]
-        if chain in comp_of:                                   # rule 1
-            for a in ras:
-                a.component = comp_of[chain]
-                kept.append(a)
-            _log_ligand(out, code, key, "1: chain listed", f"component {comp_of[chain]}", {}, ras)
-        elif chain in polymer_chains:                           # rule 2
-            _log_ligand(out, code, key, "2: unlisted polymer chain", "dropped", {}, ras)
-        else:
-            only_chain_res[chain].append(key)
+    # connectivity is taken from every HETATM residue in the file (not only the survivors of the
+    # occupancy filter), so a residue removed by it (e.g. the NAG bonded to the Asn) still
+    # carries its LINK to the polymer.
+    keys = sorted({a.res_key for a in raw if a.record == "HETATM" and a.resname not in WATER
+                   and (a.chain, a.resid) not in modres_keys})
+    parent_of = {k: k for k in keys}
 
-    for chain, surviving in only_chain_res.items():             # rule 3
-        # connectivity is taken from every HETATM residue of the chain in the file, so a
-        # residue removed by the occupancy filter (e.g. the NAG bonded to the Asn) still
-        # carries its LINK to the polymer.
-        keys = sorted({a.res_key for a in raw
-                       if a.record == "HETATM" and a.chain == chain and a.resname not in WATER})
-        parent_of = {k: k for k in keys}
+    def find(k):
+        while parent_of[k] != k:
+            parent_of[k] = parent_of[parent_of[k]]
+            k = parent_of[k]
+        return k
+    resid_to_key = {(k[0], k[1]): k for k in keys}
+    for a, b in links:
+        if a in resid_to_key and b in resid_to_key:
+            parent_of[find(resid_to_key[a])] = find(resid_to_key[b])
+    clusters = defaultdict(list)
+    for k in keys:
+        clusters[find(k)].append(k)
 
-        def find(k):
-            while parent_of[k] != k:
-                parent_of[k] = parent_of[parent_of[k]]
-                k = parent_of[k]
-            return k
-        resid_to_key = {(k[0], k[1]): k for k in keys}
+    for ckeys in clusters.values():
+        latoms = [a for k in ckeys for a in ligand_residues.get(k, [])]
+        if not latoms:
+            continue
+        ckeys = [k for k in ckeys if k in ligand_residues]
+        res_ids = {(k[0], k[1]) for k in ckeys}
+        linked = Counter()
         for a, b in links:
-            if a in resid_to_key and b in resid_to_key:
-                parent_of[find(resid_to_key[a])] = find(resid_to_key[b])
-        clusters = defaultdict(list)
-        for k in keys:
-            clusters[find(k)].append(k)
-        for ckeys in clusters.values():
-            res_ids = {(k[0], k[1]) for k in ckeys}
-            latoms = [a for k in ckeys for a in ligand_residues.get(k, [])]
-            if not latoms:
-                continue
-            ckeys = [k for k in ckeys if k in ligand_residues]
-            linked = Counter()
-            for a, b in links:
-                for x, y in ((a, b), (b, a)):
-                    if x in res_ids and y[0] != chain and y[0] in polymer_chains:
-                        linked[y[0]] += 1
-            contacts = Counter()
-            if len(poly_xyz):
-                lx = np.array([a.coord for a in latoms])
-                d = np.linalg.norm(lx[:, None, :] - poly_xyz[None, :, :], axis=2)
-                hit = (d < CONTACT_CUTOFF_A).sum(axis=0)
-                for ch in set(poly_chain):
-                    n = int(hit[poly_chain == ch].sum())
-                    if n:
-                        contacts[str(ch)] = n
-            comp, rule, flag = _decide_cluster(chain, linked, contacts, comp_of)
-            names = "+".join(sorted({k[2] for k in ckeys}))
-            if comp:
-                for a in latoms:
-                    a.component = comp
-                    kept.append(a)
-            _log_ligand(out, code, (chain, ",".join(sorted(k[1] for k in ckeys)), names),
-                        rule, f"component {comp}" if comp else "dropped",
-                        {"LINK": dict(linked), "contacts": dict(contacts)}, latoms, flag)
+            for x, y in ((a, b), (b, a)):
+                if x in res_ids and y not in resid_to_key and y[0] in polymer_chains:
+                    linked[y[0]] += 1
+        contacts = Counter()
+        if len(poly_xyz):
+            lx = np.array([a.coord for a in latoms])
+            d = np.linalg.norm(lx[:, None, :] - poly_xyz[None, :, :], axis=2)
+            hit = (d < CONTACT_CUTOFF_A).sum(axis=0)
+            for ch in set(poly_chain):
+                n = int(hit[poly_chain == ch].sum())
+                if n:
+                    contacts[str(ch)] = n
+        chains = {k[0] for k in ckeys}
+        chain_comps = {comp_of.get(ch) for ch in chains}
+        chain_comp = chain_comps.pop() if len(chain_comps) == 1 else None
+        unlisted = all(ch in polymer_chains and ch not in comp_of for ch in chains)
+        comp, evidence, flag = _decide_cluster(
+            ",".join(sorted(chains)), linked, contacts, comp_of, chain_comp, unlisted)
+        if comp:
+            for a in latoms:
+                a.component = comp
+                kept.append(a)
+        names = "+".join(sorted({k[2] for k in ckeys}))
+        _log_ligand(out, code, (",".join(sorted(chains)),
+                                ",".join(sorted(k[1] for k in ckeys)), names),
+                    evidence, f"component {comp}" if comp else "dropped",
+                    {"LINK": dict(linked), "contacts": dict(contacts)}, latoms, flag,
+                    chain_comp, _by_component(contacts, comp_of))
 
     # radii + ordering
     for a in kept:
@@ -341,35 +340,65 @@ def prepare(code, pdb_path, comp1_chains, comp2_chains, radii: RadiusTable):
     return out
 
 
-def _log_ligand(out, code, key, rule, assignment, evidence, latoms, flag=""):
+def _by_component(contacts, comp_of):
+    return {c: sum(n for ch, n in contacts.items() if comp_of.get(ch) == c) for c in (1, 2)}
+
+
+def _log_ligand(out, code, key, evidence, assignment, ev, latoms, flag="", chain_comp=None,
+                comp_contacts=None):
+    comp_contacts = comp_contacts or {1: 0, 2: 0}
     row = {"pdb_code": code, "chain": key[0], "resid": key[1], "residue": key[2],
-           "rule": rule, "assignment": assignment, "n_atoms": len(latoms),
-           "LINK": evidence.get("LINK", ""), "contacts": evidence.get("contacts", ""),
+           "chain_id_component": chain_comp or "", "contacts_comp1": comp_contacts[1],
+           "contacts_comp2": comp_contacts[2], "evidence": evidence, "assignment": assignment,
+           "n_atoms": len(latoms), "LINK": ev.get("LINK", ""), "contacts": ev.get("contacts", ""),
            "flag": flag}
     out.ligand_rows.append(row)
     out.ligand_groups.append((row, latoms))
 
 
-def _decide_cluster(chain, linked, contacts, comp_of):
-    """Rule 3. Returns (component or None, rule text, flag text)."""
-    both = {comp_of[c] for c in contacts if c in comp_of}
-    flag = "contacts both components" if len(both) == 2 else ""
+def _decide_cluster(chain, linked, contacts, comp_of, chain_comp=None, unlisted=False):
+    """Assign one ligand cluster. Returns (component or None, evidence text, flag text).
+
+    Evidence order: (1) a LINK to a polymer residue of exactly one component always wins, even
+    over a contact majority for the other component (flagged); LINKs to both components fall back
+    to the larger contact count; (2) otherwise the component with more contacts; (3) otherwise the
+    chain ID's component as tiebreak; (4) a non-zero tie with no tiebreak raises AmbiguousLigand;
+    no contacts and no tiebreak is dropped. A ligand on an unlisted polymer chain stays dropped
+    (rule 2, audit only: contacts to kept components are flagged). Every disagreement between the
+    chain ID and the decision is flagged."""
+    c = _by_component(contacts, comp_of)
+    flags = []
+    if c[1] and c[2]:
+        flags.append("contacts both components")
+    if unlisted:
+        for comp in (1, 2):
+            if c[comp]:
+                flags.append(f"dropped ligand contacts component {comp} ({c[comp]} atoms)")
+        return None, "unlisted polymer chain (dropped, audit only)", "; ".join(flags)
+
+    def done(comp, evidence):
+        if chain_comp and chain_comp != comp:
+            flags.append(f"chain ID component {chain_comp} disagrees")
+        return comp, evidence, "; ".join(flags)
+
     if linked:
-        comps = {comp_of[c] for c in linked if c in comp_of}
+        comps = {comp_of[ch] for ch in linked if ch in comp_of}
         if len(comps) == 1:
-            return comps.pop(), "3: LINK", flag
+            comp = comps.pop()
+            if c[3 - comp] > c[comp]:
+                flags.append(f"LINK overrides contact majority ({c[comp]} vs {c[3 - comp]})")
+            return done(comp, "LINK")
         if not comps:
-            return None, "3: LINK to unlisted chain", flag
-        sums = {c: sum(n for ch, n in contacts.items() if comp_of.get(ch) == c) for c in comps}
-        if len(set(sums.values())) == 1:
+            return None, "LINK to unlisted chain", "; ".join(flags)
+        if c[1] == c[2]:
             raise AmbiguousLigand(f"ligand chain {chain}: LINK to both components, equal contacts")
-        return max(sums, key=sums.get), "3: LINK to both, larger contacts", "linked to both components"
-    if not contacts:
-        return None, "3: no contact", flag
-    top = max(contacts.values())
-    tops = [c for c, n in contacts.items() if n == top]
-    targets = {comp_of.get(c, 0) for c in tops}
-    if len(targets) > 1:
-        raise AmbiguousLigand(f"ligand chain {chain}: tied contacts to chains {tops}")
-    t = targets.pop()
-    return (t or None), "3: contacts", flag
+        flags.append("linked to both components")
+        return done(max(c, key=c.get), "LINK to both, larger contacts")
+    if c[1] != c[2]:
+        return done(max(c, key=c.get), "contacts")
+    if chain_comp:
+        return done(chain_comp, "chain-ID tiebreak (no contacts)" if not c[1]
+                    else "chain-ID tiebreak (tied contacts)")
+    if not c[1]:
+        return None, "no contact", "; ".join(flags)
+    raise AmbiguousLigand(f"ligand chain {chain}: tied contacts {c[1]} vs {c[2]}, no chain-ID tiebreak")

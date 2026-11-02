@@ -17,12 +17,12 @@ pdb_code,asa_component_1,asa_component_2,asa_complex,B,B_component_1,B_component
 2sic,9888.818,5920.731,14194.406,1615.143,723.128,892.015,1940,764,2,258 water atoms removed; ligands kept: CA; 2 N-terminal N set tetrahedral
 2sni,9928.551,4346.357,12644.213,1630.695,729.506,901.189,1940,513,2,168 water atoms removed; ligands kept: CA; 2 N-terminal N set tetrahedral
 1stf,9165.813,5735.597,13232.788,1668.621,757.149,911.473,1641,761,4,46 zero-occupancy atoms dropped; 142 water atoms removed; 1 modified residue(s) treated as protein; 2 N-terminal N set tetrahedral
-4cpa,11678.93,2832.577,13318.479,1193.028,550.636,642.391,2442,286,11,"unlisted chains excluded: B,J; ligands kept: GLY,ZN; ligands dropped: GLY,ZN; 1 N-terminal N set tetrahedral"
+4cpa,11674.192,2805.081,13318.479,1160.794,545.898,614.896,2443,285,11,"unlisted chains excluded: B,J; ligands kept: GLY,ZN; ligands dropped: GLY,ZN; ligand flag: contacts both components; contacts both components; linked to both components; chain ID component 2 disagrees; 1 N-terminal N set tetrahedral"
 1bth,12669.411,3794.443,14224.625,2239.229,1076.015,1163.214,2185,454,0,"300 H removed; 241 zero-occupancy atoms dropped; 113 water atoms removed; unlisted chains excluded: J,K,Q; 3 N-terminal N set tetrahedral"
 4htc,13916.15,4886.015,15489.71,3312.454,1555.213,1757.241,2336,447,14,262 water atoms removed; ligands kept: NAG; 3 N-terminal N set tetrahedral
 1tbq,13776.783,7183.568,17487.232,3473.119,1672.393,1800.727,2447,744,0,"308 H removed; 220 zero-occupancy atoms dropped; 73 water atoms removed; unlisted chains excluded: J,K,S; 3 N-terminal N set tetrahedral"
 1toc,13395.018,8019.748,18067.817,3346.948,1627.867,1719.081,2280,859,0,"608 H removed; 231 zero-occupancy atoms dropped; 31 water atoms removed; unlisted chains excluded: A,B,E,F,G,H,R,T,U; 3 N-terminal N set tetrahedral"
-1dan,19224.193,10491.009,26240.88,3474.322,1776.309,1698.013,3057,1508,124,"167 zero-occupancy atoms dropped; 239 water atoms removed; 10 modified residue(s) treated as protein; ligands kept: 0Z6,BGC,CA,CAC,CL,FUC; 4 N-terminal N set tetrahedral"
+1dan,19224.193,10491.009,26240.88,3474.322,1776.309,1698.013,3057,1508,124,"167 zero-occupancy atoms dropped; 239 water atoms removed; 10 modified residue(s) treated as protein; ligands kept: 0Z6,BGC,CA,CAC,CL,FUC; ligand flag: contacts both components; 4 N-terminal N set tetrahedral"
 1vfb,10082.162,6521.81,15222.898,1381.074,673.23,707.843,1730,1001,0,677 H removed; 48 water atoms removed; 3 N-terminal N set tetrahedral
 1mlc,19309.967,6442.263,24359.727,1392.502,669.894,722.609,3290,1001,0,"210 water atoms removed; unlisted chains excluded: C,D,F; 3 N-terminal N set tetrahedral"
 1jhl,10244.026,6455.613,15455.354,1244.285,605.21,639.075,1749,996,0,3 N-terminal N set tetrahedral
@@ -30,44 +30,44 @@ pdb_code,asa_component_1,asa_component_2,asa_complex,B,B_component_1,B_component
 3hfm,19665.65,6646.801,24705.066,1607.385,775.845,831.54,3295,1001,0,1 water atoms removed; 3 N-terminal N set tetrahedral
 1fbi,19892.541,6735.709,24936.388,1691.861,858.404,833.457,3265,1001,0,"unlisted chains excluded: P,Q,Y; 3 N-terminal N set tetrahedral"
 1mel,6293.366,6178.94,10778.967,1693.339,901.467,791.872,935,981,0,"76 zero-occupancy atoms dropped; 33 water atoms removed; unlisted chains excluded: B,M; 2 N-terminal N set tetrahedral"
-2jel,19438.374,5047.161,22956.551,1528.985,711.941,817.043,3302,645,10,67 water atoms removed; ligands kept: SO4; 3 N-terminal N set tetrahedral
+2jel,19438.374,5047.161,22956.551,1528.985,711.941,817.043,3302,645,10,67 water atoms removed; ligands kept: SO4; ligand flag: contacts both components; 3 N-terminal N set tetrahedral
 1nsn,19355.689,8017.78,25601.761,1771.708,889.08,882.628,3281,1107,0,3 N-terminal N set tetrahedral
 1osp,19068.962,14323.758,31916.384,1476.337,784.082,692.255,3252,1893,0,1225 H removed; 64 zero-occupancy atoms dropped; 984 water atoms removed; 3 N-terminal N set tetrahedral
 1nca,19398.214,16245.685,33688.864,1955.035,972.987,982.048,3329,3176,101,"72 water atoms removed; ligands kept: BMA+MAN+NAG,CA,NAG; 3 N-terminal N set tetrahedral"
 1nmb,10368.139,15279.976,24264.864,1383.251,692.492,690.76,1730,3173,112,"68 zero-occupancy atoms dropped; 83 water atoms removed; ligands kept: BMA+MAN+NAG,CA,NAG; ligand flag: contacts both components; 3 N-terminal N set tetrahedral"
-1dvf,9809.241,10338.135,18511.462,1635.915,791.959,843.956,1730,1767,3,157 water atoms removed; ligands kept: ZN; 4 N-terminal N set tetrahedral
+1dvf,9809.241,10338.135,18511.462,1635.915,791.959,843.956,1730,1767,3,157 water atoms removed; ligands kept: ZN; ligand flag: contacts both components; linked to both components; 4 N-terminal N set tetrahedral
 1iai,19830.723,19415.064,37362.553,1883.234,942.666,940.569,3341,3331,0,4 N-terminal N set tetrahedral
-1nfd,21150.031,22396.32,41851.983,1694.368,796.208,898.16,3329,3613,98,"unlisted chains excluded: C,D,G,H; ligands kept: NAG; ligands dropped: NAG; 4 N-terminal N set tetrahedral"
+1nfd,21150.031,22396.32,41851.983,1694.368,796.208,898.16,3329,3613,98,"unlisted chains excluded: C,D,G,H; ligands kept: NAG; ligands dropped: NAG; ligand flag: contacts both components; 4 N-terminal N set tetrahedral"
 1kb5,19032.531,11205.156,27925.624,2312.063,1152.996,1159.067,3327,1845,0,266 water atoms removed; 4 N-terminal N set tetrahedral
 1ao7,15972.392,18850.625,32834.679,1988.338,1001.172,987.166,2461,3021,6,192 zero-occupancy atoms dropped; 37 water atoms removed; ligands kept: EMC; 5 N-terminal N set tetrahedral
 1brs,5907.031,4857.778,9205.277,1559.532,784.929,774.603,864,693,0,"1 residue(s) with altlocs resolved; 513 water atoms removed; unlisted chains excluded: B,C,E,F; 2 N-terminal N set tetrahedral"
-1dfj,6978.97,18815.156,23175.943,2618.182,1338.171,1280.011,956,3414,8,"46 water atoms removed; ligands kept: ACE,SO4; 1 N-terminal N set tetrahedral"
-1dhk,17895.256,9678.373,24512.554,3061.075,1472.641,1588.434,3908,1595,75,"1243 H removed; 966 water atoms removed; 1 modified residue(s) treated as protein; ligands kept: CA,CL,NAG; 1 N-terminal N set tetrahedral"
-1fss,20278.478,4067.81,22375.974,1970.314,954.649,1015.665,4241,464,16,"36 water atoms removed; ligands kept: NAG,ZN; 2 N-terminal N set tetrahedral"
+1dfj,6978.97,18815.156,23175.943,2618.182,1338.171,1280.011,956,3414,8,"46 water atoms removed; ligands kept: ACE,SO4; ligand flag: contacts both components; 1 N-terminal N set tetrahedral"
+1dhk,17895.256,9678.373,24512.554,3061.075,1472.641,1588.434,3908,1595,75,"1243 H removed; 966 water atoms removed; 1 modified residue(s) treated as protein; ligands kept: CA,CL,NAG; ligand flag: contacts both components; 1 N-terminal N set tetrahedral"
+1fss,20278.478,4067.81,22375.974,1970.314,954.649,1015.665,4241,464,16,"36 water atoms removed; ligands kept: NAG,ZN; ligand flag: linked to both components; 2 N-terminal N set tetrahedral"
 1gla,18117.399,8329.089,25144.502,1301.986,686.439,615.547,3784,1201,6,ligands kept: GOL; 2 N-terminal N set tetrahedral
 1udi,10524.411,5092.785,13597.046,2020.15,1026.97,993.18,1818,654,0,47 water atoms removed; 2 N-terminal N set tetrahedral
 1ydr,15245.395,2385.821,15629.29,2001.926,920.645,1081.28,2798,157,28,18 water atoms removed; 2 modified residue(s) treated as protein; ligands kept: IQP; 2 N-terminal N set tetrahedral
-2pcc,12624.457,5792.397,17272.039,1144.815,576.848,567.966,2416,890,88,"503 water atoms removed; unlisted chains excluded: C,D; ligands kept: HEM,SO4; ligands dropped: HEM,SO4; 2 N-terminal N set tetrahedral"
-1tx4,9225.085,9713.571,16658.252,2280.404,1130.599,1149.805,1412,1579,34,"497 water atoms removed; ligands kept: ALF,GDP,MG; 2 N-terminal N set tetrahedral"
-1gua,8515.672,4995.281,12217.022,1293.931,665.932,627.999,1364,609,34,"89 water atoms removed; ligands kept: CA,GNP,MG; 2 N-terminal N set tetrahedral"
-1a2k,9750.512,7490.051,15656.647,1583.916,845.479,738.437,1599,997,29,"148 water atoms removed; unlisted chains excluded: A,D,E; ligands kept: GDP,MG; ligands dropped: GDP,MG,SO4; 2 N-terminal N set tetrahedral"
+2pcc,12624.457,5792.397,17272.039,1144.815,576.848,567.966,2416,890,88,"503 water atoms removed; unlisted chains excluded: C,D; ligands kept: HEM,HEM+SO4; ligands dropped: HEM,HEM+SO4; ligand flag: contacts both components; 2 N-terminal N set tetrahedral"
+1tx4,9225.085,9713.571,16658.252,2280.404,1130.599,1149.805,1412,1579,34,497 water atoms removed; ligands kept: ALF+GDP+MG; ligand flag: contacts both components; 2 N-terminal N set tetrahedral
+1gua,8515.672,4995.281,12217.022,1293.931,665.932,627.999,1364,609,34,"89 water atoms removed; ligands kept: CA,GNP+MG; 2 N-terminal N set tetrahedral"
+1a2k,9750.512,7490.051,15656.647,1583.916,845.479,738.437,1599,997,29,"148 water atoms removed; unlisted chains excluded: A,D,E; ligands kept: GDP+MG; ligands dropped: GDP+MG,SO4; 2 N-terminal N set tetrahedral"
 1efu,16777.002,15639.362,28785.601,3630.763,1742.277,1888.487,2798,2122,0,"1183 water atoms removed; unlisted chains excluded: C,D; 2 N-terminal N set tetrahedral"
 1aip,17567.056,11650.336,27313.036,1904.357,920.288,984.068,2869,1546,0,"15 water atoms removed; unlisted chains excluded: A,B,C,D,F,H; 2 N-terminal N set tetrahedral"
 1gg2,17300.597,16300.72,31258.968,2342.349,1185.914,1156.435,2728,2993,28,87 zero-occupancy atoms dropped; 348 water atoms removed; ligands kept: GDP; 3 N-terminal N set tetrahedral
-1got,17622.382,16875.19,31213.925,3283.647,1498.908,1784.739,2722,3110,40,616 water atoms removed; 12 modified residue(s) treated as protein; ligands kept: GDP; 3 N-terminal N set tetrahedral
-2trc,18042.54,13985.223,27338.417,4689.346,2337.438,2351.908,3176,1657,10,234 water atoms removed; 5 modified residue(s) treated as protein; ligands kept: GD; 3 N-terminal N set tetrahedral
-1agr,17399.308,7502.961,23270.087,1632.182,830.403,801.779,2848,1061,47,"58 water atoms removed; unlisted chains excluded: D,H; ligands kept: ALF,CIT,GDP,MG; ligands dropped: ALF,CIT,GDP,MG; 2 N-terminal N set tetrahedral"
+1got,17394.12,16309.598,31213.925,2489.793,1249.365,1240.429,2750,3082,40,616 water atoms removed; 12 modified residue(s) treated as protein; ligands kept: GDP; ligand flag: chain ID component 2 disagrees; 3 N-terminal N set tetrahedral
+2trc,18042.54,13985.223,27338.417,4689.346,2337.438,2351.908,3176,1657,10,234 water atoms removed; 5 modified residue(s) treated as protein; ligands kept: GD; ligand flag: contacts both components; linked to both components; 3 N-terminal N set tetrahedral
+1agr,17399.308,7502.961,23270.087,1632.182,830.403,801.779,2848,1061,47,"58 water atoms removed; unlisted chains excluded: D,H; ligands kept: ALF+GDP+MG,CIT; ligands dropped: ALF+GDP+MG,CIT; ligand flag: dropped ligand contacts component 1 (55 atoms); 2 N-terminal N set tetrahedral"
 1fin,13892.725,12335.653,22830.569,3397.808,1606.407,1791.402,2429,2101,31,"416 water atoms removed; unlisted chains excluded: C,D; ligands kept: ATP; ligands dropped: ATP; 2 N-terminal N set tetrahedral"
 1a0o,3986.368,6606.513,9438.253,1154.628,573.125,581.503,505,980,1,"unlisted chains excluded: A,B,E,F,G,H; ligands kept: MN; ligands dropped: MN; 2 N-terminal N set tetrahedral"
-1fc2,3237.84,10563.652,12428.918,1372.573,664.304,708.269,334,1419,47,"372 zero-occupancy atoms dropped; ligands kept: GAL+MAN+NAG,SO4; 2 N-terminal N set tetrahedral"
+1fc2,3237.84,10563.652,12428.918,1372.573,664.304,708.269,334,1419,47,"372 zero-occupancy atoms dropped; ligands kept: GAL+MAN+NAG,SO4; ligand flag: contacts both components; 2 N-terminal N set tetrahedral"
 1igc,3827.146,18972.261,21462.537,1336.87,701.19,635.68,446,3326,0,345 water atoms removed; 3 N-terminal N set tetrahedral
 1ak4,7092.562,7813.205,13821.423,1084.344,495.886,588.458,1214,1066,0,"1059 H removed; 337 zero-occupancy atoms dropped; 321 water atoms removed; unlisted chains excluded: A,D; 2 N-terminal N set tetrahedral"
 1efn,3707.001,6122.856,8624.32,1205.537,610.929,594.608,457,876,4,"99 water atoms removed; unlisted chains excluded: A,B; ligands kept: PBM; ligands dropped: PBM; 2 N-terminal N set tetrahedral"
-1atn,16516.257,10740.449,25480.105,1776.601,960.681,815.92,2943,2076,78,"1 modified residue(s) treated as protein; ligands kept: ACE,ATP,BMA+NAG,CA; 1 N-terminal N set tetrahedral"
-2btf,16469.71,6919.46,21327.715,2061.455,1048.111,1013.343,2953,1047,39,"1 modified residue(s) treated as protein; ligands kept: ACE,ATP,SR"
+1atn,16516.257,10740.449,25480.105,1776.601,960.681,815.92,2943,2076,78,"1 modified residue(s) treated as protein; ligands kept: ACE,ATP+CA,BMA+NAG,CA; 1 N-terminal N set tetrahedral"
+2btf,16469.71,6919.46,21327.715,2061.455,1048.111,1013.343,2953,1047,39,"1 modified residue(s) treated as protein; ligands kept: ACE,ATP+SR"
 1dkg,17985.13,16886.413,32901.185,1970.358,987.534,982.824,2347,2809,0,27 water atoms removed; 3 N-terminal N set tetrahedral
 1ebp,24519.045,2680.029,25253.108,1945.966,956.861,989.104,3286,260,0,4 N-terminal N set tetrahedral
 1hwg,19525.068,9776.039,25096.839,4204.268,2097.283,2106.985,3086,1457,0,175 water atoms removed; 3 N-terminal N set tetrahedral
 1seb,17924.658,10664.535,27248.78,1340.413,672.927,667.486,3104,1594,0,"unlisted chains excluded: E,F,G,H; 4 N-terminal N set tetrahedral"
-1tco,5815.477,22966.804,26362.396,2419.885,1231.176,1188.708,883,4234,83,"710 water atoms removed; ligands kept: CA,FE,FK5,MYR,PO4,ZN; 3 N-terminal N set tetrahedral"
+1tco,5815.477,22966.804,26362.396,2419.885,1231.176,1188.708,883,4234,83,"710 water atoms removed; ligands kept: CA,FE,FK5,MYR,PO4+ZN; ligand flag: contacts both components; 3 N-terminal N set tetrahedral"
 1ycs,9694.475,9667.927,17857.028,1505.374,788.697,716.677,1502,1514,1,275 water atoms removed; ligands kept: ZN; 2 N-terminal N set tetrahedral

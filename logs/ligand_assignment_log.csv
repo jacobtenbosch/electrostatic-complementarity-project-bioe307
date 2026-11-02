@@ -1,146 +1,131 @@
-pdb_code,chain,resid,residue,rule,assignment,n_atoms,LINK,contacts,flag,area_lost_A2
-2ptc,E,462,CA,1: chain listed,component 1,1,,,,0.0
-1avw,A,700,CA,1: chain listed,component 1,1,,,,0.0
-1mct,A,246,CA,1: chain listed,component 1,1,,,,0.0
-3tpi,Z,462,CA,1: chain listed,component 1,1,,,,0.0
-3tpi,I,59,SO4,1: chain listed,component 2,5,,,,0.0
-3tpi,I,60,SO4,1: chain listed,component 2,5,,,,0.0
-1tgs,Z,1,SO4,1: chain listed,component 1,5,,,,0.0
-1tgs,Z,800,CA,1: chain listed,component 1,1,,,,0.0
-1cbw,I,301,SO4,2: unlisted polymer chain,dropped,5,,,,0.0
-1cbw,I,401,SO4,2: unlisted polymer chain,dropped,5,,,,0.0
-1ppf,A,"1,2,3,8",BMA+FUC+NAG,3: LINK,component 1,46,{'E': 1},{'E': 81},,0.0
-1ppf,B,"1,2,3,8",BMA+FUC+NAG,3: LINK,component 1,46,{'E': 1},{'E': 93},,0.0
-1cse,E,401,CA,1: chain listed,component 1,1,,,,0.0
-1cse,E,430,CA,1: chain listed,component 1,1,,,,0.0
-2sic,E,501,CA,1: chain listed,component 1,1,,,,0.0
-2sic,E,502,CA,1: chain listed,component 1,1,,,,0.0
-2sni,E,276,CA,1: chain listed,component 1,1,,,,0.0
-2sni,E,277,CA,1: chain listed,component 1,1,,,,0.0
-4cpa,A,308,GLY,1: chain listed,component 1,5,,,,6.9
-4cpa,I,308,ZN,1: chain listed,component 2,1,,,,58.99
-4cpa,B,308,GLY,2: unlisted polymer chain,dropped,5,,,,0.0
-4cpa,J,309,ZN,2: unlisted polymer chain,dropped,1,,,,0.0
-4htc,H,400,NAG,1: chain listed,component 1,14,,,,0.0
-1dan,L,153,BGC,1: chain listed,component 1,11,,,,0.0
-1dan,L,154,FUC,1: chain listed,component 1,10,,,,29.72
-1dan,L,155,CA,1: chain listed,component 1,1,,,,1.54
-1dan,L,156,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,157,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,158,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,159,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,160,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,161,CA,1: chain listed,component 1,1,,,,0.0
-1dan,L,162,CA,1: chain listed,component 1,1,,,,0.0
-1dan,H,1,0Z6,1: chain listed,component 1,34,,,,0.0
-1dan,H,258,CA,1: chain listed,component 1,1,,,,0.0
-1dan,H,259,CAC,1: chain listed,component 1,5,,,,0.0
-1dan,H,260,CL,1: chain listed,component 1,1,,,,0.0
-2jel,L,801,SO4,1: chain listed,component 1,5,,,,20.43
-2jel,P,802,SO4,1: chain listed,component 2,5,,,,0.0
-1nca,N,475A,NAG,1: chain listed,component 2,14,,,,0.0
-1nca,N,476A,NAG,1: chain listed,component 2,14,,,,0.0
-1nca,N,1,CA,1: chain listed,component 2,1,,,,0.0
-1nca,A,"1,2,3,4,5,6",BMA+MAN+NAG,3: LINK,component 2,72,{'N': 1},{'N': 29},,0.0
-1nmb,N,476A,NAG,1: chain listed,component 2,14,,,,0.0
-1nmb,N,477A,NAG,1: chain listed,component 2,14,,,,0.0
-1nmb,N,478,CA,1: chain listed,component 2,1,,,,0.0
-1nmb,A,"1,2,3,4,5,6,7",BMA+MAN+NAG,3: LINK,component 2,83,{'N': 1},"{'L': 1, 'N': 205, 'H': 8}",contacts both components,57.67
-1dvf,B,1160,ZN,1: chain listed,component 1,1,,,,0.0
-1dvf,C,1159,ZN,1: chain listed,component 2,1,,,,0.0
-1dvf,D,1158,ZN,1: chain listed,component 2,1,,,,19.68
-1nfd,A,214,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,A,215,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,A,216,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,B,248,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,B,249,NAG,1: chain listed,component 2,14,,,,43.31
-1nfd,B,250,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,B,251,NAG,1: chain listed,component 2,14,,,,0.0
-1nfd,C,214,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,C,215,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,C,216,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,D,248,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,D,249,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,D,250,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1nfd,D,251,NAG,2: unlisted polymer chain,dropped,14,,,,0.0
-1ao7,B,100,EMC,1: chain listed,component 2,3,,,,0.0
-1ao7,B,101,EMC,1: chain listed,component 2,3,,,,0.0
-1dfj,I,1A,ACE,1: chain listed,component 2,3,,,,0.0
-1dfj,E,1001,SO4,1: chain listed,component 1,5,,,,43.49
-1dhk,A,500,CA,1: chain listed,component 1,1,,,,0.0
-1dhk,A,498,CL,1: chain listed,component 1,1,,,,0.0
-1dhk,B,512,NAG,1: chain listed,component 2,14,,,,0.0
-1dhk,B,497,CA,1: chain listed,component 2,1,,,,39.22
-1dhk,B,499,CA,1: chain listed,component 2,1,,,,11.73
-1dhk,C,"1,2",NAG,3: LINK,component 2,28,{'B': 1},{'B': 35},,1.65
-1dhk,D,"1,2",NAG,3: LINK,component 2,28,{'B': 1},{'B': 80},,0.0
-1fss,A,990,NAG,1: chain listed,component 1,14,,,,0.0
-1fss,A,901,ZN,1: chain listed,component 1,1,,,,0.0
-1fss,A,902,ZN,1: chain listed,component 1,1,,,,0.0
-1gla,G,600,GOL,1: chain listed,component 1,6,,,,0.0
-1ydr,E,351,IQP,1: chain listed,component 1,20,,,,3.87
-2pcc,A,299,SO4,1: chain listed,component 1,2,,,,0.0
-2pcc,A,296,HEM,1: chain listed,component 1,43,,,,0.0
-2pcc,B,104,HEM,1: chain listed,component 2,43,,,,22.84
-2pcc,C,300,SO4,2: unlisted polymer chain,dropped,2,,,,0.0
-2pcc,C,296,HEM,2: unlisted polymer chain,dropped,43,,,,0.0
-2pcc,D,104,HEM,2: unlisted polymer chain,dropped,43,,,,0.0
-1tx4,B,681,MG,1: chain listed,component 1,1,,,,0.0
-1tx4,B,682,ALF,1: chain listed,component 1,5,,,,5.46
-1tx4,B,680,GDP,1: chain listed,component 1,28,,,,12.64
-1gua,A,171,MG,1: chain listed,component 1,1,,,,0.0
-1gua,A,170,GNP,1: chain listed,component 1,32,,,,0.0
-1gua,B,132,CA,1: chain listed,component 2,1,,,,0.0
-1a2k,C,221,MG,1: chain listed,component 1,1,,,,4.49
-1a2k,C,220,GDP,1: chain listed,component 1,28,,,,0.0
-1a2k,D,221,MG,2: unlisted polymer chain,dropped,1,,,,0.0
-1a2k,D,220,GDP,2: unlisted polymer chain,dropped,28,,,,0.0
-1a2k,E,221,MG,2: unlisted polymer chain,dropped,1,,,,0.0
-1a2k,E,222,SO4,2: unlisted polymer chain,dropped,5,,,,0.0
-1a2k,E,220,GDP,2: unlisted polymer chain,dropped,28,,,,0.0
-1gg2,A,355,GDP,1: chain listed,component 1,28,,,,0.0
-1got,G,355,GDP,1: chain listed,component 2,28,,,,544.31
-2trc,B,341,GD,1: chain listed,component 1,1,,,,5.66
-2trc,P,1,GD,1: chain listed,component 2,1,,,,0.0
-2trc,P,2,GD,1: chain listed,component 2,1,,,,0.0
-2trc,P,3,GD,1: chain listed,component 2,1,,,,0.0
-2trc,P,5,GD,1: chain listed,component 2,1,,,,32.4
-1agr,A,356,MG,1: chain listed,component 1,1,,,,0.0
-1agr,A,357,ALF,1: chain listed,component 1,5,,,,0.0
-1agr,A,355,GDP,1: chain listed,component 1,28,,,,0.0
-1agr,A,358,CIT,1: chain listed,component 1,13,,,,0.0
-1agr,D,356,MG,2: unlisted polymer chain,dropped,1,,,,0.0
-1agr,D,357,ALF,2: unlisted polymer chain,dropped,5,,,,0.0
-1agr,D,355,GDP,2: unlisted polymer chain,dropped,28,,,,0.0
-1agr,D,358,CIT,2: unlisted polymer chain,dropped,13,,,,0.0
-1fin,A,299,ATP,1: chain listed,component 1,31,,,,0.0
-1fin,C,299,ATP,2: unlisted polymer chain,dropped,31,,,,0.0
-1a0o,A,130,MN,2: unlisted polymer chain,dropped,1,,,,0.0
-1a0o,C,1,MN,1: chain listed,component 2,1,,,,0.0
-1a0o,E,130,MN,2: unlisted polymer chain,dropped,1,,,,0.0
-1a0o,G,130,MN,2: unlisted polymer chain,dropped,1,,,,0.0
-1fc2,C,201,SO4,1: chain listed,component 1,5,,,,42.31
-1fc2,A,"2,3,4,5,6",GAL+MAN+NAG,3: LINK,component 2,42,{'D': 1},{'D': 64},,0.0
-1efn,B,710,PBM,2: unlisted polymer chain,dropped,4,,,,0.0
-1efn,D,720,PBM,1: chain listed,component 2,4,,,,0.0
-1atn,A,0,ACE,1: chain listed,component 1,3,,,,0.0
-1atn,A,373,CA,1: chain listed,component 1,1,,,,0.0
-1atn,A,375,ATP,1: chain listed,component 1,31,,,,0.0
-1atn,D,264,CA,1: chain listed,component 2,1,,,,0.0
-1atn,D,265,CA,1: chain listed,component 2,1,,,,0.0
-1atn,D,266,CA,1: chain listed,component 2,1,,,,0.0
-1atn,B,"1,2,3",BMA+NAG,3: LINK,component 2,39,{'D': 1},{'D': 63},,0.0
-2btf,A,0,ACE,1: chain listed,component 1,3,,,,0.0
-2btf,P,0,ACE,1: chain listed,component 2,3,,,,0.0
-2btf,A,1,SR,1: chain listed,component 1,1,,,,0.0
-2btf,A,377,ATP,1: chain listed,component 1,31,,,,0.0
-1tco,A,505,ZN,1: chain listed,component 2,1,,,,0.0
-1tco,A,506,FE,1: chain listed,component 2,1,,,,0.0
-1tco,A,507,PO4,1: chain listed,component 2,5,,,,0.0
-1tco,B,501,CA,1: chain listed,component 2,1,,,,0.0
-1tco,B,502,CA,1: chain listed,component 2,1,,,,0.0
-1tco,B,503,CA,1: chain listed,component 2,1,,,,0.0
-1tco,B,504,CA,1: chain listed,component 2,1,,,,0.0
-1tco,B,508,MYR,1: chain listed,component 2,15,,,,0.0
-1tco,C,509,FK5,1: chain listed,component 1,57,,,,360.24
-1ycs,A,1,ZN,1: chain listed,component 1,1,,,,0.0
+pdb_code,chain,resid,residue,chain_id_component,contacts_comp1,contacts_comp2,evidence,assignment,n_atoms,LINK,contacts,flag,area_lost_A2
+2ptc,E,462,CA,1,21,0,LINK,component 1,1,{'E': 6},{'E': 21},,0.0
+1avw,A,700,CA,1,25,0,LINK,component 1,1,{'A': 6},{'A': 25},,0.0
+1mct,A,246,CA,1,23,0,LINK,component 1,1,{'A': 6},{'A': 23},,0.0
+3tpi,I,59,SO4,2,0,36,contacts,component 2,5,{},{'I': 36},,0.0
+3tpi,I,60,SO4,2,0,10,contacts,component 2,5,{},{'I': 10},,0.0
+3tpi,Z,462,CA,1,22,0,LINK,component 1,1,{'Z': 6},{'Z': 22},,0.0
+1tgs,Z,1,SO4,1,24,0,contacts,component 1,5,{},{'Z': 24},,0.0
+1tgs,Z,800,CA,1,23,0,LINK,component 1,1,{'Z': 6},{'Z': 23},,0.0
+1cbw,I,301,SO4,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,5,{},{'I': 31},,0.0
+1cbw,I,401,SO4,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,5,{},{'I': 30},,0.0
+1ppf,A,"1,2,3,8",BMA+FUC+NAG,,81,0,LINK,component 1,46,{'E': 1},{'E': 81},,0.0
+1ppf,B,"1,2,3,8",BMA+FUC+NAG,,93,0,LINK,component 1,46,{'E': 1},{'E': 93},,0.0
+1cse,E,401,CA,1,23,0,LINK,component 1,1,{'E': 5},{'E': 23},,0.0
+1cse,E,430,CA,1,27,0,LINK,component 1,1,{'E': 7},{'E': 27},,0.0
+2sic,E,501,CA,1,27,0,LINK,component 1,1,{'E': 7},{'E': 27},,0.0
+2sic,E,502,CA,1,19,0,LINK,component 1,1,{'E': 7},{'E': 19},,0.0
+2sni,E,276,CA,1,28,0,LINK,component 1,1,{'E': 7},{'E': 28},,0.0
+2sni,E,277,CA,1,21,0,LINK,component 1,1,{'E': 6},{'E': 21},,0.0
+4cpa,A,308,GLY,1,31,11,contacts,component 1,5,{},"{'I': 11, 'A': 31}",contacts both components,4.21
+4cpa,B,308,GLY,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,5,{},"{'J': 11, 'B': 31}",,0.0
+4cpa,I,308,ZN,2,16,4,"LINK to both, larger contacts",component 1,1,"{'A': 4, 'I': 1}","{'I': 4, 'A': 16}",contacts both components; linked to both components; chain ID component 2 disagrees,5.48
+4cpa,J,309,ZN,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,1,"{'B': 4, 'J': 1}","{'J': 4, 'B': 16}",,0.0
+4htc,H,400,NAG,1,31,0,LINK,component 1,14,{'H': 1},{'H': 31},,0.0
+1dan,H,1,0Z6,1,232,0,LINK,component 1,34,{'H': 2},{'H': 232},,0.0
+1dan,H,258,CA,1,17,0,LINK,component 1,1,{'H': 6},{'H': 17},,0.0
+1dan,H,259,CAC,1,44,0,contacts,component 1,5,{},{'H': 44},,0.0
+1dan,H,260,CL,1,12,0,contacts,component 1,1,{},{'H': 12},,0.0
+1dan,L,153,BGC,1,39,0,LINK,component 1,11,{'L': 1},{'L': 39},,0.0
+1dan,L,154,FUC,1,39,4,LINK,component 1,10,{'L': 1},"{'U': 4, 'L': 39}",contacts both components,29.72
+1dan,L,155,CA,1,23,0,LINK,component 1,1,{'L': 6},{'L': 23},,1.54
+1dan,L,156,CA,1,14,0,LINK,component 1,1,{'L': 7},{'L': 14},,0.0
+1dan,L,157,CA,1,15,0,LINK,component 1,1,{'L': 8},{'L': 15},,0.0
+1dan,L,158,CA,1,28,0,LINK,component 1,1,{'L': 8},{'L': 28},,0.0
+1dan,L,159,CA,1,19,0,LINK,component 1,1,{'L': 8},{'L': 19},,0.0
+1dan,L,160,CA,1,13,0,LINK,component 1,1,{'L': 5},{'L': 13},,0.0
+1dan,L,161,CA,1,7,0,LINK,component 1,1,{'L': 2},{'L': 7},,0.0
+1dan,L,162,CA,1,12,0,LINK,component 1,1,{'L': 4},{'L': 12},,0.0
+2jel,L,801,SO4,1,40,5,contacts,component 1,5,{},"{'P': 5, 'L': 40}",contacts both components,20.43
+2jel,P,802,SO4,2,0,18,contacts,component 2,5,{},{'P': 18},,0.0
+1nca,A,"1,2,3,4,5,6",BMA+MAN+NAG,,0,29,LINK,component 2,72,{'N': 1},{'N': 29},,0.0
+1nca,N,1,CA,2,0,19,LINK,component 2,1,{'N': 4},{'N': 19},,0.0
+1nca,N,475A,NAG,2,0,47,LINK,component 2,14,{'N': 1},{'N': 47},,0.0
+1nca,N,476A,NAG,2,0,44,LINK,component 2,14,{'N': 1},{'N': 44},,0.0
+1nmb,A,"1,2,3,4,5,6,7",BMA+MAN+NAG,,9,205,LINK,component 2,83,{'N': 1},"{'N': 205, 'L': 1, 'H': 8}",contacts both components,57.67
+1nmb,N,476A,NAG,2,0,65,LINK,component 2,14,{'N': 1},{'N': 65},,0.0
+1nmb,N,477A,NAG,2,0,64,LINK,component 2,14,{'N': 1},{'N': 64},,0.0
+1nmb,N,478,CA,2,0,17,LINK,component 2,1,{'N': 5},{'N': 17},,0.0
+1dvf,B,1160,ZN,1,10,0,LINK,component 1,1,{'B': 2},{'B': 10},,0.0
+1dvf,C,1159,ZN,2,0,11,LINK,component 2,1,{'C': 3},{'C': 11},,0.0
+1dvf,D,1158,ZN,2,5,10,"LINK to both, larger contacts",component 2,1,"{'B': 2, 'D': 2}","{'B': 5, 'D': 10}",contacts both components; linked to both components,19.68
+1nfd,A,214,NAG,2,0,40,LINK,component 2,14,{'A': 1},{'A': 40},,0.0
+1nfd,A,215,NAG,2,0,47,LINK,component 2,14,{'A': 1},{'A': 47},,0.0
+1nfd,A,216,NAG,2,0,26,LINK,component 2,14,{'A': 1},{'A': 26},,0.0
+1nfd,B,248,NAG,2,0,49,LINK,component 2,14,{'B': 1},{'B': 49},,0.0
+1nfd,B,249,NAG,2,18,48,LINK,component 2,14,{'B': 1},"{'F': 18, 'B': 48}",contacts both components,43.31
+1nfd,B,250,NAG,2,0,37,LINK,component 2,14,{'B': 1},{'B': 37},,0.0
+1nfd,B,251,NAG,2,0,33,LINK,component 2,14,{'B': 1},{'B': 33},,0.0
+1nfd,C,214,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'C': 1},{'C': 56},,0.0
+1nfd,C,215,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'C': 1},{'C': 35},,0.0
+1nfd,C,216,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'C': 1},{'C': 59},,0.0
+1nfd,D,248,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'D': 1},{'D': 43},,0.0
+1nfd,D,249,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'D': 1},"{'D': 62, 'H': 26}",,0.0
+1nfd,D,250,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'D': 1},{'D': 51},,0.0
+1nfd,D,251,NAG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,14,{'D': 1},{'D': 43},,0.0
+1ao7,B,100,EMC,2,0,37,LINK,component 2,3,{'B': 1},{'B': 37},,0.0
+1ao7,B,101,EMC,2,0,3,LINK,component 2,3,{'B': 1},{'B': 3},,0.0
+1dfj,E,1001,SO4,1,36,20,contacts,component 1,5,{},"{'I': 20, 'E': 36}",contacts both components,43.49
+1dfj,I,1A,ACE,2,0,18,LINK,component 2,3,{'I': 1},{'I': 18},,0.0
+1dhk,A,498,CL,1,11,0,contacts,component 1,1,{},{'A': 11},,0.0
+1dhk,A,500,CA,1,16,0,LINK,component 1,1,{'A': 9},{'A': 16},,0.0
+1dhk,B,497,CA,2,3,11,LINK,component 2,1,{'B': 6},"{'B': 11, 'A': 3}",contacts both components,39.22
+1dhk,B,499,CA,2,0,14,LINK,component 2,1,{'B': 5},{'B': 14},,11.73
+1dhk,B,512,NAG,2,0,39,LINK,component 2,14,{'B': 1},{'B': 39},,0.0
+1dhk,C,"1,2",NAG,,0,35,LINK,component 2,28,{'B': 1},{'B': 35},,1.65
+1dhk,D,"1,2",NAG,,0,80,LINK,component 2,28,{'B': 1},{'B': 80},,0.0
+1fss,A,901,ZN,1,4,0,LINK,component 1,1,{'A': 6},{'A': 4},,0.0
+1fss,A,902,ZN,1,4,0,"LINK to both, larger contacts",component 1,1,"{'A': 3, 'B': 1}",{'A': 4},linked to both components,0.0
+1fss,A,990,NAG,1,30,0,LINK,component 1,14,{'A': 1},{'A': 30},,0.0
+1gla,G,600,GOL,1,88,0,contacts,component 1,6,{},{'G': 88},,0.0
+1ydr,E,351,IQP,1,112,0,contacts,component 1,20,{},{'E': 112},,3.87
+2pcc,A,"296,299",HEM+SO4,1,324,0,LINK,component 1,45,{'A': 1},{'A': 324},,0.0
+2pcc,B,104,HEM,2,6,365,LINK,component 2,43,{'B': 2},"{'B': 365, 'A': 6}",contacts both components,22.84
+2pcc,C,"296,300",HEM+SO4,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,45,{'C': 1},{'C': 327},,0.0
+2pcc,D,104,HEM,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,43,{'D': 2},"{'D': 358, 'C': 5}",,0.0
+1tx4,B,"680,681,682",ALF+GDP+MG,1,279,24,LINK,component 1,34,{'B': 5},"{'B': 279, 'A': 24}",contacts both components,18.1
+1gua,A,"170,171",GNP+MG,1,288,0,LINK,component 1,33,{'A': 4},{'A': 288},,0.0
+1gua,B,132,CA,2,0,9,LINK,component 2,1,{'B': 8},{'B': 9},,0.0
+1a2k,C,"220,221",GDP+MG,1,221,0,LINK,component 1,29,{'C': 5},{'C': 221},,4.49
+1a2k,D,"220,221",GDP+MG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,29,{'D': 5},"{'D': 227, 'A': 1}",,0.0
+1a2k,E,"220,221",GDP+MG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,29,{'E': 5},{'E': 214},,0.0
+1a2k,E,222,SO4,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,5,{},{'E': 25},,0.0
+1gg2,A,355,GDP,1,275,0,contacts,component 1,28,{},{'A': 275},,0.0
+1got,G,355,GDP,2,269,0,contacts,component 1,28,{},{'A': 269},chain ID component 2 disagrees,0.0
+2trc,B,341,GD,1,6,0,LINK,component 1,1,{'B': 3},{'B': 6},,5.66
+2trc,P,1,GD,2,0,6,LINK,component 2,1,{'P': 4},{'P': 6},,0.0
+2trc,P,2,GD,2,0,3,"LINK to both, larger contacts",component 2,1,"{'G': 2, 'P': 1}",{'P': 3},linked to both components,0.0
+2trc,P,3,GD,2,0,3,"LINK to both, larger contacts",component 2,1,"{'G': 1, 'P': 2}",{'P': 3},linked to both components,0.0
+2trc,P,5,GD,2,1,3,LINK,component 2,1,{'P': 1},"{'P': 3, 'B': 1}",contacts both components,32.4
+1agr,A,"355,356,357",ALF+GDP+MG,1,380,0,LINK,component 1,34,{'A': 5},{'A': 380},,0.0
+1agr,A,358,CIT,1,37,0,contacts,component 1,13,{},"{'D': 56, 'A': 37}",,0.0
+1agr,D,"355,356,357",ALF+GDP+MG,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,34,{'D': 5},{'D': 377},,0.0
+1agr,D,358,CIT,,55,0,"unlisted polymer chain (dropped, audit only)",dropped,13,{},"{'D': 37, 'A': 55}",dropped ligand contacts component 1 (55 atoms),0.0
+1fin,A,299,ATP,1,115,0,contacts,component 1,31,{},{'A': 115},,0.0
+1fin,C,299,ATP,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,31,{},{'C': 152},,0.0
+1a0o,A,130,MN,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,1,{'A': 3},{'A': 12},,0.0
+1a0o,C,1,MN,2,0,10,LINK,component 2,1,{'C': 3},{'C': 10},,0.0
+1a0o,E,130,MN,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,1,{'E': 3},{'E': 11},,0.0
+1a0o,G,130,MN,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,1,{'G': 3},{'G': 12},,0.0
+1fc2,A,"2,3,4,5,6",GAL+MAN+NAG,,0,64,contacts,component 2,42,{},{'D': 64},,0.0
+1fc2,C,201,SO4,1,8,1,contacts,component 1,5,{},"{'D': 1, 'C': 8}",contacts both components,42.31
+1efn,B,710,PBM,,0,0,"unlisted polymer chain (dropped, audit only)",dropped,4,"{'B': 1, 'D': 1}",{'B': 16},,0.0
+1efn,D,720,PBM,2,0,8,contacts,component 2,4,{},"{'B': 12, 'D': 8}",,0.0
+1atn,A,0,ACE,1,36,0,LINK,component 1,3,{'A': 1},{'A': 36},,0.0
+1atn,A,"373,375",ATP+CA,1,271,0,LINK,component 1,32,{'A': 1},{'A': 271},,0.0
+1atn,B,"1,2,3",BMA+NAG,,0,63,LINK,component 2,39,{'D': 1},{'D': 63},,0.0
+1atn,D,264,CA,2,0,17,LINK,component 2,1,{'D': 6},{'D': 17},,0.0
+1atn,D,265,CA,2,0,17,LINK,component 2,1,{'D': 6},{'D': 17},,0.0
+1atn,D,266,CA,2,0,15,LINK,component 2,1,{'D': 2},{'D': 15},,0.0
+2btf,A,0,ACE,1,34,0,LINK,component 1,3,{'A': 1},{'A': 34},,0.0
+2btf,A,"1,377",ATP+SR,1,269,0,LINK,component 1,32,{'A': 1},{'A': 269},,0.0
+2btf,P,0,ACE,2,0,30,LINK,component 2,3,{'P': 1},{'P': 30},,0.0
+1tco,A,"505,507",PO4+ZN,2,0,70,LINK,component 2,6,{'A': 4},{'A': 70},,0.0
+1tco,A,506,FE,2,0,18,LINK,component 2,1,{'A': 3},{'A': 18},,0.0
+1tco,B,501,CA,2,0,21,LINK,component 2,1,{'B': 7},{'B': 21},,0.0
+1tco,B,502,CA,2,0,23,LINK,component 2,1,{'B': 7},{'B': 23},,0.0
+1tco,B,503,CA,2,0,18,LINK,component 2,1,{'B': 7},{'B': 18},,0.0
+1tco,B,504,CA,2,0,24,LINK,component 2,1,{'B': 8},{'B': 24},,0.0
+1tco,B,508,MYR,2,0,59,LINK,component 2,15,{'B': 1},{'B': 59},,0.0
+1tco,C,509,FK5,1,175,98,contacts,component 1,57,{},"{'B': 19, 'A': 79, 'C': 175}",contacts both components,360.24
+1ycs,A,1,ZN,1,17,0,LINK,component 1,1,{'A': 4},{'A': 17},,0.0

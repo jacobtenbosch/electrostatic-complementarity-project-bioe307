@@ -41,8 +41,9 @@ RESULT_FIELDS = [
 ]
 FALLBACK_FIELDS = ["pdb_code", "chain", "residue", "resid", "atom", "element",
                    "radius_A", "reason"]
-LIGAND_FIELDS = ["pdb_code", "chain", "resid", "residue", "rule", "assignment",
-                 "n_atoms", "LINK", "contacts", "flag", "area_lost_A2"]
+LIGAND_FIELDS = ["pdb_code", "chain", "resid", "residue", "chain_id_component", "contacts_comp1",
+                 "contacts_comp2", "evidence", "assignment", "n_atoms", "LINK", "contacts", "flag",
+                 "area_lost_A2"]
 MODRES_FIELDS = ["pdb_code", "residue", "chain", "resid", "identified_by", "parent",
                  "outcome"]
 
@@ -165,8 +166,8 @@ def main():
             fk = [r for r in prep.ligand_rows if r["residue"] == "FK5"]
             for r in fk:
                 share = 100 * r["area_lost_A2"] / res["B_component_1"] if res["B_component_1"] else float("nan")
-                print(f"    1tco FK506 (FK5, chain {r['chain']}): {r['assignment']} via rule "
-                      f"{r['rule']}; area lost {r['area_lost_A2']:.1f} A^2 = {share:.1f}% of "
+                print(f"    1tco FK506 (FK5, chain {r['chain']}): {r['assignment']} via "
+                      f"{r['evidence']}; area lost {r['area_lost_A2']:.1f} A^2 = {share:.1f}% of "
                       f"B_component_1")
 
     rd, ld = a.results_dir, a.logs_dir

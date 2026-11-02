@@ -40,6 +40,7 @@ ppi-interfaces/
 │   ├── radius_fallback_log.csv, ligand_assignment_log.csv, modified_residue_log.csv  # Phase 2
 ├── results/
 │   ├── interface_areas.csv # B per complex (Phase 2)
+│   ├── ligand_rule_change_report.md
 │   └── nslices_sensitivity.csv
 ├── figures/
 │   ├── fig1_interface_area_histogram.png
@@ -52,6 +53,8 @@ ppi-interfaces/
 │   ├── classify_atoms.py   # Phase 3 entry point (A/B/C classes, Table 3)
 │   ├── plot_atom_classes.py # Figure 2 equivalent (A/B/C fractions per group)
 │   ├── test_atom_classification.py
+│   ├── test_ligand_assignment.py
+│   ├── ligand_rule_report.py # before/after report for the ligand rule change
 │   ├── hbond_interface.py  # Phase 5a entry point (classification, Tables 5A/5B)
 │   ├── hbplus_io.py        # HBPLUS subprocess wrapper + .hb2 parser
 │   └── test_hbond_classification.py
@@ -131,9 +134,8 @@ areas, using the paper's group radii (`data/radii/`) instead of a built-in
 classifier. Components are all chains listed in `chain_assignments.csv`; chains in
 neither list are absent from every calculation. Preparation: waters, hydrogens and
 occupancy-0.00 atoms removed; highest-occupancy altloc kept; modified residues
-(MODRES or peptide-bonded HETATM) treated as protein; other HETATM kept as
-cofactors and assigned by chain ID, or for ligand-only chain IDs (glycans) by LINK
-records, falling back to contacts within 4.5 A. Atoms with no table entry use an
+(MODRES or peptide-bonded HETATM) treated as protein; every other HETATM group is a
+ligand, assigned to a component by evidence (see "Ligand assignment" below). Atoms with no table entry use an
 element radius (C/N/O/S: the paper's trigonal values; other elements: FreeSASA's
 element table) and every one is written to `logs/radius_fallback_log.csv`.
 Residues `GLX`/`ASX` (Glu/Gln and Asp/Asn ambiguity, element `X`) use explicit
@@ -144,6 +146,34 @@ is logged in `logs/radius_fallback_log.csv` and counted in `n_radius_fallbacks`.
 Only GLX in 4cpa chain I occurs in this dataset (ASX is absent); its CB/CG have no
 table entry and take the logged element carbon value.
 No parameter is tuned toward the published values.
+
+#### Ligand assignment
+
+Non-protein HETATM groups (cofactors, ions, glycans) are assigned to a component by evidence, never by the
+chain letter alone (a chain ID is only a label and can match a polymer chain of the other component).
+Ligand residues bonded to each other by LINK records form one cluster, and each cluster is assigned once:
+
+1. A LINK to a polymer residue of exactly one component decides, even if the cluster has more contacts with
+   the other component (such a case is flagged). LINKs to both components fall back to the contact count;
+   equal counts raise `AmbiguousLigand` for a manual decision.
+2. Otherwise the component with more contacts, i.e. more polymer atoms (ATOM atoms plus kept modified-residue
+   atoms) within 4.5 A of any ligand atom.
+3. If the evidence ties (including no contacts), the chain letter's component breaks the tie; a non-zero tie
+   with no chain-letter component raises `AmbiguousLigand`; a ligand-only chain with no contacts is dropped.
+4. Ligands on an unlisted polymer chain are dropped (unchanged); their contacts with kept components are
+   reported in the log (audit only).
+
+`logs/ligand_assignment_log.csv` records, per cluster, the chain-letter component, the contact counts for both
+components, the evidence used, and a flag wherever the chain letter disagrees with the decision.
+
+**What changed and why.** Earlier versions gave a ligand to the component owning its chain letter without
+checking where it sits. That misassigned 1got GDP (chain G; 269 contacts with component 1, 0 with component 2)
+and 4cpa ZN (LINK to both components, 16 vs 4 contacts). Re-running with the evidence-based rule changed only
+those two (B: 1got 3283.6 -> 2489.8 A^2, 4cpa 1193.0 -> 1160.8 A^2; mean B over 72 complexes 1914.6 -> 1903.2).
+Before/after details: `results/ligand_rule_change_report.md` (`scripts/ligand_rule_report.py`); tests:
+`scripts/test_ligand_assignment.py`. One audit finding is left for a decision: 1agr citrate (chain D, an
+unlisted chain) is dropped but has 55 contacts with component 1. HBPLUS (Phase 5a) never receives ligands, so
+its results are unchanged.
 
 ### Interface hydrogen bonds (Phase 5a)
 
@@ -211,13 +241,13 @@ Outputs: `results/atom_classes.csv` (every atom, gitignored), `atom_class_per_co
 `atom_class_table3.csv` (ours vs `data/reference/paper_table3.csv` with differences),
 `atom_class_run_report.md`. Paper values are comparison only.
 
-**Results (72 complexes).** Interface atoms 217 vs 211 (paper); contact fraction 0.52 vs 0.51 and contact
-area 0.77 vs 0.76 agree; main/side-chain area 0.20/0.79 vs 0.19/0.80; accessible surface (free)
-0.23/0.76/0.008 vs 0.22/0.77/0.006. Known deviations (reported, not tuned): buried-atom fraction 0.23 vs
-0.35 (area 0.23 vs 0.26); non-protein interface share 0.008 vs 0.004; residues per interface 57 vs 52; per-side
-atom counts B/C/A 24/32/53 vs the Figure 2b illustration 29/22/28 (rough check only). 1492 interface atoms
+**Results (72 complexes, after the ligand-rule fix).** Interface atoms 216 vs 211 (paper); contact fraction 0.52
+vs 0.51 and contact area 0.77 vs 0.76 agree; main/side-chain area 0.20/0.80 vs 0.19/0.80; accessible surface
+(free) 0.23/0.76/0.007 vs 0.22/0.77/0.006. Known deviations (reported, not tuned): buried-atom fraction 0.23 vs
+0.35 (area 0.23 vs 0.26); non-protein interface share 0.005 vs 0.004; residues per interface 57 vs 52; per-side
+atom counts B/C/A 24/31/53 vs the Figure 2b illustration 29/22/28 (rough check only). 1487 interface atoms
 that are buried fail the +0.5 A contact test (they are shaded by partner atoms 0.5-2.8 A beyond contact) and
-353 contact atoms lose no surface; none are forced into a class.
+342 contact atoms lose no surface; none are forced into a class.
 
 ## Data provenance
 
