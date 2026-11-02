@@ -1,0 +1,8 @@
+pair_a,pair_b,ours_distance,ours_distance_pooled,paper_distance,diff,recomputed_from_paper_columns,inputs
+complexes_surface,complexes_interface,2.5509,2.6012,2.6000,-0.0491,2.6010,complexes_surface: our complexes (mean of complexes); complexes_interface: our complexes (mean of complexes)
+complexes_surface,oligomers_surface,1.3023,1.2153,1.2000,0.1023,1.1927,complexes_surface: our complexes (mean of complexes); oligomers_surface: paper oligomer column
+complexes_interface,oligomers_interface,2.0002,1.9518,1.9000,0.1002,1.9638,complexes_interface: our complexes (mean of complexes); oligomers_interface: paper oligomer column
+oligomers_surface,oligomers_interface,3.6571,,3.7000,-0.0429,3.6571,oligomers_surface: paper oligomer column; oligomers_interface: paper oligomer column
+oligomers_surface,oligomers_interior,3.8954,,3.9000,-0.0046,3.8954,oligomers_surface: paper oligomer column; oligomers_interior: paper oligomer column
+oligomers_interface,oligomers_interior,1.3430,,1.3000,0.0430,1.3430,oligomers_interface: paper oligomer column; oligomers_interior: paper oligomer column
+complexes_interface,oligomers_interior,2.6598,2.6147,2.6000,0.0598,2.6034,complexes_interface: our complexes (mean of complexes); oligomers_interior: paper oligomer column

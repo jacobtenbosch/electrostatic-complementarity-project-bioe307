@@ -19,7 +19,7 @@ rather than just summarizing the paper's findings.
       coordinates never deposited to the PDB and are excluded).
 - [x] **Phase 2 — Interface area (ASA) via FreeSASA**: B for each complex, Figure 1 equivalent
 - [x] **Phase 3 — Atom classification (A/B/C) and Table 3**: interface atoms split into peripheral / contact / buried (Voronoi packing density is a separate later phase)
-- [ ] Phase 4 — Chemical/amino-acid composition of interfaces
+- [x] **Phase 4 — Chemical character and amino acid composition**: Table 6 (left columns), Figure 3, Table 4, Figure 4 composition distances (table only)
 - [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
 - [ ] Phase 5b — Interface water molecules
 - [ ] Packing density (Voronoi) — own later phase
@@ -57,11 +57,15 @@ ppi-interfaces/
 │   ├── ligand_rule_report.py # before/after report for the ligand rule change
 │   ├── hbond_interface.py  # Phase 5a entry point (classification, Tables 5A/5B)
 │   ├── hbplus_io.py        # HBPLUS subprocess wrapper + .hb2 parser
-│   └── test_hbond_classification.py
+│   ├── test_hbond_classification.py
+│   ├── chemical_composition.py  # Phase 4 entry point (Table 6 left columns, Table 4, distances)
+│   ├── plot_chemical_character.py  # Figure 3 equivalent
+│   └── test_chemical_composition.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
 ├── classify-atoms          # wrapper: runs classify_atoms.py via the venv
 ├── hbond-interfaces        # wrapper: runs hbond_interface.py via the venv
+├── chemical-composition    # wrapper: runs chemical_composition.py via the venv
 └── requirements.txt
 ```
 
@@ -248,6 +252,61 @@ vs 0.51 and contact area 0.77 vs 0.76 agree; main/side-chain area 0.20/0.80 vs 0
 atom counts B/C/A 24/31/53 vs the Figure 2b illustration 29/22/28 (rough check only). 1487 interface atoms
 that are buried fail the +0.5 A contact test (they are shaded by partner atoms 0.5-2.8 A beyond contact) and
 342 contact atoms lose no surface; none are forced into a class.
+
+### Chemical character and amino acid composition (Phase 4)
+
+```bash
+./chemical-composition [--only 2ptc 1tco]       # --only writes *.partial.* files only
+./venv/bin/python3 scripts/plot_chemical_character.py
+./venv/bin/python3 scripts/test_chemical_composition.py
+```
+
+Reads `results/atom_classes.csv` (Phase 2/3 per-atom areas, nothing recomputed; the run fails if a
+complex's interface-area total differs from B in `interface_areas.csv`). Interface area of an atom =
+`area_alone - area_complex`.
+
+*Atom types* (the paper allots chemical groups, not atoms; these atom rules are this project's choice):
+charged = Arg NE/NH1/NH2/CZ, Lys NZ, Asp CG/OD1/OD2, Glu CD/OE1/OE2 (His and chain termini are not charged);
+neutral polar = every other N/O/S atom of protein residues plus backbone C, Asn CG, Gln CD; non-polar = all
+other carbons. Modified residues use the rules of their parent (`logs/modified_residue_log.csv`) when the atom
+name exists there, else an element rule (C non-polar; N, O, S, P, Se polar); UNK uses backbone name rules plus
+the element rule; GLX: CB, CG non-polar, CD/XE1/XE2 neutral polar. Every such atom is listed in
+`logs/chemical_fallback_log.csv`. Non-protein groups are a separate fourth column: percentages are shares of the
+TOTAL interface area, so the three types sum to 100 minus `non_protein_pct`.
+
+*Composition*: each residue contributes all its atoms to its residue type (parent for modified residues; UNK,
+GLX and non-protein groups -> Others). Column B = share of interface area, column A = share of the complexes'
+accessible area (`area_complex`, all atoms of both components). Ratio = (R+K+D+E)/(I+L+V+F+M) of the column
+sums. Distances: f = sqrt((1/19) sum_i (f_i - f_i')^2) over the 20 types, percent; the oligomer columns of
+Table 4 (Janin et al. 1988) are copied from `data/reference/paper_table4.csv` as inputs, and the three
+oligomer-only distances are recomputed from them as an implementation check.
+
+Averages: headline = mean of per-complex values, pooled value beside it; SD = sample SD (ddof=1; the paper does
+not say). Table 6 groups come from `type` in `chain_assignments.csv` (A protease-inhibitor, B large, C
+antibody-antigen, D enzyme complexes, E G-proteins, F misc); paper mean/SD per group are computed here from the
+matched Table 6 rows (paper codes 1a0b/1jel = repo 1a0o/2jel; gift complexes *1-*3 have no repo data and are left out).
+
+Outputs: `results/chemical_character_per_complex.csv`, `chemical_character_table6.csv` (per complex, group
+means/SD, Pearson correlations, paper text reference rows), `aa_composition_per_complex.csv` (long),
+`aa_composition_table4.csv`, `aa_distances.csv`, `chemical_run_report.md`,
+`figures/fig3_chemical_character_histograms.png` (three histograms, stacked by group, bin width 2 %).
+No pass/fail thresholds: differences are reported only.
+
+**Results (72 complexes).** Table 6, mean of complexes, ours vs paper: non-polar/neutral polar/charged
+55.3/29.3/14.9 vs 55.8/28.8/14.8 (text: 56/29/15); interface atoms 215.6 vs 210.4. Per-complex Pearson r with
+the paper: 0.971 / 0.979 / 0.981 (non-polar / polar / charged), 0.985 (interface atoms). Largest group
+differences are small (non-polar -1.5 for large protease complexes, interface atoms +7 to +9 for
+antibody-antigen, enzyme and misc). Table 4: Arg is the largest interface contribution (10.4 vs 10.1);
+aromatic share interface/surface 21.9/8.9 (paper 21/8), aliphatic 16.3/11.3 (17/11); Ratio surface/interface
+2.7/1.3 (2.9/1.3). Distances (ours vs paper): surface-interface 2.55 vs 2.6, surface-oligomer surface 1.30 vs
+1.2, interface-oligomer interface 2.00 vs 1.9, interface-oligomer interior 2.66 vs 2.6; oligomer-only 3.66, 3.90,
+1.34 vs 3.7, 3.9, 1.3.
+Deviations (reported, not tuned): contact/buried non-polar share is 57/59 % by area but 55/54 % by atom count
+vs the paper's 58/63 % (the paper does not say area or count; both are reported); accessible-surface non-polar
+51.8 % vs 53 %; the 57/24/19 small-globular-protein reference is copied unchanged and differs from our complex
+surface (51.8/30.3/17.1) by construction; negative charged share 6.2 % (interface) and 8.9 % (surface) vs 6.7 and
+9.1 %. Parent-residue rules mean PCA (parent Glu in one case) and CGU (Gla) atoms follow Glu's charged rule where the
+atom name exists; their extra atoms use the element rule.
 
 ## Data provenance
 

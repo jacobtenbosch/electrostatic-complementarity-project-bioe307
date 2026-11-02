@@ -1,0 +1,106 @@
+pdb_code,chain,resid,residue,parent,atom,element,type,rule,interface_area
+1stf,E,25,CCS,CYS,CD,C,nonpolar,atom not in parent CYS: element rule (C),8.2384
+1stf,E,25,CCS,CYS,CE,C,nonpolar,atom not in parent CYS: element rule (C),6.7391
+1stf,E,25,CCS,CYS,OZ1,O,polar,atom not in parent CYS: element rule (O),12.5389
+1stf,E,25,CCS,CYS,OZ2,O,polar,atom not in parent CYS: element rule (O),3.7062
+4cpa,I,2,GLX,GLX,CB,C,nonpolar,GLX explicit rule,0.0000
+4cpa,I,2,GLX,GLX,CG,C,nonpolar,GLX explicit rule,0.0000
+4cpa,I,2,GLX,GLX,CD,C,polar,GLX explicit rule,0.0000
+4cpa,I,2,GLX,GLX,XE1,X,polar,GLX explicit rule,0.0000
+4cpa,I,2,GLX,GLX,XE2,X,polar,GLX explicit rule,0.0000
+1dan,L,6,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,6,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,6,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,6,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,6,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,6,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,7,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,7,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,7,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,7,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,7,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,7,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,14,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,14,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,14,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,14,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,14,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,14,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,16,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,16,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,16,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,16,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,16,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,16,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,19,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,19,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,19,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,19,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,19,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,19,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,20,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,20,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,20,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,20,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,20,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,20,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,25,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,25,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,25,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,25,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,25,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,25,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,26,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,26,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,26,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,26,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,26,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,26,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,29,CGU,GLU,CD1,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,29,CGU,GLU,CD2,C,nonpolar,atom not in parent GLU: element rule (C),0.0000
+1dan,L,29,CGU,GLU,OE11,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,29,CGU,GLU,OE12,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,29,CGU,GLU,OE21,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dan,L,29,CGU,GLU,OE22,O,polar,atom not in parent GLU: element rule (O),0.0000
+3hfl,H,1,PCA,GLU,OE,O,polar,atom not in parent GLU: element rule (O),0.0000
+1dhk,A,1,PCA,GLN,OE,O,polar,atom not in parent GLN: element rule (O),0.0000
+1ydr,E,197,TPO,THR,P,P,polar,atom not in parent THR: element rule (P),0.0000
+1ydr,E,197,TPO,THR,O1P,O,polar,atom not in parent THR: element rule (O),0.0000
+1ydr,E,197,TPO,THR,O2P,O,polar,atom not in parent THR: element rule (O),0.0000
+1ydr,E,197,TPO,THR,O3P,O,polar,atom not in parent THR: element rule (O),0.0000
+1ydr,E,338,SEP,SER,P,P,polar,atom not in parent SER: element rule (P),0.0000
+1ydr,E,338,SEP,SER,O1P,O,polar,atom not in parent SER: element rule (O),0.0000
+1ydr,E,338,SEP,SER,O2P,O,polar,atom not in parent SER: element rule (O),0.0000
+1ydr,E,338,SEP,SER,O3P,O,polar,atom not in parent SER: element rule (O),0.0000
+1got,A,49,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,84,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,104,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,106,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,115,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,119,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,194,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,236,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,239,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,243,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,308,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1got,A,319,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+2trc,P,68,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),9.1571
+2trc,P,72,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.3945
+2trc,P,98,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),39.8714
+2trc,P,101,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),17.9239
+2trc,P,164,MSE,MET,SE,SE,polar,atom not in parent MET: element rule (SE),0.0000
+1atn,A,73,HIC,HIS,CZ,C,nonpolar,atom not in parent HIS: element rule (C),0.0000
+2btf,A,73,HIC,HIS,CZ,C,nonpolar,atom not in parent HIS: element rule (C),0.0000
+1seb,C,1,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,2,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,3,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,4,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,5,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,6,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,7,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,8,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,9,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,10,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,11,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,12,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
+1seb,C,13,UNK,UNK,CB,C,nonpolar,UNK: element rule (C),0.0000
