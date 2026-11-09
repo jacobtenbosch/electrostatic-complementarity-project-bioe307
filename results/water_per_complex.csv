@@ -1,0 +1,37 @@
+pdb_code,class,resolution_paper,status,my_nwat,paper_nwat,difference,n_waters_in_file,B,flags,warnings,n_ligand_dependent,n_on_unselected_chain
+2ptc,protease-inhibitor,1.9,ok,18,18,0,157,1428.709,,,0,0
+1avw,protease-inhibitor,1.8,ok,12,12,0,142,1746.689,,,0,0
+1mct,protease-inhibitor,1.6,ok,12,13,-1,135,1511.82,,,0,0
+3tpi,protease-inhibitor,1.9,ok,17,17,0,152,1422.022,,,0,0
+1tgs,protease-inhibitor,1.8,ok,17,18,-1,162,1682.267,,,0,0
+1cho,protease-inhibitor,1.8,ok,19,17,2,221,1466.738,,,0,0
+1acb,protease-inhibitor,2.0,ok,7,7,0,142,1517.587,,,0,0
+1ppf,protease-inhibitor,1.8,ok,17,18,-1,272,1324.361,,,0,0
+1fle,protease-inhibitor,1.9,ok,11,11,0,157,1771.737,,,0,0
+1hia,protease-inhibitor,2.4,ok,14,14,0,304,1744.727,,,0,0
+3sgb,protease-inhibitor,1.8,ok,16,16,0,182,1268.914,,,0,0
+1mkw,protease-inhibitor,2.3,ok,6,6,0,205,1283.404,,,0,0
+1cse,protease-inhibitor,1.2,ok,23,23,0,432,1487.387,,,0,0
+2sic,protease-inhibitor,1.8,ok,20,20,0,258,1615.143,,,0,0
+2sni,protease-inhibitor,2.1,ok,11,10,1,168,1630.695,,,0,0
+1stf,protease-inhibitor,2.4,ok,12,13,-1,142,1668.621,,,0,0
+1bth,large,2.3,ok,5,5,0,113,2239.229,,,0,0
+4htc,large,2.3,ok,37,38,-1,262,3312.454,,,0,0
+1dan,large,2.0,ok,30,28,2,239,3474.322,,,0,0
+1vfb,antibody-antigen,1.8,ok,28,28,0,48,1381.074,,,0,0
+1mlc,antibody-antigen,2.1,ok,6,7,-1,210,1392.502,HEADER_RES_DISAGREES,PDB header resolution 2.5 vs paper 2.1 (audit only),0,0
+1jhl,antibody-antigen,2.4,ok,0,,,0,1244.285,NO_WATERS_IN_FILE;NO_PAPER_NWAT,,0,0
+1osp,antibody-antigen,2.0,ok,26,27,-1,328,1476.337,,,0,0
+1dvf,antibody-antigen,1.9,ok,15,15,0,157,1635.915,,,0,0
+1brs,enzyme complexes,2.0,ok,33,32,1,513,1559.532,,,0,0
+1dhk,enzyme complexes,1.9,ok,35,37,-2,322,3061.075,,,0,0
+1ydr,enzyme complexes,2.2,ok,6,6,0,18,2001.926,,,0,0
+2pcc,enzyme complexes,2.3,ok,15,15,0,503,1144.815,,,0,0
+1tx4,G-proteins,1.6,ok,51,50,1,497,2280.404,,1 interface water(s) depend on ligand atoms,1,0
+1gua,G-proteins,2.0,ok,5,7,-2,89,1293.931,,,0,0
+1gg2,G-proteins,2.4,ok,11,10,1,348,2342.349,,,0,0
+1got,G-proteins,2.0,ok,35,36,-1,616,2489.793,,,0,0
+2trc,G-proteins,2.4,ok,26,26,0,234,4689.346,,,0,0
+1fin,G-proteins,2.3,ok,17,18,-1,416,3397.808,,,0,0
+1ak4,misc,2.4,ok,3,3,0,107,1084.344,,,0,0
+1ycs,misc,2.2,ok,8,8,0,275,1505.374,,,0,0

@@ -21,7 +21,7 @@ rather than just summarizing the paper's findings.
 - [x] **Phase 3 — Atom classification (A/B/C) and Table 3**: interface atoms split into peripheral / contact / buried (Voronoi packing density is a separate later phase)
 - [x] **Phase 4 — Chemical character and amino acid composition**: Table 6 (left columns), Figure 3, Table 4, Figure 4 composition distances (table only)
 - [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
-- [ ] Phase 5b — Interface water molecules
+- [x] **Phase 5b — Interface water molecules**: Nwat per complex for the paper's <= 2.4 A subset
 - [ ] Packing density (Voronoi) — own later phase
 
 ## Repository structure
@@ -60,12 +60,15 @@ ppi-interfaces/
 │   ├── test_hbond_classification.py
 │   ├── chemical_composition.py  # Phase 4 entry point (Table 6 left columns, Table 4, distances)
 │   ├── plot_chemical_character.py  # Figure 3 equivalent
-│   └── test_chemical_composition.py
+│   ├── test_chemical_composition.py
+│   ├── interface_waters.py # Phase 5b entry point (Nwat, interface water molecules)
+│   └── test_interface_waters.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
 ├── classify-atoms          # wrapper: runs classify_atoms.py via the venv
 ├── hbond-interfaces        # wrapper: runs hbond_interface.py via the venv
 ├── chemical-composition    # wrapper: runs chemical_composition.py via the venv
+├── interface-waters        # wrapper: runs interface_waters.py via the venv
 └── requirements.txt
 ```
 
@@ -220,6 +223,47 @@ is 10.07 (paper 10.1 over 75). Table 5A bond types (MM 0.247, MS 0.399, SS 0.354
 - Charged vs neutral bonds: 0.47 / 0.53 here vs 0.30 / 0.70 in the paper, although the Arg/Lys
   and Asp/Glu group fractions of Table 5B match. The paper's "charged" definition is probably
   narrower than "either partner is Arg/Lys/Asp/Glu"; no adjustment was made.
+
+### Interface water molecules (Phase 5b)
+
+```bash
+./interface-waters [--only 1cho 2ptc]     # --only writes *.partial.* files only
+./venv/bin/python3 scripts/test_interface_waters.py
+```
+
+Rule (paper: "within the sum of the van der Waals radii, plus 1 A, of atoms of both proteins"): a water is an
+interface water if some atom of component 1 **and** some atom of component 2 satisfy
+`d(water O, atom) <= 1.40 + r_atom + 1.0 A` (inclusive, 1e-9 tolerance). Each water counts once. Atoms,
+components, ligand assignment and radii are exactly those of Phase 2 (`structure_prep.prepare()`, unchanged); no
+earlier-phase file was edited. Waters are read separately in `interface_waters.py` (via the unchanged
+`parse_pdb`): oxygen of HOH/DOD only (water hydrogens ignored), occupancy 0.00 dropped, highest-occupancy altloc
+kept per (chain, resid, resname). The water's own chain ID plays no role, and a water near only an unselected copy
+of the complex fails because those atoms are never tested.
+
+Subset: complexes whose **paper** Table 1 `Res` is <= 2.4 A (2.4 included), taken from
+`data/reference/paper_table1_nwat.csv` (all 75 rows transcribed from the paper; the run aborts if the
+transcription does not reproduce the paper's mean 18.3, s.d. 11.1, range 3-50, n = 36). That gives 36 of the 72
+repo complexes; PDB header resolutions are only audited. 1a0o (paper 1a0b, Res 2.9) and 2jel (paper 1jel, Res
+2.8) are outside it. The paper's own 36 include *3 (not in the PDB), so 35 repo complexes have a paper Nwat to
+compare against; the 36th is **1jhl** (Res 2.4), for which the paper prints no Nwat and whose file contains no
+waters (my Nwat 0; excluded from the paper comparison). Paper values are read only after the calculation.
+
+Outputs: `results/water_per_complex.csv` (my vs paper Nwat, waters in file, B, flags, audit counts),
+`results/water_interface_waters.csv` (every interface water, for auditing), `results/water_run_report.md`,
+`logs/water_run_log.csv`.
+
+Assumptions and judgement calls (nothing tuned): **r_water = 1.40 A** is an assumption (the paper does not state
+it; no sensitivity analysis); partially occupied waters count as 1; ligand atoms count as members of the
+component the Phase 2 evidence rule gave them (`n_ligand_dependent` audits waters that pass only because of a
+ligand); dropped ligands are not tested.
+
+**Results (36 complexes analysed, 35 with a paper value; details in `results/water_run_report.md`).** On the 35
+matched rows the mean is 17.83 (s.d. 11.07) vs 17.97 (11.02) for the paper's values on the same rows (published
+18.3 / 11.1 include *3). 18 complexes match exactly, 31 are within +-1 and all 35 within +-3 (per-complex r with
+the paper 0.997). The largest differences are +-2 (1cho +2, 1dan +2, 1dhk -2, 1gua -2). Nwat vs B: r = 0.46
+(paper about 0.5); 0.94 waters per 100 A^2 (paper about 1). Audit notes: only one interface water depends on a
+ligand (1tx4); no interface water carries an unselected chain ID; the header audit disagrees with the paper's Res
+about the cutoff for 1mlc (paper 2.1, header 2.50) and 1nmb (paper 2.5, header 2.20), and the paper's Res decides.
 
 ### Atom classification (Phase 3)
 
