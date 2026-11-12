@@ -8,3 +8,7 @@ results/hbplus_raw/
 hbdebug.dat
 results/atom_classes.csv
 results/atom_classes.partial.csv
+cache/
+results/voronoi_atoms.csv
+results/voronoi_atoms.partial.csv
+data/vo_monomers/

@@ -22,7 +22,7 @@ rather than just summarizing the paper's findings.
 - [x] **Phase 4 — Chemical character and amino acid composition**: Table 6 (left columns), Figure 3, Table 4, Figure 4 composition distances (table only)
 - [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
 - [x] **Phase 5b — Interface water molecules**: Nwat per complex for the paper's <= 2.4 A subset
-- [ ] Packing density (Voronoi) — own later phase
+- [x] **Phase 6 — Packing density (Voronoi)**: V/Vo and V'/Vo (Table 6 volume columns), Figure 5
 
 ## Repository structure
 
@@ -33,6 +33,7 @@ ppi-interfaces/
 │   ├── raw_pdb/            # downloaded structures (one .pdb per code)
 │   ├── chain_assignments.csv # reviewed, hand-edited chain -> component split (input to Phase 2)
 │   ├── radii/              # paper radius classes, residue/atom -> class lookup, element fallback
+│   ├── vo_monomers/        # Phase 6: monomeric X-ray structures for Vo (gitignored, 277 MB; list in reference/vo_monomers.csv)
 │   ├── components/         # (future) per-component split structures for ASA comparisons
 │   └── reference/          # paper values (Table 1 Nhb, class means, Table 5), comparison only
 ├── logs/
@@ -62,13 +63,21 @@ ppi-interfaces/
 │   ├── plot_chemical_character.py  # Figure 3 equivalent
 │   ├── test_chemical_composition.py
 │   ├── interface_waters.py # Phase 5b entry point (Nwat, interface water molecules)
-│   └── test_interface_waters.py
+│   ├── test_interface_waters.py
+│   ├── voronoi_cells.py    # Phase 6: cell geometry (pyramid decomposition, both rules, closure check)
+│   ├── voronoi_select.py   # Phase 6: select/fetch the monomer set for Vo (RCSB queries)
+│   ├── voronoi_vo.py       # Phase 6: Vo tables per rule from monomers + diagnostics
+│   ├── voronoi_complex.py  # Phase 6: per-complex cell volumes (cached)
+│   ├── voronoi_packing.py  # Phase 6 entry point (V/Vo, V'/Vo, comparison, report)
+│   ├── plot_packing.py     # Figure 5 equivalent
+│   └── test_voronoi.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
 ├── classify-atoms          # wrapper: runs classify_atoms.py via the venv
 ├── hbond-interfaces        # wrapper: runs hbond_interface.py via the venv
 ├── chemical-composition    # wrapper: runs chemical_composition.py via the venv
 ├── interface-waters        # wrapper: runs interface_waters.py via the venv
+├── voronoi-packing         # wrapper: runs voronoi_packing.py via the venv
 └── requirements.txt
 ```
 
@@ -351,6 +360,71 @@ vs the paper's 58/63 % (the paper does not say area or count; both are reported)
 surface (51.8/30.3/17.1) by construction; negative charged share 6.2 % (interface) and 8.9 % (surface) vs 6.7 and
 9.1 %. Parent-residue rules mean PCA (parent Glu in one case) and CGU (Gla) atoms follow Glu's charged rule where the
 atom name exists; their extra atoms use the element rule.
+
+### Packing density, V/Vo and V'/Vo (Phase 6)
+
+```bash
+./venv/bin/python3 scripts/test_voronoi.py        # geometry tests 1-7 + smoke test on 2ptc (run first)
+./venv/bin/python3 scripts/voronoi_select.py query|fetch|finalize   # one-off: monomer set for Vo
+./venv/bin/python3 scripts/voronoi_vo.py          # Vo tables per rule (cached, ~2 min)
+./voronoi-packing [--only 1cho 2ptc] [--rule radical|bisector|both] [--force]   # default radical; --only writes *.partial.* only
+```
+
+Method (Lo Conte et al. 1999, "Atomic packing at interfaces"; Richards 1974 surveyor method). For each atom the cell
+is the intersection of half-spaces from neighbouring atoms (scipy `HalfspaceIntersection` supplies only the vertices);
+the volume is the sum over faces of (1/3) x face area x perpendicular distance from the nucleus, computed here
+(`scripts/voronoi_cells.py`) and cross-checked against `ConvexHull.volume` of the same cell. Two tessellation rules, each with
+its own full pipeline and its own Vo (a rule's V is never divided by the other's Vo): **bisector** (plane at the midpoint,
+radii ignored) and **radical plane** (distance (d^2 + ri^2 - rj^2)/(2d) from atom i, Phase 2 radii, water O 1.40 A). A
+cell is *ok* only if no bounding-box face is active and atoms beyond the neighbour cutoff provably cannot clip it
+(cutoff 8 A, doubled to 16 and 32 A as needed); otherwise it is *open*. A radical cell whose nucleus lies outside its cell
+(a plane distance <= 0) is *invalid_nucleus*, and a cell where pyramid sum and hull differ by more than 1e-6 is
+*numerical*; neither kind is given a volume, they are counted and excluded, never repaired.
+
+* **V/Vo**: type-B atoms (Phase 3, read from `atom_classes.csv`, re-derived and asserted atom by atom, plus B from
+  `interface_areas.csv`) tessellated with the complex atoms of `structure_prep.prepare()` unchanged. V = sum of cell volumes of
+  the protein B atoms with an ok cell and a usable Vo; Vo_total = sum of the matching Vo; ligand atoms are excluded from both
+  and counted. %B = interface area of those atoms / B.
+* **V'/Vo** (paper Table 1 Res <= 2.4 A, 36 repo complexes, 35 with a paper value; 1jhl has no waters): FreeSASA is re-run on
+  complex + all reported waters (Phase 5b reading, r = 1.40 A). The V' atom set = interface atoms (no-water interface) with
+  zero accessible area in that calculation, asserted to contain every type-B atom. Waters are neighbours only (no volume).
+  **Assumption:** %B' = no-water interface area of the whole V' set / B (`pctBp`; `pctBp_used` restricts to atoms entering the ratio).
+* **Vo**: mean cell volume per (residue, atom name) of atoms with zero accessible area in an isolated monomer and an ok cell,
+  tessellating the monomer's protein atoms only. Modified residues follow the parent rule. Dropped from Vo: the first/last 2
+  residues of the chain, residues beside a chain break, residues missing a heavy atom. Flagged LOW_N for n < 100; n < 30 is "no
+  usable Vo" (none occurred except for atoms with no standard-residue equivalent). Monomers: RCSB X-ray, resolution <= 1.6 A
+  and R-free <= 0.22, one protein chain and one polymer entity, 80-500 residues, <= 3 non-polymer instances, <= 5 %
+  unobserved residues, first biological assembly a single copy (REMARK 350), one entry per 30 % sequence-identity cluster
+  (best resolution first), clusters of the 72 complexes (and of 1YQV/5BXQ, the replacements of 1a2k/3hfl) excluded, capped at
+  450. The cap makes the set 0.64-1.2 A; 16 entries had no PDB-format file and 69 failed the monomer check, leaving 365
+  (`data/reference/vo_monomers.csv`; candidates `vo_candidates.csv`); 4p3r has occupancy 0.00 on every atom of its first
+  model and is skipped, so Vo uses 364 monomers (167 (residue, atom) entries, 239,417 interior atoms). Altlocs are chosen per
+  (chain, resid) here (not per residue name as in `prepare()`), because alternate modified residues at one site (2ci1 KOR/K1R)
+  otherwise leave coincident atoms in the tessellation (found as a pyramid-vs-hull mismatch). The monomer prep is a small new
+  function in `voronoi_vo.py` since `prepare()` needs two components.
+* Groups follow Phase 4 (`type` in `chain_assignments.csv`, 1a0o = 1a0b, 2jel = 1jel); headline = mean of per-complex values,
+  pooled beside it, sample s.d. Paper values are read only after the calculation; nothing is tuned.
+
+**Adopted rule: radical plane** (the default of `./voronoi-packing`; `--rule both` or `--rule bisector` reproduce the bisector pipeline). The comparison run with both rules is kept as `results/voronoi_run_report_both_rules.md`, `voronoi_per_complex_both_rules.csv` and `figures/fig5_packing_density_both_rules.png`; the numbers below are from that run.
+
+Outputs: `results/voronoi_per_complex.csv` (the selected rule(s) with n buried / used / excluded by reason, %B, %B', resolution,
+group, paper values), `voronoi_group_stats.csv`, `voronoi_rule_comparison.csv`, `vo_table_<rule>.csv`, `vo_diagnostics.{csv,md}`,
+`voronoi_atoms.csv` (per-atom volumes, gitignored), `voronoi_run_report.md` (with the recommendation, `voronoi_recommendation.md`),
+`logs/voronoi_run_log.csv`, `logs/vo_run_log.csv`, `figures/fig5_packing_density.png` (V/Vo and V'/Vo, both rules; %B' > 60 black;
+paper's per-complex values as an outline and its mean as a dashed line). Per-complex geometry is cached in `cache/` (gitignored,
+keyed by a hash of the code and inputs; `--force` recomputes); a full 72-complex run takes about 20 s once cached or built.
+
+**Results (72 complexes; `results/voronoi_run_report.md`).** Validity: all 3,423 buried-atom cells and 4,235 V' cells are closed
+and valid under both rules (no open, invalid-nucleus or numerical cells); pyramid vs hull agree to <= 3e-8. Vo CV 0.086 (radical)
+vs 0.091 (bisector), split-half difference 0.50 % vs 0.53 %. Mean V/Vo (bisector / radical): 0.996 / 0.998 (s.d. 0.030 / 0.027)
+vs the paper's 1.01 (0.02 in the table, 0.06 in the text); mean V'/Vo 0.987 / 1.008 (s.d. 0.023 both) vs 1.00 (0.02). Per-complex
+Pearson r with the paper: V/Vo 0.68 / 0.81, V'/Vo 0.77 / 0.91. Mean %B 22.7 (paper 26), %B' 49.7 (paper 59); 9 complexes have
+%B' > 60 (paper 17). Resolution trend: mean V/Vo 0.987 / 0.989 at <= 2.0 A and 1.003 / 1.006 at >= 2.5 A (paper 1.004 and 1.016),
+the same sign and a similar step but a level about 0.015 lower; r with resolution 0.19 / 0.20. **Recommendation: radical plane**,
+from tiers 2-3 of the priority order since validity (tier 1) and the resolution trend (tier 4) do not separate the rules; the
+evidence is modest (see the report). Deviations (reported, not tuned): the buried-atom fraction (Phase 3: 0.23 vs 0.35) lowers
+%B and %B' and the number of atoms in each ratio; the offset of about -0.015 in V/Vo is expected from our own monomer-derived Vo;
+fewest-atom complexes (2pcc n = 8, 1mkw n = 10, 1a0o n = 13) give noisy ratios; V' atoms sit among waters while Vo has none.
 
 ## Data provenance
 
