@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 7 orchestrator: Tables 1-6 (CSV + Markdown + PNG in results/tables/), this work vs the paper.
+"""Phase 7 orchestrator: Tables 1-6 (CSV + Markdown + PNG in tables/), this work vs the paper.
 
 Usage: python scripts/make_tables.py [--only table1 ... table6]
 """

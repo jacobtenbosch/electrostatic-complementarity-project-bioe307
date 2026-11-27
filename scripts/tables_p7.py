@@ -1,7 +1,7 @@
 """Phase 7: Tables 1-6 (CSV + Markdown + rendered PNG), this work vs the paper. Reporting only.
 
 Paper values are shown beside the project's values and never used to change them. The paper's Table 1 B column and
-Table 2 text were transcribed from the PDF (results/tables/paper_table1_B_transcribed.csv, paper_table2_transcribed.csv).
+Table 2 text were transcribed from the PDF (tables/paper_table1_B_transcribed.csv, paper_table2_transcribed.csv).
 """
 import statistics
 
