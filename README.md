@@ -23,6 +23,7 @@ rather than just summarizing the paper's findings.
 - [x] **Phase 5a — Interface hydrogen bonds (HBPLUS)**: Nhb per complex, Tables 5A/5B
 - [x] **Phase 5b — Interface water molecules**: Nwat per complex for the paper's <= 2.4 A subset
 - [x] **Phase 6 — Packing density (Voronoi)**: V/Vo and V'/Vo (Table 6 volume columns), Figure 5
+- [x] **Phase 7 — Figures and tables**: Figures 1-6 and Tables 1-6 of the paper, this work vs the paper (reporting only)
 
 ## Repository structure
 
@@ -40,12 +41,15 @@ ppi-interfaces/
 │   ├── fetch_log.csv       # outcome of each download attempt
 │   ├── radius_fallback_log.csv, ligand_assignment_log.csv, modified_residue_log.csv  # Phase 2
 ├── results/
+│   ├── tables/             # Phase 7: table1-6 (.csv, .md, .png) + paper transcriptions + table2_B_check.csv
 │   ├── interface_areas.csv # B per complex (Phase 2)
 │   ├── ligand_rule_change_report.md
 │   └── nslices_sensitivity.csv
 ├── figures/
-│   ├── fig1_interface_area_histogram.png
-│   └── fig2_atom_class_fractions.png
+│   ├── fig1_interface_area_histogram.{png,pdf}   # Phase 7: fig1-fig6 (+ fig*_supp_*, supp_parity_*), 300 dpi PNG + PDF
+│   ├── fig2_atom_classes_schematic.*, fig2_supp_atom_class_fractions.png
+│   ├── fig3_*, fig4_*, fig5_*, fig6_interface_renderings.*
+│   └── fig6/               # PyMOL renderings and session scripts (.py/.pml) for 1cho, 1dvf, 1got
 ├── scripts/
 │   ├── fetch_structures.py # downloads all codes in data/pdb_codes.csv from RCSB
 │   ├── assign_chains.py    # drafts data/chain_assignments.csv from COMPND headers (run on request only)
@@ -70,7 +74,11 @@ ppi-interfaces/
 │   ├── voronoi_complex.py  # Phase 6: per-complex cell volumes (cached)
 │   ├── voronoi_packing.py  # Phase 6 entry point (V/Vo, V'/Vo, comparison, report)
 │   ├── plot_packing.py     # Figure 5 equivalent
-│   └── test_voronoi.py
+│   ├── test_voronoi.py
+│   ├── fig_common.py, figs_hist.py, figs_diagrams.py, figs_parity.py, fig6_montage.py  # Phase 7 figure functions
+│   ├── tables_p7.py        # Phase 7 table functions
+│   ├── make_figures.py, make_tables.py, render_fig6.py  # Phase 7 entry points (render_fig6 drives PyMOL)
+│   └── test_figures_tables.py
 ├── fetch-structures        # wrapper: runs fetch_structures.py via the venv, no activation needed
 ├── compute-interface-areas # wrapper: runs compute_interface_areas.py via the venv
 ├── classify-atoms          # wrapper: runs classify_atoms.py via the venv
@@ -78,6 +86,8 @@ ppi-interfaces/
 ├── chemical-composition    # wrapper: runs chemical_composition.py via the venv
 ├── interface-waters        # wrapper: runs interface_waters.py via the venv
 ├── voronoi-packing         # wrapper: runs voronoi_packing.py via the venv
+├── make-figures            # wrapper: runs make_figures.py via the venv
+├── make-tables             # wrapper: runs make_tables.py via the venv
 └── requirements.txt
 ```
 
@@ -425,6 +435,30 @@ from tiers 2-3 of the priority order since validity (tier 1) and the resolution 
 evidence is modest (see the report). Deviations (reported, not tuned): the buried-atom fraction (Phase 3: 0.23 vs 0.35) lowers
 %B and %B' and the number of atoms in each ratio; the offset of about -0.015 in V/Vo is expected from our own monomer-derived Vo;
 fewest-atom complexes (2pcc n = 8, 1mkw n = 10, 1a0o n = 13) give noisy ratios; V' atoms sit among waters while Vo has none.
+
+### Figures and tables (Phase 7)
+
+```bash
+./make-tables                          # results/tables/table1..6 (.csv, .md, .png)
+./make-figures [--only fig1 ... fig6 supp] [--render-fig6]    # figures/fig1..fig6, fig*_supp_*, supp_parity_*
+./venv/bin/python3 scripts/test_figures_tables.py            # cell-by-cell checks against the source CSVs
+```
+
+Presentation only: every number is read from `results/`, `data/reference/` and `data/chain_assignments.csv`; paper values appear only as overlays or
+side-by-side columns and never change a result. All figures are redrawn from this project's data (flat 2D bars, 300 dpi PNG + PDF); n = 72
+(groups 24 / 17 / 31) is stated in each caption and the 3 gift complexes (*1-*3) appear as "n/a (not in PDB)". Paper codes are shown in the tables
+(1a0o = 1a0b, 2jel = 1jel marked with a dagger). Figure 6 is rendered with the PyMOL app (`/Applications/PyMOL.app/Contents/MacOS/PyMOL -cq`, no
+extra Python dependency; `scripts/render_fig6.py --pymol PATH` overrides the path; `figures/fig6/*_session.py` and `.pml` are the kept session scripts).
+
+Where figures and tables deviate from the paper:
+- Fig 1: bins of 200 A^2 start at multiples of 200 (paper axis is offset by 100); small/standard/large counts use cut-offs 1200 / 2000 A^2 (4 / 49 / 19 here vs 3 / 52 / 20).
+- Fig 2: the paper's schematic is redrawn as an original figure that draws this work's mean per-side counts B/C/A = 24/31/53 (paper illustration 29/22/28); the former data chart is kept as `fig2_supp_atom_class_fractions.png`.
+- Fig 3: main figure uses the paper's 5 % bins (x labels are lower edges); the 2 % version is `fig3_supp_chemical_character_2pct`.
+- Fig 5: radical-plane rule, 0.01 bins; (b) has n = 35 (1jhl has no waters in its file; the paper's 36 include *3); the two-rule figure is `fig5_supp_packing_both_rules.png`.
+- Fig 6: three panels (1cho, 1dvf, 1got); the *3 panel is omitted because *3 is not in the PDB; PyMOL instead of GRASP; the grey surface is the back component carved to 3.5 A around its interface atoms.
+- Table 1: paper B column transcribed from the PDF (`results/tables/paper_table1_B_transcribed.csv`, checked against the published group means, used only as a comparison column). Table 2 (paper text transcribed): the B column is this work's; with it 18 of the 19 available complexes exceed 2000 A^2, 1aip (1904 A^2; paper 2940) does not, and *3 is n/a (`table2_B_check.csv`). Table 3: "buried with water" rows are not computed (paper values shown). Table 5: known charged/neutral deviation footnoted. Table 6: radical rule; 1jhl's V'/Vo is without solvent (marked).
+- `figures/fig1..fig5*.png` replace the Phase 2-6 versions of the same names (Phase 1-6 results and scripts are unchanged).
+- Supplementary `supp_parity_*.png`: this work vs the paper per complex (r, mean difference, identity line, outliers labelled). The B parity shows the largest single discrepancy: 1aip (1904 vs 2940 A^2).
 
 ## Data provenance
 

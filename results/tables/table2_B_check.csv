@@ -1,0 +1,21 @@
+paper_code,repo_code,complex,my_B,paper_B,diff,my_B_gt_2000
+1bth,1bth,Thrombin E192Q-PTI,2239.2,2380,-140.8,True
+4htc,4htc,Thrombin-hirudin,3312.5,3350,-37.5,True
+1tbq,1tbq,Thrombin-rhodniin,3473.1,3510,-36.9,True
+1toc,1toc,Thrombin-ornithodorin,3346.9,3510,-163.1,True
+1dan,1dan,Factor VIIA-soluble tissue factor,3474.3,3770,-295.7,True
+1kb5,1kb5,Fab Désiré-1-TCR Fv domain,2312.1,2340,-27.9,True
+*3,,β-Lactamase-BLIP,,2560,,n/a
+1dfj,1dfj,RNase A-RNase inhibitor,2618.2,2600,+18.2,True
+1dhk,1dhk,α-Amylase-bean inhibitor,3061.1,3080,-18.9,True
+1udi,1udi,U-DNA glycosylase-inhibitor,2020.2,2020,+0.2,True
+1tx4,1tx4,Rho-Rho GAP,2280.4,2280,+0.4,True
+1efu,1efu,"EFtu-EFts, E. coli",3630.8,3660,-29.2,True
+1aip,1aip,"EFtu-EFts, T. thermophilus",1904.4,2940,-1035.6,False
+1gg2,1gg2,Giα1-Giβ1γ2,2342.3,2360,-17.7,True
+1got,1got,Transducin Gtα-Gtβγ,2489.8,2500,-10.2,True
+2trc,2trc,Gtβγ-phosducin,4689.3,4660,+29.3,True
+1fin,1fin,CDK2-cyclin A,3397.8,3400,-2.2,True
+2btf,2btf,Actin-profilin,2061.5,2090,-28.5,True
+1hwg,1hwg,HGH receptor-HGH,4204.3,4200,+4.3,True
+1tco,1tco,FKBP12-Calcineurin,2419.9,2470,-50.1,True
