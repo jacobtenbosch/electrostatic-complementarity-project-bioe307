@@ -18,7 +18,7 @@ ROOT = SCRIPT_DIR.parent
 RESULTS = ROOT / "results"
 REF = ROOT / "data" / "reference"
 FIGS = ROOT / "figures"
-TABLES = ROOT / "tables"
+TABLES = RESULTS / "tables"
 
 # repo code -> code used in the paper
 PAPER_CODE = {"1a0o": "1a0b", "2jel": "1jel"}

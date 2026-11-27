@@ -41,10 +41,10 @@ ppi-interfaces/
 │   ├── fetch_log.csv       # outcome of each download attempt
 │   ├── radius_fallback_log.csv, ligand_assignment_log.csv, modified_residue_log.csv  # Phase 2
 ├── results/
+│   ├── tables/             # Phase 7: table1-6 (.csv, .md, .png) + paper transcriptions + table2_B_check.csv
 │   ├── interface_areas.csv # B per complex (Phase 2)
 │   ├── ligand_rule_change_report.md
 │   └── nslices_sensitivity.csv
-├── tables/                 # Phase 7: table1-6 (.csv, .md, .png) + paper transcriptions + table2_B_check.csv
 ├── figures/
 │   ├── fig1_interface_area_histogram.{png,pdf}   # Phase 7: fig1-fig6 (+ fig*_supp_*, supp_parity_*), 300 dpi PNG + PDF
 │   ├── fig2_atom_classes_schematic.*, fig2_supp_atom_class_fractions.png
@@ -439,7 +439,7 @@ fewest-atom complexes (2pcc n = 8, 1mkw n = 10, 1a0o n = 13) give noisy ratios; 
 ### Figures and tables (Phase 7)
 
 ```bash
-./make-tables                          # tables/table1..6 (.csv, .md, .png)
+./make-tables                          # results/tables/table1..6 (.csv, .md, .png)
 ./make-figures [--only fig1 ... fig6 supp] [--render-fig6]    # figures/fig1..fig6, fig*_supp_*, supp_parity_*
 ./venv/bin/python3 scripts/test_figures_tables.py            # cell-by-cell checks against the source CSVs
 ```
@@ -456,7 +456,7 @@ Where figures and tables deviate from the paper:
 - Fig 3: main figure uses the paper's 5 % bins (x labels are lower edges); the 2 % version is `fig3_supp_chemical_character_2pct`.
 - Fig 5: radical-plane rule, 0.01 bins; (b) has n = 35 (1jhl has no waters in its file; the paper's 36 include *3); the two-rule figure is `fig5_supp_packing_both_rules.png`.
 - Fig 6: three panels (1cho, 1dvf, 1got); the *3 panel is omitted because *3 is not in the PDB; PyMOL instead of GRASP; the grey surface is the back component carved to 3.5 A around its interface atoms.
-- Table 1: paper B column transcribed from the PDF (`tables/paper_table1_B_transcribed.csv`, checked against the published group means, used only as a comparison column). Table 2 (paper text transcribed): the B column is this work's; with it 18 of the 19 available complexes exceed 2000 A^2, 1aip (1904 A^2; paper 2940) does not, and *3 is n/a (`table2_B_check.csv`). Table 3: "buried with water" rows are not computed (paper values shown). Table 5: known charged/neutral deviation footnoted. Table 6: radical rule; 1jhl's V'/Vo is without solvent (marked).
+- Table 1: paper B column transcribed from the PDF (`results/tables/paper_table1_B_transcribed.csv`, checked against the published group means, used only as a comparison column). Table 2 (paper text transcribed): the B column is this work's; with it 18 of the 19 available complexes exceed 2000 A^2, 1aip (1904 A^2; paper 2940) does not, and *3 is n/a (`table2_B_check.csv`). Table 3: "buried with water" rows are not computed (paper values shown). Table 5: known charged/neutral deviation footnoted. Table 6: radical rule; 1jhl's V'/Vo is without solvent (marked).
 - `figures/fig1..fig5*.png` replace the Phase 2-6 versions of the same names (Phase 1-6 results and scripts are unchanged).
 - Supplementary `supp_parity_*.png`: this work vs the paper per complex (r, mean difference, identity line, outliers labelled). The B parity shows the largest single discrepancy: 1aip (1904 vs 2940 A^2).
 
